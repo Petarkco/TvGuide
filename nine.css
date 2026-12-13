@@ -33,8 +33,10 @@ body { display: grid; place-items: center; }
 
 /* ---------- header ---------- */
 #ident { left: 17.5%; top: 6%; width: 7%; height: 8.6%; display: flex; flex-direction: column; align-items: flex-end; justify-content: flex-end; line-height: 1; }
-#ident b { font-size: 2.5cqw; font-weight: 900; letter-spacing: .02em; }
-#ident span { font-size: 1.12cqw; font-weight: 400; letter-spacing: .08em; margin-top: .25cqw; }
+/* the supplied logo file is dark blue; used as a mask so it shows in white like the original */
+#ident .logo { width: 7cqw; aspect-ratio: 1000 / 470; background: #fff; filter: drop-shadow(0.13cqw 0.13cqw 0 rgba(0, 0, 40, .6));
+  -webkit-mask: url("Nine_%282001%29.svg") center / contain no-repeat; mask: url("Nine_%282001%29.svg") center / contain no-repeat; }
+#ident span { font-size: 1.12cqw; font-weight: 400; letter-spacing: .08em; margin-top: .3cqw; align-self: stretch; text-align: center; }
 #wx-h { left: 26.2%; top: 7.2%; font-size: 1.6cqw; white-space: nowrap; }
 #wx   { left: 26.2%; top: 11.3%; font-size: 1.6cqw; white-space: nowrap; transition: opacity .4s; }
 #when { right: 17.6%; top: 7.8%; display: flex; gap: 2.4cqw; font-size: 1.4cqw; white-space: nowrap; }
