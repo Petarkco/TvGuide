@@ -237,6 +237,10 @@
     step = (step + 1) % (cities + 3);
     const bar = $('bar');
     if (step < cities) {
+      if (step === 0 && bar.classList.contains('show-nnl')) {   // back from Now / Next / Later: colour flash
+        $('ident').classList.add('flash');
+        setTimeout(() => $('ident').classList.remove('flash'), 2600);
+      }
       bar.classList.remove('show-nnl');
       showCity(step);
       return;
@@ -315,10 +319,27 @@
   }
 
   /* ---------- go ---------- */
-  // Use the logo file in the bottom bar if one has been added next to the page.
-  const probe = new Image();
-  probe.onload = () => $('ident').classList.add('has-logo');
-  probe.src = 'ten-logo.svg';
+  // The logo file supplied with the site goes in the bottom bar: as an outline, and in colour for the flash.
+  fetch('NetworkTen.svg').then(r => r.ok ? r.text() : Promise.reject()).then(text => {
+    const svg = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
+    if (svg.nodeName !== 'svg') return;
+    svg.querySelectorAll('script, foreignObject').forEach(n => n.remove());
+    svg.removeAttribute('width'); svg.removeAttribute('height');
+    const ident = $('ident');
+    ident.textContent = '';
+    for (const cls of ['logo-line', 'logo-full']) {
+      const copy = document.importNode(svg, true);
+      copy.setAttribute('class', cls);
+      copy.setAttribute('aria-hidden', 'true');
+      ident.appendChild(copy);
+    }
+    ident.setAttribute('aria-label', 'Ten');
+    // In the outline version the lettering is solid white; only the round shapes are drawn as lines.
+    const box = svg.viewBox.baseVal;
+    ident.querySelectorAll('.logo-line path').forEach(p => {
+      if (box && box.height && p.getBBox().height < box.height * 0.5) p.setAttribute('class', 'word');
+    });
+  }).catch(() => { /* the bar keeps its plain text */ });
 
   const refit = () => { document.querySelectorAll('.ttl, #nnl-title').forEach(fit); paceList(); };
   window.addEventListener('resize', refit);
