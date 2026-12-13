@@ -64,11 +64,11 @@ body { display: grid; place-items: center; }
 /* the time column ends where the NOW / NEXT bars end */
 .row .tm, .lrow .tm { width: 5.5cqw; flex: none; text-align: right; padding-right: .75cqw; }
 .row .ttl, .lrow .ttl { padding-left: .6cqw; }
-.lrow .tm { align-self: stretch; display: flex; align-items: center; justify-content: flex-end; background: rgba(6, 22, 125, .6); }
+#next-row .tm, .lrow .tm { align-self: stretch; display: flex; align-items: center; justify-content: flex-end; background: rgba(6, 22, 125, .6); }
 .row .ttl, .lrow .ttl { flex: 1; overflow: hidden; }
 .row .rt { min-width: 3.3cqw; flex: none; text-align: center; padding: 0 .8cqw; }
 .fit { display: inline-block; transform-origin: left center; white-space: nowrap; }
-#next-rule { left: 17.7%; top: 58.3%; width: 38.6%; height: .55%; background: linear-gradient(180deg, #f0a040, #c06a26); box-shadow: 0 .1cqw .2cqw rgba(0,0,40,.5); }
+#next-rule { left: 17.7%; top: 58.3%; width: 37.8%; height: .55%; background: linear-gradient(180deg, #f0a040, #c06a26); box-shadow: 0 .1cqw .2cqw rgba(0,0,40,.5); }
 
 /* ---------- live picture ---------- */
 #tv-panel { left: 17.7%; top: 22%; width: 37.8%; height: 29%; background: #0a1c86; }
