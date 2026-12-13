@@ -20,15 +20,19 @@ body { display: grid; place-items: center; }
 
 /* ---------- backdrop: big soft discs ---------- */
 .disc { border-radius: 50%; background: radial-gradient(circle at 40% 35%, rgba(120,160,255,.20), rgba(90,130,255,.10) 60%, rgba(90,130,255,.05)); }
-.d1 { left: 2%;  top: 6%;  width: 5.5%; aspect-ratio: 1; }
-.d2 { left: 9%;  top: 5%;  width: 5.5%; aspect-ratio: 1; }
-.d3 { left: 3%;  top: 20%; width: 5%;   aspect-ratio: 1; }
-.d4 { left: 11%; top: 19%; width: 5%;   aspect-ratio: 1; }
-.d5 { left: 4%;  top: 33%; width: 5%;   aspect-ratio: 1; }
-.d6 { left: 11%; top: 36%; width: 4.6%; aspect-ratio: 1; }
 .d7 { left: 60%; top: -12%; width: 30%; aspect-ratio: 1; opacity: .55; }
 .d8 { left: 84%; top: 30%; width: 26%; aspect-ratio: 1; opacity: .5; }
 .d9 { left: 2%;  top: 78%; width: 34%; aspect-ratio: 1; opacity: .45; }
+/* a three-by-three block of tall ovals leaning off the left edge, as in the original backdrop */
+#dots { left: -4.2%; top: 5.5%; width: 17.5cqw; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.6cqw 1.2cqw;
+  transform: skewX(-20deg); transform-origin: top left; }
+#dots i { aspect-ratio: 5 / 6; border-radius: 50%; background: radial-gradient(ellipse at 45% 40%, rgba(110,155,255,.40), rgba(80,125,245,.24) 70%, rgba(80,125,245,.14));
+  box-shadow: .45cqw .5cqw .7cqw rgba(0, 0, 70, .35); }
+#dots i:nth-child(3n) { opacity: .55; }
+#dots i:nth-child(1), #dots i:nth-child(8) { opacity: .7; }
+/* and the same block very small and faint, lower left */
+#dots-small { left: 8%; top: 56.2%; width: 5.2%; height: 7.4%; opacity: .5;
+  background: radial-gradient(circle, rgba(120,160,255,.55) 0 30%, transparent 34%) 0 0 / 33.34% 33.34%; }
 .edge { inset: 0; background: linear-gradient(90deg, rgba(0,0,40,.55) 0%, rgba(0,0,40,0) 9%, rgba(0,0,40,0) 93%, rgba(0,0,40,.5) 100%); pointer-events: none; }
 
 /* ---------- header ---------- */
