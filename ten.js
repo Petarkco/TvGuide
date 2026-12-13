@@ -319,7 +319,7 @@
   }
 
   /* ---------- go ---------- */
-  // The logo file supplied with the site goes in the bottom bar: as an outline, and in colour for the flash.
+  // The logo file supplied with the site goes in the bottom bar: in plain white, and in colour for the flash.
   fetch('NetworkTen.svg').then(r => r.ok ? r.text() : Promise.reject()).then(text => {
     const svg = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
     if (svg.nodeName !== 'svg') return;
@@ -334,11 +334,16 @@
       ident.appendChild(copy);
     }
     ident.setAttribute('aria-label', 'Ten');
-    // In the outline version the lettering is solid white; only the round shapes are drawn as lines.
+    // The white version: the file's outer disc is painted white and the disc inside it black, which
+    // leaves a solid white ring; the lettering is solid white.
     const box = svg.viewBox.baseVal;
+    let outer = null;
     ident.querySelectorAll('.logo-line path').forEach(p => {
-      if (box && box.height && p.getBBox().height < box.height * 0.5) p.setAttribute('class', 'word');
+      const b = p.getBBox();
+      if (box && box.height && b.height < box.height * 0.5) { p.setAttribute('class', 'word'); return; }
+      if (!outer || b.width > outer.getBBox().width) outer = p;
     });
+    if (outer) outer.setAttribute('class', 'rim');
   }).catch(() => { /* the bar keeps its plain text */ });
 
   const refit = () => { document.querySelectorAll('.ttl, #nnl-title').forEach(fit); paceList(); };
