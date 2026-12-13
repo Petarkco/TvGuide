@@ -241,7 +241,7 @@
     if (step < cities) {
       if (step === 0 && bar.classList.contains('show-nnl')) {   // back from Now / Next / Later: colour flash
         $('ident').classList.add('flash');
-        setTimeout(() => $('ident').classList.remove('flash'), 2600);
+        setTimeout(() => $('ident').classList.remove('flash'), 4700);
       }
       bar.classList.remove('show-nnl');
       showCity(step);
@@ -346,6 +346,14 @@
       if (!outer || b.width > outer.getBBox().width) outer = p;
     });
     if (outer) outer.setAttribute('class', 'rim');
+    // For checking the transition: ?logo=2.5 freezes it 2.5 seconds in.
+    const at = parseFloat(new URLSearchParams(location.search).get('logo'));
+    if (!isNaN(at)) {
+      ident.style.setProperty('--flash-at', `-${at}s`);
+      ident.style.setProperty('--flash-run', 'paused');
+      ident.classList.add('flash');
+      clearInterval(barTimer);
+    }
   }).catch(() => { /* the bar keeps its plain text */ });
 
   const refit = () => { document.querySelectorAll('.ttl, #nnl-title').forEach(fit); paceList(); };
@@ -361,7 +369,7 @@
   loadWeather();
 
   setInterval(renderGuide, 5000);            // clock, now/next roll-over
-  setInterval(stepBar, 5000);
+  const barTimer = setInterval(stepBar, 5000);
   setInterval(stepPromo, 9000);
   setInterval(refreshEpg, 30 * 60 * 1000);
   setInterval(loadWeather, 30 * 60 * 1000);

@@ -66,12 +66,37 @@ body { display: grid; place-items: center; }
   font-weight: 700; font-size: 3.2cqw; letter-spacing: .03em; transition: opacity .5s; }
 /* NetworkTen.svg is loaded into here twice: drawn in plain white on black (the usual state, as on the
    original) and in full colour, which shows briefly each time the bar comes back round. */
-#ident svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transition: opacity .6s; }
+#ident svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transform-origin: 50% 50%; }
 #ident .logo-line path { fill: #000; }
 #ident .logo-line path.rim, #ident .logo-line path.word { fill: #fff; }
 #ident .logo-full { opacity: 0; }
-#ident.flash .logo-full { opacity: 1; }
-#ident.flash .logo-line { opacity: 0; }
+/* Coming back from Now / Next / Later, as timed from the 2005 footage: the colour logo grows out of a
+   point with a burst of light, holds for about four seconds, then a second burst turns it white. */
+#ident::after { content: ""; position: absolute; inset: -18%; border-radius: 50%; opacity: 0; pointer-events: none; mix-blend-mode: screen;
+  background:
+    radial-gradient(ellipse 50% 5% at 50% 50%, #fff 0%, rgba(200,240,255,.8) 45%, transparent 100%),
+    radial-gradient(ellipse 5% 50% at 50% 50%, #fff 0%, rgba(200,240,255,.8) 45%, transparent 100%),
+    radial-gradient(circle at 50% 50%, #fff 0%, #eafaff 16%, rgba(130,215,255,.95) 32%, rgba(40,150,255,.6) 50%, rgba(30,120,255,0) 68%); }
+#ident.flash .logo-full { animation: ten-full 4.6s linear var(--flash-at, 0s) both var(--flash-run, running); }
+#ident.flash .logo-line { animation: ten-line 4.6s linear var(--flash-at, 0s) both var(--flash-run, running); }
+#ident.flash::after { animation: ten-burst 4.6s linear var(--flash-at, 0s) both var(--flash-run, running); }
+@keyframes ten-full {
+  0%   { opacity: 0; transform: scale(.06); }
+  5%   { opacity: 1; transform: scale(.22); }
+  11%  { opacity: 1; transform: scale(1); }
+  89%  { opacity: 1; transform: scale(1); }
+  92%, 100% { opacity: 0; transform: scale(1); }
+}
+@keyframes ten-line { 0%, 89% { opacity: 0; } 93%, 100% { opacity: 1; } }
+@keyframes ten-burst {
+  0%, 6%  { opacity: 0; transform: scale(.25); }
+  11%     { opacity: 1; transform: scale(1.05); }
+  18%     { opacity: 0; transform: scale(1.25); }
+  84%     { opacity: 0; transform: scale(.5); }
+  89%     { opacity: 1; transform: scale(1.1); }
+  98%, 100% { opacity: 0; transform: scale(1.3); }
+}
+@media (prefers-reduced-motion: reduce) { #ident.flash::after { animation: none; } }
 #info { position: absolute; right: 15.6cqw; top: 0; bottom: 0; transition: opacity .5s; }
 #date { position: absolute; right: 0; top: 1.45cqw; color: #cfcfcf; font-size: 2.55cqw; line-height: 1; white-space: nowrap; letter-spacing: .01em; }
 #wx { position: absolute; right: 0; top: 4.3cqw; display: flex; align-items: center; gap: 1.3cqw; color: #cfcfcf; font-size: 2.25cqw; white-space: nowrap; }
