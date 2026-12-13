@@ -6,7 +6,7 @@ its headlines change, so "updated" is the time of the last change.
 
   headlines.json       7NEWS, from its RSS feed          (seven.html)
   headlines-nine.json  nine.com.au, from its front page  (nine.html)
-  captions-nine.json   which Nine programmes are captioned, from Nine's TV guide (nine.html)
+  captions-nine.json   which Nine programmes are captioned, from the yourtv.com.au guide (nine.html)
 
 Headline files hold titles and links only.
 """
@@ -62,22 +62,32 @@ def nine() -> list[dict]:
     return items[:LIMIT]
 
 
-def nine_captions() -> list[dict]:
-    """Start time, title and caption flag for today's and tomorrow's Nine Sydney programmes.
+_guide_days: dict[str, list] = {}
+
+
+def guide_day(day: str) -> list:
+    """The whole Sydney guide for a day: a large download, so fetched once per run."""
+    if day not in _guide_days:
+        url = f"https://www.yourtv.com.au/api/guide/?day={day}&timezone=Australia%2FSydney&format=json&region=73"
+        _guide_days[day] = json.loads(fetch(url))
+    return _guide_days[day]
+
+
+def airing_flags(channel_id: int, out_name: str) -> list[dict]:
+    """Start time, title and caption / widescreen flags for today's and tomorrow's programmes on a channel.
 
     The guide listing has no caption flag; each airing's own record does. Records already
     saved are reused, so a normal run only asks about airings it has not seen before.
     """
-    guide = "https://www.yourtv.com.au/api/guide/?day={}&timezone=Australia%2FSydney&format=json&region=73"
     try:
-        known = {i["id"]: i for i in json.loads((ROOT / "captions-nine.json").read_text(encoding="utf-8"))["items"]}
+        known = {i["id"]: i for i in json.loads((ROOT / out_name).read_text(encoding="utf-8"))["items"]
+                 if "widescreen" in i}
     except (OSError, ValueError, KeyError):
         known = {}
     sydney = ZoneInfo("Australia/Sydney")
     items, seen = [], set()
     for day in ("today", "tomorrow"):
-        data = json.loads(fetch(guide.format(day)))
-        channel = next(c for c in data[0]["channels"] if c.get("id") == 18671)   # Nine, Sydney
+        channel = next(c for c in guide_day(day)[0]["channels"] if c.get("id") == channel_id)
         for show in (s for block in channel["blocks"] for s in block["shows"]):
             if show["id"] in seen:
                 continue
@@ -92,6 +102,7 @@ def nine_captions() -> list[dict]:
                 "start": start.strftime("%Y-%m-%d %H:%M:%S"),
                 "title": airing.get("title") or show.get("title") or "",
                 "captions": bool(airing.get("subtitles") or airing.get("closedCaptions")),
+                "widescreen": bool(airing.get("widescreen")),
             })
             time.sleep(0.25)   # go gently
     return sorted(items, key=lambda i: i["start"])
@@ -112,7 +123,11 @@ def write(name: str, items: list[dict]) -> None:
 
 def main() -> int:
     failed = 0
-    sources = (("headlines.json", seven), ("headlines-nine.json", nine), ("captions-nine.json", nine_captions))
+    sources = (
+        ("headlines.json", seven),
+        ("headlines-nine.json", nine),
+        ("captions-nine.json", lambda: airing_flags(18671, "captions-nine.json")),   # Nine, Sydney
+    )
     for name, source in sources:
         try:
             items = source()

@@ -1,0 +1,84 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #000; overflow: hidden; }
+body { display: grid; place-items: center; }
+
+/* 16:9 stage. Everything inside is sized in cqw so it scales like a TV picture. */
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  container-type: size;
+  overflow: hidden;
+  background: #000;
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  font-weight: 500;
+  color: #2c2c2c;
+  user-select: none;
+}
+#stage > * { position: absolute; }
+
+/* ---------- left column ---------- */
+#portrait { left: 0; top: 0; width: 17.3%; height: 81.25%;
+  background: url("ten-portrait.jpg") center top / cover no-repeat,
+    radial-gradient(ellipse 90% 60% at 40% 30%, #3a3a3e 0%, #18181a 55%, #050506 100%); }
+#caption { left: 0; top: 81.25%; width: 17.3%; height: 18.75%; background: #565656; color: #d8d8d8;
+  font-weight: 600; font-size: 2.25cqw; line-height: 1.05; text-align: right; padding: 1.1cqw .8cqw 0 .6cqw; overflow: hidden; }
+#caption span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+/* ---------- blue name strip ---------- */
+#strip { left: 17.45%; top: 0; width: 9.95%; height: 81.25%; overflow: hidden; color: #fff;
+  background: linear-gradient(90deg, #2f93e2 0%, #2b8de0 82%, #58aeee 100%); }
+#strip .digital { position: absolute; left: 0; right: .9cqw; top: 3.75cqw; text-align: right; font-weight: 700; font-size: 3.05cqw; line-height: 1; letter-spacing: .01em; }
+#strip .name { position: absolute; left: 50%; bottom: .6cqw; transform-origin: left bottom; transform: rotate(-90deg) translateY(50%) scaleX(.79);
+  white-space: nowrap; font-weight: 700; font-size: 9.6cqw; line-height: 1; letter-spacing: -.012em; margin-left: .25cqw; }
+
+/* ---------- white guide panel ---------- */
+#panel { left: 27.4%; top: 0; right: 0; height: 81.25%; background: #fdfdfd; }
+#heading { left: 28.5%; top: 6.7%; color: #2083dc; font-weight: 700; font-size: 3.05cqw; line-height: 1; letter-spacing: .03em; white-space: nowrap; }
+#clock { right: 14.5%; top: 7.3%; color: #2083dc; font-weight: 700; font-size: 3.05cqw; line-height: 1; letter-spacing: .03em; white-space: nowrap; }
+
+#list { left: 28.5%; top: 12.8%; width: 61.5%; height: 30%; overflow: hidden; }
+#list-track { will-change: transform; animation: roll linear infinite; }
+@keyframes roll { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+.lrow { height: 3.46cqw; display: flex; align-items: center; font-size: 2.3cqw; white-space: nowrap; }
+.lrow .tm { width: 8.1cqw; flex: none; color: #3a3a3a; }
+.lrow .ttl { width: 37.2cqw; flex: none; overflow: hidden; }
+.lrow .cls { width: 11.3cqw; flex: none; text-align: right; color: #b9b9b9; }
+.lhead { height: 3.46cqw; display: flex; align-items: center; color: #2083dc; font-weight: 600; font-size: 1.95cqw; letter-spacing: .04em; }
+.fit { display: inline-block; transform-origin: left center; white-space: nowrap; }
+
+/* ---------- live picture and promo tile ---------- */
+#tv { left: 28.55%; top: 46.7%; width: 32.4%; height: 31.4%; background: #000; overflow: hidden; cursor: pointer; }
+#tv video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+#tv .hint { position: absolute; left: 0; right: 0; bottom: 0; padding: .4cqw .6cqw; color: #fff; font-size: 1.3cqw; text-align: center; letter-spacing: .06em;
+  background: linear-gradient(transparent, rgba(0,0,0,.7)); opacity: 0; transition: opacity .25s; }
+#tv:hover .hint, #tv.msg .hint, #tv.quiet .hint { opacity: 1; }
+
+#promo { left: 61.95%; top: 46.7%; width: 22.4%; height: 31.4%; background: #000; color: #fff; display: grid; place-items: center; overflow: hidden; }
+#promo-text { text-align: center; padding: 0 1cqw; transition: opacity .7s; line-height: 1.08; }
+#promo-text b { display: block; font-weight: 600; font-size: 2.9cqw; text-transform: uppercase; letter-spacing: .02em;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+#promo-text span { display: block; font-weight: 500; font-size: 2.3cqw; text-transform: uppercase; letter-spacing: .03em; margin-top: .35cqw; }
+
+/* ---------- black bottom bar ---------- */
+#bar { left: 17.3%; top: 81.25%; right: 0; bottom: 0; background: #000; color: #fff; }
+#ident { position: absolute; left: 1.2cqw; top: 50%; width: 7.6cqw; height: 7.6cqw; transform: translateY(-50%); display: grid; place-items: center;
+  font-weight: 700; font-size: 3.2cqw; letter-spacing: .03em; transition: opacity .5s;
+  /* drop a ten-logo.svg next to this page and it is shown here instead of the text */
+  background: url("ten-logo.svg") center / contain no-repeat; }
+#ident.has-logo { color: transparent; }
+#info { position: absolute; right: 15.6cqw; top: 0; bottom: 0; transition: opacity .5s; }
+#date { position: absolute; right: 0; top: 1.45cqw; color: #cfcfcf; font-size: 2.55cqw; line-height: 1; white-space: nowrap; letter-spacing: .01em; }
+#wx { position: absolute; right: 0; top: 4.3cqw; display: flex; align-items: center; gap: 1.3cqw; color: #cfcfcf; font-size: 2.25cqw; white-space: nowrap; }
+#wx-text { transition: opacity .4s; }
+#wx-icon { width: 6.6cqw; height: 4.7cqw; background: #fff; display: grid; place-items: center; }
+#wx-icon svg { height: 4.3cqw; width: 4.3cqw; display: block; }
+
+#nnl { position: absolute; left: 1.2cqw; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 1cqw; opacity: 0; transition: opacity .5s; }
+#badge { width: 7.3cqw; height: 7.3cqw; border-radius: 50%; background: #fff; color: #000; display: grid; place-items: center; flex: none;
+  font-weight: 700; font-size: 2.15cqw; letter-spacing: .02em; }
+#nnl-title { width: 54cqw; overflow: hidden; font-weight: 500; font-size: 3.75cqw; text-transform: uppercase; white-space: nowrap; letter-spacing: .01em; }
+#bar.show-nnl #ident, #bar.show-nnl #info { opacity: 0; }
+#bar.show-nnl #nnl { opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) { #list-track { animation-duration: 900s !important; } }

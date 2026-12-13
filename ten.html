@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ten Guide (2005 re-creation)</title>
+<meta name="description" content="A fan re-creation of the 2005 digital TV programme guide layout, driven by live schedule and weather data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="ten.css">
+</head>
+<body>
+<main id="stage" aria-label="Ten Guide">
+  <!-- left column: the original showed a cast portrait here; ten-portrait.jpg fills it if present -->
+  <div id="portrait"></div>
+  <div id="caption"><span></span></div>
+
+  <div id="strip"><span class="digital">DIGITAL</span><span class="name">CHANNEL TEN</span></div>
+
+  <div id="panel"></div>
+  <div id="heading">VIEWING GUIDE</div>
+  <div id="clock">&nbsp;</div>
+  <div id="list"><div id="list-track"></div></div>
+
+  <div id="tv" title="Click to turn sound on or off">
+    <video id="video" playsinline></video>
+    <div class="hint">CLICK FOR SOUND</div>
+  </div>
+  <div id="promo"><div id="promo-text"><b></b><span></span></div></div>
+
+  <div id="bar">
+    <div id="ident">TEN</div>
+    <div id="info">
+      <div id="date">&nbsp;</div>
+      <div id="wx"><span id="wx-text"></span><span id="wx-icon"></span></div>
+    </div>
+    <div id="nnl"><span id="badge"></span><span id="nnl-title"></span></div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script src="ten.js"></script>
+</body>
+</html>
