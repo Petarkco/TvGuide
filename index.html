@@ -3,43 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Seven Guide (2002 re-creation)</title>
-<meta name="description" content="A fan re-creation of the 2002 digital TV programme guide layout, driven by live schedule, headline and weather data.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;700;800&family=Josefin+Sans:ital,wght@1,700&family=Michroma&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="guide.css">
+<title>2002 digital TV guides, re-created</title>
+<meta name="description" content="Fan re-creations of Australian digital TV programme guide channels from 2002, driven by live data.">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; background: #0d0d12; color: #f2f2f2;
+    font-family: "Gill Sans", "Gill Sans MT", "Trebuchet MS", Arial, sans-serif; padding: 2rem; }
+  main { width: min(46rem, 100%); }
+  h1 { font-size: 1.5rem; font-weight: 600; margin-bottom: .4rem; }
+  p { color: #a9a9b6; line-height: 1.5; margin-bottom: 1.6rem; }
+  nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; }
+  a { display: block; padding: 2.2rem 1.4rem; border-radius: .5rem; color: #fff; text-decoration: none;
+    font-size: 1.5rem; font-weight: 700; transition: transform .15s, box-shadow .15s; }
+  a small { display: block; font-size: .9rem; font-weight: 400; opacity: .85; margin-top: .3rem; }
+  a:hover, a:focus-visible { transform: translateY(-2px); box-shadow: 0 .6rem 1.4rem rgba(0,0,0,.5); outline: none; }
+  .seven { background: linear-gradient(135deg, #f0531c, #a91505); }
+  .nine  { background: linear-gradient(135deg, #1a4fd0, #071c86); }
+</style>
 </head>
 <body>
-<main id="stage" aria-label="Seven Guide">
-  <div class="bg-top"></div>
-  <div class="bg-left"></div>
-  <div class="bg-strip"></div>
-  <div class="bg-right"></div>
-  <div class="rule rule-top"></div>
-  <div class="rule rule-mid"></div>
-
-  <div id="head"><div id="day">&nbsp;</div><div id="date">&nbsp;</div></div>
-  <div class="nn" id="now-row"><span class="lbl">Now:</span><span class="tm"></span><span class="ttl"></span></div>
-  <div class="nn" id="next-row"><span class="lbl">Next:</span><span class="tm"></span><span class="ttl"></span></div>
-
-  <div id="tv" title="Click to turn sound on or off">
-    <video id="video" playsinline></video>
-    <div class="hint">CLICK FOR SOUND</div>
-  </div>
-
-  <div id="sched"><div id="sched-track"></div></div>
-
-  <div id="bloom"></div>
-  <div id="tonight-h">TONIGHT</div>
-  <div id="tonight"></div>
-
-  <div id="tab">headlines</div>
-  <div id="clock">&nbsp;</div>
-  <div id="ticker"><div id="ticker-track"></div></div>
+<main>
+  <h1>2002 digital TV guides, re-created</h1>
+  <p>Fan re-creations of the programme guide channels Australian networks ran alongside early digital TV, showing today's schedule, headlines and weather with the live picture.</p>
+  <nav>
+    <a class="seven" href="seven.html">Seven Guide<small>Sydney · 2002 look</small></a>
+    <a class="nine" href="nine.html">Nine Guide<small>Sydney · 2002 look</small></a>
+  </nav>
 </main>
-
-<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
-<script src="guide.js"></script>
 </body>
 </html>
