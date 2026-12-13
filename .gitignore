@@ -9,3 +9,6 @@ fonts/*
 !fonts/Gill Sans Light.otf
 !fonts/Gill Sans Bold.otf
 !fonts/Gill Sans Bold Italic.otf
+
+# reference footage and frames, kept locally only
+reference/
