@@ -83,7 +83,7 @@ body { display: grid; place-items: center; }
 #later-track { transition: transform .9s ease-in-out, opacity .35s; }
 .lrow { height: 3.65cqw; margin-bottom: .62cqw; display: flex; align-items: center; font-size: 1.6cqw; white-space: nowrap;
   background: linear-gradient(180deg, #1a4fd0, #1642bd); }
-.lrow .rt { width: 7.4cqw; flex: none; align-self: stretch; display: flex; align-items: center; justify-content: flex-end; padding-right: 1.1cqw;
+.lrow .rt { width: 7.4cqw; flex: none; align-self: stretch; display: flex; align-items: center; justify-content: space-between; padding: 0 1.1cqw 0 .55cqw;
   background: rgba(10, 30, 150, .45); }
 
 /* ---------- right column ---------- */

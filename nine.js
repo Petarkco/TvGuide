@@ -82,7 +82,7 @@
       .map(p => ({
         start: p.start_time, end: p.end_time,
         title: p.title.trim().replace(/\s*\(cont\)$/i, ''),
-        rating: p.rating && p.rating !== 'N/A' ? p.rating : ''
+        rating: p.rating && p.rating !== 'N/A' ? p.rating.replace(/\s*15\+$/, '') : ''   // "MA 15+" shown as "MA"
       }))
       .sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0);
     // Back-to-back listings of the same show (split sessions, repeats, past-midnight halves) become one entry.
@@ -97,6 +97,26 @@
       }
     }
     programs = merged;
+  }
+
+  /* Captioned programmes get an "(S)" in the later list, as on the original.
+     captions-nine.json is refreshed from Nine's TV guide by the "Update headlines" GitHub Action. */
+  let captions = new Map();   // "YYYY-MM-DD HH:MM" -> true/false
+  async function loadCaptions() {
+    try {
+      const j = await (await fetch('captions-nine.json', { cache: 'no-store' })).json();
+      captions = new Map((j.items || []).map(i => [i.start.slice(0, 16), !!i.captions]));
+      renderGuide();
+    } catch (e) { /* rows simply show no marker */ }
+  }
+  // The two guides can disagree by a minute or two on start times, so look either side.
+  function isCaptioned(p) {
+    const t = new Date(p.start.replace(' ', 'T') + 'Z');
+    for (const off of [0, -1, 1, -2, 2, -3, 3]) {
+      const key = new Date(t.getTime() + off * 60000).toISOString().slice(0, 16).replace('T', ' ');
+      if (captions.has(key)) return captions.get(key);
+    }
+    return false;
   }
 
   let laterKey = '', tonightKey = '', hi = 0, laterIdx = 0, laterCount = 0;
@@ -124,14 +144,16 @@
     // Later: the following twelve hours, after whatever is "next".
     const horizon = addHours(now.stamp, 12);
     const later = nextIdx >= 0 ? programs.slice(nextIdx + 1).filter(p => p.start < horizon) : [];
-    const key = JSON.stringify(later);
+    const key = JSON.stringify(later.map(p => [p, isCaptioned(p)]));
     if (key !== laterKey) {
       laterKey = key;
       const track = $('later-track');
       track.textContent = '';
       for (const p of later) {
         const row = el('div', 'lrow');
-        row.append(el('span', 'tm', fmtTime(p.start)), el('span', 'ttl'), el('span', 'rt', p.rating));
+        const flags = el('span', 'rt');
+        flags.append(el('span', 'cc', isCaptioned(p) ? '(S)' : ''), el('span', 'cls', p.rating));
+        row.append(el('span', 'tm', fmtTime(p.start)), el('span', 'ttl'), flags);
         track.appendChild(row);
         setFitted(row.querySelector('.ttl'), p.title);
       }
@@ -309,6 +331,7 @@
   refreshEpg();
   loadWeather();
   loadHeadlines();
+  loadCaptions();
 
   setInterval(renderGuide, 5000);                 // clock, now/next roll-over
   setInterval(() => moveHighlight(1), 5000);      // the orange bar steps down the TONIGHT list
@@ -318,4 +341,5 @@
   setInterval(refreshEpg, 30 * 60 * 1000);
   setInterval(loadWeather, 30 * 60 * 1000);
   setInterval(loadHeadlines, 10 * 60 * 1000);
+  setInterval(loadCaptions, 30 * 60 * 1000);
 })();

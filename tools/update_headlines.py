@@ -1,4 +1,4 @@
-"""Refresh the headline files the guide pages read (titles and links only).
+"""Refresh the small data files the guide pages read.
 
 Run by .github/workflows/headlines.yml so the pages can read headlines from their own
 site instead of going through a third-party relay. Each file is only rewritten when
@@ -6,13 +6,18 @@ its headlines change, so "updated" is the time of the last change.
 
   headlines.json       7NEWS, from its RSS feed          (seven.html)
   headlines-nine.json  nine.com.au, from its front page  (nine.html)
+  captions-nine.json   which Nine programmes are captioned, from Nine's TV guide (nine.html)
+
+Headline files hold titles and links only.
 """
 import json
 import sys
+import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 LIMIT = 12
@@ -57,6 +62,41 @@ def nine() -> list[dict]:
     return items[:LIMIT]
 
 
+def nine_captions() -> list[dict]:
+    """Start time, title and caption flag for today's and tomorrow's Nine Sydney programmes.
+
+    The guide listing has no caption flag; each airing's own record does. Records already
+    saved are reused, so a normal run only asks about airings it has not seen before.
+    """
+    guide = "https://www.yourtv.com.au/api/guide/?day={}&timezone=Australia%2FSydney&format=json&region=73"
+    try:
+        known = {i["id"]: i for i in json.loads((ROOT / "captions-nine.json").read_text(encoding="utf-8"))["items"]}
+    except (OSError, ValueError, KeyError):
+        known = {}
+    sydney = ZoneInfo("Australia/Sydney")
+    items, seen = [], set()
+    for day in ("today", "tomorrow"):
+        data = json.loads(fetch(guide.format(day)))
+        channel = next(c for c in data[0]["channels"] if c.get("id") == 18671)   # Nine, Sydney
+        for show in (s for block in channel["blocks"] for s in block["shows"]):
+            if show["id"] in seen:
+                continue
+            seen.add(show["id"])
+            if show["id"] in known:
+                items.append(known[show["id"]])
+                continue
+            airing = json.loads(fetch(f"https://www.yourtv.com.au/api/airings/{show['id']}"))
+            start = datetime.fromisoformat(airing["date"].replace("Z", "+00:00")).astimezone(sydney)
+            items.append({
+                "id": show["id"],
+                "start": start.strftime("%Y-%m-%d %H:%M:%S"),
+                "title": airing.get("title") or show.get("title") or "",
+                "captions": bool(airing.get("subtitles") or airing.get("closedCaptions")),
+            })
+            time.sleep(0.25)   # go gently
+    return sorted(items, key=lambda i: i["start"])
+
+
 def write(name: str, items: list[dict]) -> None:
     out = ROOT / name
     try:
@@ -67,21 +107,22 @@ def write(name: str, items: list[dict]) -> None:
         pass
     data = {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "items": items}
     out.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{name}: wrote {len(items)} headlines")
+    print(f"{name}: wrote {len(items)} items")
 
 
 def main() -> int:
     failed = 0
-    for name, source in (("headlines.json", seven), ("headlines-nine.json", nine)):
+    sources = (("headlines.json", seven), ("headlines-nine.json", nine), ("captions-nine.json", nine_captions))
+    for name, source in sources:
         try:
             items = source()
             if not items:
-                raise ValueError("no headlines found")
+                raise ValueError("nothing found")
             write(name, items)
-        except Exception as exc:  # one source failing must not block the other
+        except Exception as exc:  # one source failing must not block the others
             print(f"{name}: {exc!r}", file=sys.stderr)
             failed += 1
-    return 1 if failed == 2 else 0
+    return 1 if failed == len(sources) else 0
 
 
 if __name__ == "__main__":
