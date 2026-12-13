@@ -65,53 +65,73 @@ body { display: grid; place-items: center; }
 /* ---------- black bottom bar ---------- */
 #bar { left: 17.3%; top: 81.25%; right: 0; bottom: 0; background: #000; color: #fff; }
 #ident { position: absolute; left: 1.2cqw; top: 50%; width: 7.6cqw; height: 7.6cqw; transform: translateY(-50%); display: grid; place-items: center;
-  font-weight: 700; font-size: 3.2cqw; letter-spacing: .03em; transition: opacity .5s; }
+  font-weight: 700; font-size: 3.2cqw; letter-spacing: .03em; transition: opacity .1s; }
 /* NetworkTen.svg is loaded into here twice: drawn in plain white on black (the usual state, as on the
    original) and in full colour, which shows briefly each time the bar comes back round. */
 #ident svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; transform-origin: 50% 50%; }
 #ident .logo-line path { fill: #000; }
 #ident .logo-line path.rim, #ident .logo-line path.word { fill: #fff; }
 #ident .logo-full { opacity: 0; }
-/* Coming back from Now / Next / Later, as timed from the 2005 footage: the colour logo grows out of a
-   point with a burst of light, holds for about four seconds, then a second burst turns it white. */
+/* Coming back from Now / Next / Later, frame-timed from the 2005 footage (5 seconds in all): a thin ring
+   grows out of a point and a blue disc fills it, a burst of light leaves the colour logo, which holds
+   for about 3.7 seconds, then a second burst turns it white. */
+#ident .seed { position: absolute; inset: 0; border-radius: 50%; opacity: 0; pointer-events: none;
+  background: radial-gradient(circle closest-side, transparent 0, transparent 79%, #d6cc52 81%, #d6cc52 87%, transparent 88.5%, transparent 91.5%, #d6cc52 93%, #d6cc52 98.5%, transparent 100%); }
+#ident .seed b { position: absolute; inset: 15%; border-radius: 50%; opacity: 0; background: radial-gradient(circle at 50% 42%, #2b45dc 0%, #0b1a98 65%, #060d60 100%); }
 #ident::after { content: ""; position: absolute; inset: -18%; border-radius: 50%; opacity: 0; pointer-events: none; mix-blend-mode: screen;
   background:
-    radial-gradient(ellipse 50% 5% at 50% 50%, #fff 0%, rgba(200,240,255,.8) 45%, transparent 100%),
-    radial-gradient(ellipse 5% 50% at 50% 50%, #fff 0%, rgba(200,240,255,.8) 45%, transparent 100%),
-    radial-gradient(circle at 50% 50%, #fff 0%, #eafaff 16%, rgba(130,215,255,.95) 32%, rgba(40,150,255,.6) 50%, rgba(30,120,255,0) 68%); }
-#ident.flash .logo-full { animation: ten-full 4.6s linear var(--flash-at, 0s) both var(--flash-run, running); }
-#ident.flash .logo-line { animation: ten-line 4.6s linear var(--flash-at, 0s) both var(--flash-run, running); }
-#ident.flash::after { animation: ten-burst 4.6s linear var(--flash-at, 0s) both var(--flash-run, running); }
-@keyframes ten-full {
-  0%   { opacity: 0; transform: scale(.06); }
-  5%   { opacity: 1; transform: scale(.22); }
-  11%  { opacity: 1; transform: scale(1); }
-  89%  { opacity: 1; transform: scale(1); }
-  92%, 100% { opacity: 0; transform: scale(1); }
+    radial-gradient(circle closest-side, transparent 69%, rgba(160,240,255,.9) 72.5%, transparent 76%, transparent 80%, rgba(120,225,245,.7) 83%, transparent 86%),
+    radial-gradient(ellipse 50% 9% at 50% 50%, #fff 0%, #fff 35%, rgba(200,240,255,.8) 60%, transparent 100%),
+    radial-gradient(ellipse 6% 46% at 50% 50%, #fff 0%, #fff 30%, rgba(200,240,255,.8) 55%, transparent 100%),
+    radial-gradient(circle closest-side, #fff 0%, #fff 36%, #dff8ff 47%, rgba(120,215,255,.9) 58%, rgba(40,150,255,.45) 68%, rgba(30,120,255,0) 80%); }
+#ident.flash .logo-full { animation: ten-full 5s linear var(--flash-at, 0s) both var(--flash-run, running); }
+#ident.flash .logo-line { animation: ten-line 5s linear var(--flash-at, 0s) both var(--flash-run, running); }
+#ident.flash .seed { animation: ten-seed 5s linear var(--flash-at, 0s) both var(--flash-run, running); }
+#ident.flash .seed b { animation: ten-seed-disc 5s linear var(--flash-at, 0s) both var(--flash-run, running); }
+#ident.flash::after { animation: ten-burst 5s linear var(--flash-at, 0s) both var(--flash-run, running); }
+@keyframes ten-seed {
+  0%, 1.8% { opacity: 0; transform: scale(.1); }
+  2.4%  { opacity: .55; transform: scale(.16); }
+  4%    { opacity: .85; transform: scale(.32); }
+  7%    { opacity: 1; transform: scale(.42); }
+  10%   { opacity: 1; transform: scale(.55); }
+  13%   { opacity: 1; transform: scale(.75); }
+  15%   { opacity: 1; transform: scale(1); }
+  16.5%, 100% { opacity: 0; transform: scale(1); }
 }
-@keyframes ten-line { 0%, 89% { opacity: 0; } 93%, 100% { opacity: 1; } }
+@keyframes ten-seed-disc { 0%, 5% { opacity: 0; } 8%, 100% { opacity: 1; } }
+@keyframes ten-full { 0%, 14.5% { opacity: 0; } 16.5%, 95% { opacity: 1; } 97%, 100% { opacity: 0; } }
+@keyframes ten-line { 0%, 96.5% { opacity: 0; } 98.5%, 100% { opacity: 1; } }
 @keyframes ten-burst {
-  0%, 6%  { opacity: 0; transform: scale(.25); }
-  11%     { opacity: 1; transform: scale(1.05); }
-  18%     { opacity: 0; transform: scale(1.25); }
-  84%     { opacity: 0; transform: scale(.5); }
-  89%     { opacity: 1; transform: scale(1.1); }
-  98%, 100% { opacity: 0; transform: scale(1.3); }
+  0%, 10.5% { opacity: 0; transform: scale(.55); }
+  13%    { opacity: .6; transform: scale(.8); }
+  15%    { opacity: 1; transform: scale(1); }
+  17%    { opacity: 1; transform: scale(1.15); }
+  18.6%  { opacity: .5; transform: scale(1.12); }
+  20%    { opacity: 0; transform: scale(1.1); }
+  91.5%  { opacity: 0; transform: scale(.8); }
+  93%    { opacity: .45; transform: scale(.9); }
+  94.5%  { opacity: 1; transform: scale(1); }
+  97.6%  { opacity: 1; transform: scale(1.12); }
+  98.8%  { opacity: .45; transform: scale(1.05); }
+  99.8%, 100% { opacity: 0; transform: scale(1); }
 }
-@media (prefers-reduced-motion: reduce) { #ident.flash::after { animation: none; } }
-#info { position: absolute; right: 15.6cqw; top: 0; bottom: 0; transition: opacity .5s; }
+@media (prefers-reduced-motion: reduce) { #ident.flash::after, #ident.flash .seed { animation: none; } }
+#info { position: absolute; right: 15.6cqw; top: 0; bottom: 0; transition: opacity .1s; }
 #date { position: absolute; right: 0; top: 1.45cqw; color: #cfcfcf; font-size: 2.55cqw; line-height: 1; white-space: nowrap; letter-spacing: .01em; }
 #wx { position: absolute; right: 0; top: 4.3cqw; display: flex; align-items: center; gap: 1.3cqw; color: #cfcfcf; font-size: 2.25cqw; white-space: nowrap; }
 #wx-text { transition: opacity .4s; }
 #wx-icon { width: 6.6cqw; height: 4.7cqw; background: #fff; display: grid; place-items: center; }
 #wx-icon svg { height: 4.3cqw; width: 4.3cqw; display: block; }
 
-#nnl { position: absolute; left: 1.2cqw; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 1cqw; opacity: 0; transition: opacity .5s; }
+#nnl { position: absolute; left: 1.2cqw; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 1cqw; opacity: 0; transition: opacity .1s; }
 #badge { width: 7.3cqw; height: 7.3cqw; border-radius: 50%; background: #fff; color: #000; display: grid; place-items: center; flex: none;
   font-weight: 700; font-size: 3.1cqw; line-height: 1; letter-spacing: 0; overflow: hidden; }
 #badge span { display: inline-block; white-space: nowrap; }
 #nnl-title { width: 54cqw; overflow: hidden; font-weight: 500; font-size: 3.75cqw; text-transform: uppercase; white-space: nowrap; letter-spacing: .01em; }
 #bar.show-nnl #ident, #bar.show-nnl #info { opacity: 0; }
-#bar.show-nnl #nnl { opacity: 1; }
+/* cuts as in the footage: the logo and weather drop out, a beat of black, then the badge is simply there */
+#bar.show-nnl #nnl { opacity: 1; transition: opacity 0s .25s; }
+#bar.logo-in #info { opacity: 0; }
 
 @media (prefers-reduced-motion: reduce) { #list-track { animation-duration: 900s !important; } }

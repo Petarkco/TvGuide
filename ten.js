@@ -241,7 +241,9 @@
     if (step < cities) {
       if (step === 0 && bar.classList.contains('show-nnl')) {   // back from Now / Next / Later: colour flash
         $('ident').classList.add('flash');
-        setTimeout(() => $('ident').classList.remove('flash'), 4700);
+        setTimeout(() => $('ident').classList.remove('flash'), 5100);
+        bar.classList.add('logo-in');                           // date and weather come back two seconds in
+        setTimeout(() => bar.classList.remove('logo-in'), 2100);
       }
       bar.classList.remove('show-nnl');
       showCity(step);
@@ -259,8 +261,7 @@
       setFitted($('nnl-title'), p.title);
     };
     if (bar.classList.contains('show-nnl')) {
-      $('nnl').style.opacity = '0';
-      setTimeout(() => { swap(); $('nnl').style.opacity = ''; }, 450);
+      swap();                                                   // a straight cut from one to the next
     } else {
       swap();
       bar.classList.add('show-nnl');
@@ -340,6 +341,9 @@
       copy.setAttribute('aria-hidden', 'true');
       ident.appendChild(copy);
     }
+    const seed = el('i', 'seed');                               // the ring and disc the colour logo grows from
+    seed.appendChild(el('b'));
+    ident.appendChild(seed);
     ident.setAttribute('aria-label', 'Ten');
     // The white version: the file's outer disc is painted white and the disc inside it black, which
     // leaves a solid white ring; the lettering is solid white.
