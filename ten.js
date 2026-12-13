@@ -250,7 +250,12 @@
     const which = step - cities, p = [nowP, nextP, laterP][which];
     if (!p) { bar.classList.remove('show-nnl'); return; }
     const swap = () => {
-      $('badge').textContent = ['NOW', 'NEXT', 'LATER'][which];
+      // big lettering; a longer word is narrowed so it still sits inside the disc
+      const badge = $('badge'), word = el('span', null, ['NOW', 'NEXT', 'LATER'][which]);
+      badge.textContent = '';
+      badge.appendChild(word);
+      const room = badge.clientWidth * 0.84;
+      if (word.offsetWidth > room) word.style.transform = `scaleX(${room / word.offsetWidth})`;
       setFitted($('nnl-title'), p.title);
     };
     if (bar.classList.contains('show-nnl')) {
