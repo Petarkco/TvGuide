@@ -175,7 +175,9 @@
     box.style.opacity = '0';
     setTimeout(() => {
       box.querySelector('b').textContent = p.title;
-      box.querySelector('span').textContent = `${fmtTime(p.start).replace(':', '.')} ${tonight.length ? 'TONIGHT' : 'NEXT'}`;
+      // outside prime time the tile falls back to the next two programmes: label them NEXT and LATER
+      const tag = tonight.length ? 'TONIGHT' : p === nextP ? 'NEXT' : 'LATER';
+      box.querySelector('span').textContent = `${fmtTime(p.start).replace(':', '.')} ${tag}`;
       box.style.opacity = '1';
     }, 700);
   }
