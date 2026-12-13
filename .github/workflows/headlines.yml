@@ -1,0 +1,32 @@
+name: Update headlines
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"   # every 15 minutes (GitHub may run these late)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: headlines
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python tools/update_headlines.py
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain headlines.json)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add headlines.json
+            git commit -m "Update headlines"
+            git push
+          fi

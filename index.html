@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven Guide (2002 re-creation)</title>
+<meta name="description" content="A fan re-creation of the 2002 digital TV programme guide layout, driven by live schedule, headline and weather data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500;700;800&family=Josefin+Sans:ital,wght@1,700&family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="guide.css">
+</head>
+<body>
+<main id="stage" aria-label="Seven Guide">
+  <div class="bg-top"></div>
+  <div class="bg-left"></div>
+  <div class="bg-strip"></div>
+  <div class="bg-right"></div>
+  <div class="rule rule-top"></div>
+  <div class="rule rule-mid"></div>
+
+  <div id="head"><div id="day">&nbsp;</div><div id="date">&nbsp;</div></div>
+  <div class="nn" id="now-row"><span class="lbl">Now:</span><span class="tm"></span><span class="ttl"></span></div>
+  <div class="nn" id="next-row"><span class="lbl">Next:</span><span class="tm"></span><span class="ttl"></span></div>
+
+  <div id="tv" title="Click to turn sound on or off">
+    <video id="video" playsinline></video>
+    <div class="hint">CLICK FOR SOUND</div>
+  </div>
+
+  <div id="sched"><div id="sched-track"></div></div>
+
+  <div id="bloom"></div>
+  <div id="tonight-h">TONIGHT</div>
+  <div id="tonight"></div>
+
+  <div id="tab">headlines</div>
+  <div id="clock">&nbsp;</div>
+  <div id="ticker"><div id="ticker-track"></div></div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script src="guide.js"></script>
+</body>
+</html>

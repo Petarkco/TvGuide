@@ -1,0 +1,11 @@
+# reference material, not part of the site
+*.mkv
+videoframe_*.png
+
+# only the font files the page actually loads are published
+fonts/*
+!fonts/GillSans Condensed.otf
+!fonts/GillSans Condensed Bold.otf
+!fonts/Gill Sans Light.otf
+!fonts/Gill Sans Bold.otf
+!fonts/Gill Sans Bold Italic.otf
