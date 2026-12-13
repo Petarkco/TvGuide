@@ -47,9 +47,9 @@ body { display: grid; place-items: center; }
 
 /* ---------- section bars ---------- */
 .bar { height: 3.6%; font-size: 1.75cqw; line-height: 3.75cqh; white-space: nowrap; text-shadow: 0.13cqw 0.13cqw 0 rgba(40, 10, 0, .8); }
-.bar-now  { left: 0; top: 14.6%; width: 24.4%; text-align: right; padding-right: 2.2cqw;
+.bar-now  { left: 0; top: 14.6%; width: 23.2%; text-align: right; padding-right: 1.05cqw; box-shadow: .12cqw .12cqw 0 rgba(0, 0, 25, .85);
   background: linear-gradient(90deg, rgba(120,10,30,0) 0%, #8c1226 14%, #c41a22 60%, #e8262a 100%); }
-.bar-next { left: 0; top: 51.2%; width: 24.4%; text-align: right; padding-right: 1.7cqw;
+.bar-next { left: 0; top: 51.2%; width: 23.2%; text-align: right; padding-right: .45cqw; box-shadow: .12cqw .12cqw 0 rgba(0, 0, 25, .85);
   background: linear-gradient(90deg, rgba(150,80,20,0) 0%, #a85f22 14%, #d9822e 60%, #f0a040 100%); }
 .bar-tonight { left: 56.7%; top: 14.8%; right: 0; padding-left: .6cqw;
   background: linear-gradient(90deg, #f0a040 0%, #dd8a34 35%, #b56a3a 62%, rgba(150,80,60,.25) 88%, rgba(150,80,60,0) 100%); }
@@ -61,7 +61,10 @@ body { display: grid; place-items: center; }
   background: linear-gradient(180deg, #1a4fd0, #1642bd); }
 #now-row  { top: 18.2%; }
 #next-row { top: 54.8%; }
-.row .tm, .lrow .tm { width: 6.1cqw; flex: none; text-align: right; padding-right: 1.15cqw; }
+/* the time column ends where the NOW / NEXT bars end */
+.row .tm, .lrow .tm { width: 5.5cqw; flex: none; text-align: right; padding-right: .75cqw; }
+.row .ttl, .lrow .ttl { padding-left: .6cqw; }
+.lrow .tm { align-self: stretch; display: flex; align-items: center; justify-content: flex-end; background: rgba(6, 22, 125, .6); }
 .row .ttl, .lrow .ttl { flex: 1; overflow: hidden; }
 .row .rt { min-width: 3.3cqw; flex: none; text-align: center; padding: 0 .8cqw; }
 .fit { display: inline-block; transform-origin: left center; white-space: nowrap; }
@@ -76,7 +79,7 @@ body { display: grid; place-items: center; }
 #tv:hover .hint, #tv.msg .hint, #tv.quiet .hint { opacity: 1; }
 
 /* ---------- later today: steps up one row at a time ---------- */
-#later { left: 17.7%; top: 60.6%; width: 37.8%; height: 16.46cqw; overflow: hidden; }
+#later { left: 17.7%; top: 60.6%; width: 37.8%; height: 16.46cqw; overflow: hidden; background: rgba(6, 22, 125, .45); }   /* dark lines between rows */
 #later-track { transition: transform .9s ease-in-out, opacity .35s; }
 .lrow { height: 3.65cqw; margin-bottom: .62cqw; display: flex; align-items: center; font-size: 1.6cqw; white-space: nowrap;
   background: linear-gradient(180deg, #1a4fd0, #1642bd); }
