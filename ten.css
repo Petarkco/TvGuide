@@ -22,15 +22,16 @@ body { display: grid; place-items: center; }
   background: url("ten-portrait.jpg") center top / cover no-repeat,
     radial-gradient(ellipse 90% 60% at 40% 30%, #3a3a3e 0%, #18181a 55%, #050506 100%); }
 /* the hairline between the left column and the rest is dark grey rather than black */
-#portrait, #caption { box-shadow: .16cqw 0 0 #2b2f33; }
+#portrait, #caption { box-shadow: .235cqw 0 0 #2b3034; }
 #caption { left: 0; top: 81.25%; width: 17.3%; height: 18.75%; background: #565656; color: #d8d8d8;
   font-weight: 600; font-size: 2.25cqw; line-height: 1.05; text-align: right; padding: 1.1cqw .8cqw 0 .6cqw; overflow: hidden; }
 #caption span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
 /* ---------- blue name strip ---------- */
-#strip { left: 17.45%; top: 0; width: 9.95%; height: 81.25%; overflow: hidden; color: #fff;
+#strip { left: 17.535%; top: 0; width: 9.865%; height: 81.25%; overflow: hidden; color: #fff;
   /* a pale steel edge down the left side, then the blue, lightening at the right, as in the footage */
-  background: linear-gradient(90deg, #6d8ea6 0, #6d8ea6 .42cqw, #2f93e2 .5cqw, #2b8de0 82%, #58aeee 100%); }
+  background: linear-gradient(90deg, #6d8ea6 0, #6d8ea6 .5cqw, #2f93e2 .58cqw, #2b8de0 82%, #58aeee 100%); }
+#strip::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: .47cqw; background: linear-gradient(180deg, #4a7fb4 0, #4a7fb4 50%, #030b3a 50%); }
 #strip .digital { position: absolute; left: 0; right: .9cqw; top: 3.75cqw; text-align: right; font-weight: 700; font-size: 3.05cqw; line-height: 1; letter-spacing: .01em; }
 #strip .name { position: absolute; left: 50%; bottom: .6cqw; transform-origin: left bottom; transform: rotate(-90deg) translateY(50%) scaleX(.79);
   white-space: nowrap; font-weight: 700; font-size: 9.6cqw; line-height: 1; letter-spacing: -.012em; margin-left: .25cqw; }
@@ -64,8 +65,8 @@ body { display: grid; place-items: center; }
 #promo-text span { display: block; font-weight: 500; font-size: 2.3cqw; text-transform: uppercase; letter-spacing: .03em; margin-top: .35cqw; }
 
 /* ---------- black bottom bar ---------- */
-#bar { left: 17.3%; top: 81.25%; right: 0; bottom: 0; background: #000; color: #fff; }
-#ident { position: absolute; left: 1.2cqw; top: 50%; width: 7.6cqw; height: 7.6cqw; transform: translateY(-50%); display: grid; place-items: center;
+#bar { left: 17.535%; top: 81.25%; right: 0; bottom: 0; background: #000; color: #fff; }
+#ident { position: absolute; left: .97cqw; top: 50%; width: 7.6cqw; height: 7.6cqw; transform: translateY(-50%); display: grid; place-items: center;
   font-weight: 700; font-size: 3.2cqw; letter-spacing: .03em; transition: opacity .5s; }
 /* NetworkTen.svg is loaded into here twice: drawn in plain white on black (the usual state, as on the
    original) and in full colour, which shows briefly each time the bar comes back round. */
@@ -107,7 +108,7 @@ body { display: grid; place-items: center; }
 #wx-icon { width: 6.6cqw; height: 4.7cqw; background: #fff; display: grid; place-items: center; }
 #wx-icon svg { height: 4.3cqw; width: 4.3cqw; display: block; }
 
-#nnl { position: absolute; left: 1.2cqw; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 1cqw; opacity: 0; transition: opacity .5s; }
+#nnl { position: absolute; left: .97cqw; top: 50%; transform: translateY(-50%); display: flex; align-items: center; gap: 1cqw; opacity: 0; transition: opacity .5s; }
 #badge { width: 7.3cqw; height: 7.3cqw; border-radius: 50%; background: #fff; color: #000; display: grid; place-items: center; flex: none;
   font-weight: 700; font-size: 3.1cqw; line-height: 1; letter-spacing: 0; overflow: hidden; }
 #badge span { display: inline-block; white-space: nowrap; }
