@@ -18,10 +18,10 @@ body { display: grid; place-items: center; }
 #stage > * { position: absolute; }
 
 /* ---------- left column ---------- */
-#portrait { left: 0; top: 0; width: 17.3%; height: 81.25%;
-  background: url("ten-portrait.jpg") center top / cover no-repeat,
-    radial-gradient(ellipse 90% 60% at 40% 30%, #3a3a3e 0%, #18181a 55%, #050506 100%); }
-/* the hairline between the left column and the rest is dark grey rather than black */
+/* promo pictures for one show at a time, named in the grey box underneath */
+#portrait { left: 0; top: 0; width: 17.3%; height: 81.25%; overflow: hidden;
+  background: radial-gradient(ellipse 90% 60% at 40% 30%, #3a3a3e 0%, #18181a 55%, #050506 100%); }
+#portrait img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; }
 #caption { left: 0; top: 81.25%; width: 17.3%; height: 18.75%; background: #565656; color: #d8d8d8;
   font-weight: 600; font-size: 2.25cqw; line-height: 1.05; text-align: right; padding: 1.1cqw .8cqw 0 .6cqw; overflow: hidden; }
 #caption span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }

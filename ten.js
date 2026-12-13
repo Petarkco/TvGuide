@@ -117,7 +117,6 @@
     nowP = idx >= 0 ? programs[idx] : null;
     nextP = programs[idx >= 0 ? idx + 1 : from] || null;
     laterP = programs[idx >= 0 ? idx + 2 : from + 1] || null;
-    $('caption').firstElementChild.textContent = nowP ? nowP.title : '';
 
     // tonight's line-up feeds the promo tile
     tonight = programs.filter(p => p.start >= `${now.date} 18:00:00` && p.start <= `${now.date} 22:30:00` && p.start > now.stamp);
@@ -268,6 +267,73 @@
     }
   }
 
+  /* ---------- left column: promo pictures ---------- */
+  // As on the original: portraits for one promoted show at a time, each held eight seconds and cut to
+  // the next, with the show's name in the grey box. Pictures come from promos/promos.json if the site
+  // has one ([{ "title": "...", "images": ["promos/a.jpg", ...] }]); otherwise cast portraits for the
+  // coming programmes are looked up on TVmaze.
+  const PROMO_HOLD = 8000, PROMO_SHOWS = 3, PROMO_PICS = 6;
+  let promos = [], promoShow = 0, promoPic = -1, promosAsked = false;
+  const plain = s => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '');
+  const getJson = url => fetch(url).then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)));
+
+  async function castPortraits(title) {
+    const key = 'ten-promo:' + plain(title);
+    try { const hit = sessionStorage.getItem(key); if (hit) return JSON.parse(hit); } catch (e) { /* no storage */ }
+    let pics = [];
+    const found = await getJson('https://api.tvmaze.com/search/shows?q=' + encodeURIComponent(title));
+    const same = found.map(f => f.show).filter(s => s && plain(s.name) === plain(title));
+    const onTen = s => /\b10\b|ten/i.test(((s.network || s.webChannel || {}).name) || '');
+    const show = same.find(onTen) || same.find(s => s.status === 'Running') || same[0];
+    if (show) {
+      const cast = await getJson(`https://api.tvmaze.com/shows/${show.id}/cast`);
+      for (const c of cast) {
+        const img = (c.character && c.character.image) || (c.person && c.person.image);
+        const url = img && (img.original || img.medium);
+        if (url && /^https:\/\/static\.tvmaze\.com\//.test(url) && !pics.includes(url)) pics.push(url);
+        if (pics.length >= PROMO_PICS) break;
+      }
+    }
+    try { sessionStorage.setItem(key, JSON.stringify(pics)); } catch (e) { /* no storage */ }
+    return pics;
+  }
+
+  async function loadPromos() {
+    if (promosAsked || !programs.length) return;
+    promosAsked = true;
+    try {
+      const own = await getJson('promos/promos.json');
+      promos = own.filter(p => p && p.title && Array.isArray(p.images) && p.images.length)
+        .map(p => ({ title: String(p.title), images: p.images.map(String) }));
+    } catch (e) { /* no pictures supplied with the site */ }
+    if (!promos.length) {
+      const now = sydneyParts().stamp, titles = [];
+      for (const p of [...tonight, ...programs.filter(p => p.end > now)]) {
+        if (!titles.includes(p.title)) titles.push(p.title);
+      }
+      for (const title of titles.slice(0, 14)) {
+        try {
+          const images = await castPortraits(title);
+          if (images.length >= 2) promos.push({ title, images });
+        } catch (e) { break; }                                  // the look-up is down: stop asking
+        if (promos.length >= PROMO_SHOWS) break;
+      }
+    }
+    if (promos.length) { stepPortrait(); setInterval(stepPortrait, PROMO_HOLD); }
+  }
+
+  function stepPortrait() {
+    let show = promos[promoShow];
+    if (++promoPic >= show.images.length) { promoPic = 0; promoShow = (promoShow + 1) % promos.length; show = promos[promoShow]; }
+    const next = new Image();
+    next.alt = '';
+    next.onload = () => {                                       // a straight cut once the picture is ready
+      $('portrait').replaceChildren(next);
+      $('caption').firstElementChild.textContent = show.title;
+    };
+    next.src = show.images[promoPic];
+  }
+
   /* ---------- live picture ---------- */
   function startVideo() {
     const video = $('video'), tv = $('tv'), hint = tv.querySelector('.hint');
@@ -372,7 +438,7 @@
   renderGuide();
   startVideo();
 
-  const refreshEpg = () => loadEpg().then(() => { renderGuide(); if (promoIdx < 0) stepPromo(); })
+  const refreshEpg = () => loadEpg().then(() => { renderGuide(); if (promoIdx < 0) stepPromo(); loadPromos(); })
     .catch(e => console.warn('Guide data unavailable:', e));
   refreshEpg();
   loadWeather();
