@@ -101,7 +101,7 @@
   }
 
   const PARTS = [
-    ['Morning', '06:00:00', '12:00:00'],
+    ['Morning', '05:00:00', '12:00:00'],   // from 5am so the breakfast shows are included
     ['Afternoon', '12:00:00', '18:00:00'],
     ['Evening', '18:00:00', '24:00:00']
   ];
