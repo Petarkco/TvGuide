@@ -66,7 +66,7 @@ body { display: grid; place-items: center; }
 /* ---------- live picture ---------- */
 #tv-panel { left: 17.7%; top: 22%; width: 37.8%; height: 29%; background: #0a1c86; }
 #tv { left: 23.1%; top: 22.9%; width: 27%; height: calc((27cqw - .44cqw) * 9 / 16 + .44cqw); background: #000; border: .22cqw solid #fff; overflow: hidden; cursor: pointer; }
-#tv video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; transition: transform .6s ease; }
+#tv video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
 #tv .hint { position: absolute; left: 0; right: 0; bottom: 0; padding: .4cqw .6cqw; font-size: 1cqw; text-align: center; letter-spacing: .04em;
   background: linear-gradient(transparent, rgba(0,0,0,.7)); opacity: 0; transition: opacity .25s; text-shadow: none; }
 #tv:hover .hint, #tv.msg .hint, #tv.quiet .hint { opacity: 1; }

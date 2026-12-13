@@ -299,58 +299,11 @@
     });
   }
 
-  /* ---------- fill the window when the broadcast itself is letterboxed ----------
-     Films are often sent with black bars above and below inside the 16:9 picture. Every couple of
-     seconds a tiny copy of the frame is checked for solid black rows at the top and bottom; when the
-     same bars are seen several times running, the picture is enlarged just enough to push them out of
-     the window (trimming the sides to match), and it goes back when full-height pictures return. */
-  function watchLetterbox() {
-    const video = $('video');
-    const W = 96, H = 54, DARK = 22, NEEDED = 3;
-    const canvas = document.createElement('canvas');
-    canvas.width = W; canvas.height = H;
-    const ctx = canvas.getContext('2d', { willReadFrequently: true });
-    let applied = 0, candidate = 0, seen = 0;
-
-    const measure = () => {
-      ctx.drawImage(video, 0, 0, W, H);
-      const px = ctx.getImageData(0, 0, W, H).data;
-      const rowDark = y => {
-        for (let x = 4; x < W - 4; x++) {
-          const i = (y * W + x) * 4;
-          if (px[i] > DARK || px[i + 1] > DARK || px[i + 2] > DARK) return false;
-        }
-        return true;
-      };
-      let top = 0, bottom = 0;
-      while (top < H / 2 && rowDark(top)) top++;
-      if (top >= H / 2) return null;                 // whole frame is dark: says nothing either way
-      while (bottom < H / 2 && rowDark(H - 1 - bottom)) bottom++;
-      if (Math.abs(top - bottom) > 1) return 0;      // not a matched pair of bars
-      const rows = Math.min(top, bottom) * 2;
-      return rows >= 2 && rows <= H * 0.3 ? rows : 0;
-    };
-
-    const timer = setInterval(() => {
-      if (video.readyState < 2 || video.paused) return;
-      let rows;
-      try { rows = measure(); } catch (e) { clearInterval(timer); return; }   // frame not readable in this browser
-      if (rows === null) return;
-      if (rows === candidate) seen++; else { candidate = rows; seen = 1; }
-      if (seen >= NEEDED && candidate !== applied) {
-        applied = candidate;
-        // one extra row of margin covers the soft edge where bar meets picture
-        video.style.transform = applied ? `scale(${(H / (H - applied - 1)).toFixed(4)})` : '';
-      }
-    }, 2000);
-  }
-
   /* ---------- go ---------- */
   window.addEventListener('resize', () => document.querySelectorAll('.ttl').forEach(fit));
 
   renderGuide();
   startVideo();
-  watchLetterbox();
 
   const refreshEpg = () => loadEpg().then(renderGuide).catch(e => console.warn('Guide data unavailable:', e));
   refreshEpg();
