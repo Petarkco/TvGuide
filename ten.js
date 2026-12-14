@@ -121,8 +121,10 @@
     // tonight's line-up feeds the promo tile
     tonight = programs.filter(p => p.start >= `${now.date} 18:00:00` && p.start <= `${now.date} 22:30:00` && p.start > now.stamp);
 
-    // The scrolling list: the next 24 hours, with a heading at each change of daypart.
-    const horizon = addHours(now.stamp, 24);
+    // The scrolling list: 24 hours from the first programme shown, with a heading at each change of
+    // daypart. Counted from that programme's start, not the clock, so tomorrow's showing in the same
+    // slot is left off and the loop doesn't put the same programme either side of the join.
+    const horizon = addHours((programs[from] || { start: now.stamp }).start, 24);
     const rows = [];
     let part = '';
     for (const p of programs.slice(from)) {
@@ -270,29 +272,52 @@
   /* ---------- left column: promo pictures ---------- */
   // As on the original: portraits for one promoted show at a time, each held eight seconds and cut to
   // the next, with the show's name in the grey box. Pictures come from promos/promos.json if the site
-  // has one ([{ "title": "...", "images": ["promos/a.jpg", ...] }]); otherwise cast portraits for the
-  // coming programmes are looked up on TVmaze.
-  const PROMO_HOLD = 8000, PROMO_SHOWS = 3, PROMO_PICS = 6;
+  // has one ([{ "title": "...", "images": ["promos/a.jpg", ...] }]); otherwise the hosts of Ten's
+  // flagship shows are looked up on TVmaze, the ones in this week's guide first.
+  const PROMO_HOLD = 8000, PROMO_SHOWS = 6, PROMO_PICS = 6;
+  // Pinned to TVmaze show ids, since a title search finds the US and UK versions of the same format.
+  // `hosts` (optional) names the people to show, for when TVmaze's cast list gets it wrong.
+  const FLAGSHIPS = [
+    { title: 'The Cheap Seats', tvmaze: 56463 },
+    { title: 'Have You Been Paying Attention?', tvmaze: 6527 },
+    { title: 'MasterChef Australia', tvmaze: 3160 },
+    { title: 'Deal Or No Deal', tvmaze: 72146 },
+    { title: 'Millionaire Hot Seat', tvmaze: 87431 },
+    { title: 'Australian Survivor', tvmaze: 6796 },
+    { title: 'The Amazing Race Australia', tvmaze: 71233 },
+    { title: 'Taskmaster Australia', tvmaze: 64522 },
+    { title: 'Sam Pang Tonight', tvmaze: 82669 },
+    { title: "Shaun Micallef's Parents' Evening", tvmaze: 94603 },
+    { title: 'Big Brother Australia', tvmaze: 87106 }
+  ];
   let promos = [], promoShow = 0, promoPic = -1, promosAsked = false;
   const plain = s => String(s).toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]/g, '');
   const getJson = url => fetch(url).then(r => r.ok ? r.json() : Promise.reject(new Error(r.status)));
 
-  async function castPortraits(title) {
-    const key = 'ten-promo:' + plain(title);
+  // TVmaze lists everyone who has ever fronted a show (Entertainment Tonight still carries Mary Hart),
+  // so the cast is narrowed to the current hosts: nobody who has died, no off-screen voices, and where
+  // TVmaze's editors have given some cast members a picture in the role, only those people, which
+  // marks the current line-up (MasterChef: Allen, Yeow, Novelli, Levin, not the 2009 judges).
+  function currentHosts(cast, names) {
+    const seen = new Set();
+    let hosts = cast.filter(c => c.person && !seen.has(c.person.id) && seen.add(c.person.id));
+    if (names) return hosts.filter(c => names.some(n => plain(n) === plain(c.person.name)));
+    hosts = hosts.filter(c => !c.person.deathday && !c.voice &&
+      !/narrat|voice/i.test((c.character && c.character.name) || ''));
+    const inRole = hosts.filter(c => c.character && c.character.image);
+    return inRole.length ? inRole : hosts;
+  }
+
+  async function hostPortraits(show) {
+    const key = 'ten-hosts:' + show.tvmaze;
     try { const hit = sessionStorage.getItem(key); if (hit) return JSON.parse(hit); } catch (e) { /* no storage */ }
-    let pics = [];
-    const found = await getJson('https://api.tvmaze.com/search/shows?q=' + encodeURIComponent(title));
-    const same = found.map(f => f.show).filter(s => s && plain(s.name) === plain(title));
-    const onTen = s => /\b10\b|ten/i.test(((s.network || s.webChannel || {}).name) || '');
-    const show = same.find(onTen) || same.find(s => s.status === 'Running') || same[0];
-    if (show) {
-      const cast = await getJson(`https://api.tvmaze.com/shows/${show.id}/cast`);
-      for (const c of cast) {
-        const img = (c.character && c.character.image) || (c.person && c.person.image);
-        const url = img && (img.original || img.medium);
-        if (url && /^https:\/\/static\.tvmaze\.com\//.test(url) && !pics.includes(url)) pics.push(url);
-        if (pics.length >= PROMO_PICS) break;
-      }
+    const pics = [];
+    const cast = await getJson(`https://api.tvmaze.com/shows/${show.tvmaze}/cast`);
+    for (const c of currentHosts(cast, show.hosts)) {
+      const img = (c.character && c.character.image) || c.person.image;
+      const url = img && (img.original || img.medium);
+      if (url && /^https:\/\/static\.tvmaze\.com\//.test(url) && !pics.includes(url)) pics.push(url);
+      if (pics.length >= PROMO_PICS) break;
     }
     try { sessionStorage.setItem(key, JSON.stringify(pics)); } catch (e) { /* no storage */ }
     return pics;
@@ -307,14 +332,15 @@
         .map(p => ({ title: String(p.title), images: p.images.map(String) }));
     } catch (e) { /* no pictures supplied with the site */ }
     if (!promos.length) {
-      const now = sydneyParts().stamp, titles = [];
-      for (const p of [...tonight, ...programs.filter(p => p.end > now)]) {
-        if (!titles.includes(p.title)) titles.push(p.title);
-      }
-      for (const title of titles.slice(0, 14)) {
+      // flagships in the guide come first, soonest first; the rest follow in list order
+      const now = sydneyParts().stamp;
+      const airs = f => (programs.find(p => p.end > now && plain(p.title) === plain(f.title)) || {}).start || '~';
+      const order = FLAGSHIPS.map((f, i) => ({ f, i, at: airs(f) }))
+        .sort((a, b) => a.at < b.at ? -1 : a.at > b.at ? 1 : a.i - b.i);
+      for (const { f } of order) {
         try {
-          const images = await castPortraits(title);
-          if (images.length >= 2) promos.push({ title, images });
+          const images = await hostPortraits(f);
+          if (images.length) promos.push({ title: f.title, images });
         } catch (e) { break; }                                  // the look-up is down: stop asking
         if (promos.length >= PROMO_SHOWS) break;
       }
