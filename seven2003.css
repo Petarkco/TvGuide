@@ -111,18 +111,28 @@ body { display: grid; place-items: center; }
   -webkit-mask: var(--sym) center / contain no-repeat; mask: var(--sym) center / contain no-repeat;
 }
 
-/* TONIGHT: orange letters with a white edge and a soft grey shadow, each flipping into place */
+/* TONIGHT: beveled metal gold letters, each turning about its upright axis, with one large soft
+   blue-grey shadow under the whole word, as in the 2003 footage */
 #tn-h {
-  position: absolute; left: 2.5cqw; top: 1.2cqh; display: flex; perspective: 30cqw;
-  font-weight: 500; font-size: 4cqw; line-height: 1; letter-spacing: .06em;
+  position: absolute; left: 2.5cqw; top: .75cqh; display: flex; perspective: 30cqw;
+  font-weight: 500; font-size: 4.1cqw; line-height: 1; letter-spacing: .06em;
+  filter: drop-shadow(.6cqw .5cqw .3cqw rgba(105,115,145,.62));
 }
-#tn-h span {   /* beveled metal gold and a large soft blue-grey shadow, sampled from the 2003 footage */
+#tn-h span {
   display: inline-block; transform-origin: 50% 55%;
   color: #f29a40;
-  background: linear-gradient(180deg, #a8682f 13%, #d08442 17.5%, #f99e41 26%, #fa9a3a 37%, #f4ab55 49%, #f5b957 62%, #eebd62 72%, #c89650 77%, #9c7038 80%);  /* stops placed over the capitals, which fill about 10-80% of the line */
+  /* two layers: a slanted sheen laid across the whole word (sized and placed per letter by the
+     script through --ww and --x, so each letter catches a different part of it), over uneven
+     upright bands of bronze, orange and gold placed on the capitals (about 10-80% of the line) */
+  background:
+    linear-gradient(103deg, rgba(255,236,190,0) 4%, rgba(255,232,180,.6) 14%, rgba(255,236,190,0) 24%,
+      rgba(150,80,20,0) 36%, rgba(150,80,20,.38) 46%, rgba(150,80,20,0) 54%,
+      rgba(255,226,160,0) 63%, rgba(255,226,160,.55) 74%, rgba(255,226,160,0) 84%,
+      rgba(160,90,25,.3) 94%, rgba(160,90,25,0) 100%) var(--x, 0) 0 / var(--ww, 100%) 100% no-repeat,
+    linear-gradient(180deg, #a8682f 13%, #d98840 17%, #fba443 23%, #ef8e32 30%, #fbb257 37%, #f2983a 45%,
+      #f7b85c 54%, #eca346 62%, #f7c56c 69%, #d9a050 75%, #9c7038 80%);
   -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-  -webkit-text-stroke: .05cqw #b0682a;
-  filter: drop-shadow(.5cqw .22cqw .22cqw rgba(120,135,170,.68));
+  -webkit-text-stroke: .11cqw #b0682a;
 }
 #tn-rule { position: absolute; left: 0; right: 0; top: 9.35cqh; height: .12cqw; background: #2a2f2e; }
 #tn-body { position: absolute; left: 0; right: 0; top: 9.5cqh; bottom: 0; overflow: hidden; }

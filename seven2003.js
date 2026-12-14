@@ -241,6 +241,9 @@
       h.setAttribute('aria-label', text);
       h.textContent = '';
       for (const ch of text) h.appendChild(el('span', null, ch));
+      // the sheen runs across the whole word: each letter shows its own stretch of it
+      h.style.setProperty('--ww', h.scrollWidth + 'px');
+      for (const s of h.children) s.style.setProperty('--x', -s.offsetLeft + 'px');
     }
     if (reduce()) return;
     if (first) {
