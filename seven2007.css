@@ -42,6 +42,10 @@ body { display: grid; place-items: center; }
     linear-gradient(180deg, #7d0905, #6a0603);
 }
 
+/* shooting stars through the news box and the dark panel beside it, as in the 2007 footage */
+#stars { left: 49.2%; top: 6.9%; right: 0; height: 17.7%; pointer-events: none; mix-blend-mode: screen; filter: blur(.08cqw); }
+@media (prefers-reduced-motion: reduce) { #stars { display: none; } }
+
 /* ---------- date, time and the 7 ---------- */
 #head { left: 9.6%; top: 8.6%; line-height: 1; white-space: nowrap; }
 #day   { font-family: Arial, Helvetica, sans-serif; font-size: 1.78cqw; color: #e2231a; letter-spacing: .02em; }
@@ -178,6 +182,31 @@ body { display: grid; place-items: center; }
     radial-gradient(ellipse 22% 30% at 85% 25%, rgba(240,80,60,.25), rgba(240,80,60,0) 70%),
     linear-gradient(90deg, #a10f0c 0%, #8a0b09 50%, #b2150f 100%);
 }
+/* smoky cloud drifting slowly across the weather panel, two layers at different speeds, as in the 2007 footage */
+#wx { overflow: hidden; }
+#wx > * { position: relative; z-index: 1; }
+#wx::before, #wx::after {
+  content: ""; position: absolute; top: -20%; left: 0; width: 200%; height: 140%; pointer-events: none;
+  background-repeat: repeat-x; animation: wx-drift 60s linear infinite;
+}
+#wx::before {
+  background-image:
+    radial-gradient(ellipse 9% 30% at 8% 35%, rgba(55,0,0,.75), rgba(60,0,0,0) 70%),
+    radial-gradient(ellipse 12% 26% at 24% 70%, rgba(255,90,70,.35), rgba(255,90,70,0) 70%),
+    radial-gradient(ellipse 10% 34% at 38% 30%, rgba(60,0,0,.7), rgba(70,0,0,0) 70%),
+    radial-gradient(ellipse 13% 24% at 47% 80%, rgba(45,0,0,.65), rgba(50,0,0,0) 70%);
+  background-size: 50% 100%;
+}
+#wx::after {
+  background-image:
+    radial-gradient(ellipse 8% 22% at 12% 75%, rgba(255,110,90,.22), rgba(255,110,90,0) 70%),
+    radial-gradient(ellipse 11% 30% at 30% 25%, rgba(80,0,0,.55), rgba(90,0,0,0) 70%),
+    radial-gradient(ellipse 9% 25% at 44% 55%, rgba(255,80,60,.2), rgba(255,80,60,0) 70%);
+  background-size: 50% 100%; animation-duration: 38s; filter: blur(.4cqw);
+}
+@keyframes wx-drift { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { #wx::before, #wx::after { animation: none; } }
+
 #wx-h { font-weight: 700; font-size: 1.75cqw; letter-spacing: .01em; white-space: nowrap; }
 #wx-h em { font-style: normal; color: #ffb43c; }
 #wx-body { display: flex; gap: .75cqw; margin-top: 1.1cqh; transition: opacity .3s; }

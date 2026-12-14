@@ -762,6 +762,8 @@
   /* ---------- go ---------- */
   renderClock();
   showClocks();
+  // shooting stars through the news box (streaks.js), the box and panel measured as 434 x 85 in the footage
+  if (window.startStreaks) startStreaks($('stars'), { w: 434, h: 85, globe: [230, 120, 240], rgb: '255,140,100', alpha: .6, width: [1.6, 2.6], every: [600, 1500], tail: .25 });
   startVideo();
 
   const refreshEpg = () => loadEpg().then(() => { renderClock(); return buildPromos(); })
