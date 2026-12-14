@@ -58,7 +58,11 @@ body { display: grid; place-items: center; }
   -webkit-background-clip: text; background-clip: text; color: transparent;
   filter: drop-shadow(0 .1cqw .1cqw rgba(60,0,0,.6));
 }
-.news-h small { font-family: "Guide Sans", "Gill Sans", sans-serif; font-weight: 700; font-size: 1.45cqw; }
+.news-h small {   /* on a dark band that fades in after SEVEN NEWS and runs to the box's right edge */
+  font-family: "Guide Sans", "Gill Sans", sans-serif; font-weight: 700; font-size: 1.45cqw; letter-spacing: .02em;
+  align-self: center; margin-right: -.4cqw; padding: .2cqw .45cqw .15cqw 4.5cqw;
+  background: linear-gradient(90deg, rgba(26,2,2,0) 0%, rgba(26,2,2,.8) 45%, #1d0303 100%);
+}
 #news-text {
   margin-top: .55cqw; font-weight: 700; font-size: 1.85cqw; line-height: 1.13;
   max-height: 2.26em; overflow: hidden; transition: opacity .4s;
@@ -75,11 +79,13 @@ body { display: grid; place-items: center; }
   background: linear-gradient(180deg, #e8262b 0%, #c0101a 55%, #8f0b12 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
   -webkit-text-stroke: .07cqw #b90f18;
+  transform-origin: left center;
 }
 #left-h.wipe span { animation: wipe .9s ease-out; }
 @keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
 /* the small red pointer that sweeps across as the heading changes */
 #left-h i {
+  position: absolute; left: calc(var(--end, 18cqw) + 1.2cqw); top: 50%; margin-top: -.75cqw;
   width: 0; height: 0; border-left: 1.3cqw solid transparent; border-right: 1.3cqw solid transparent;
   border-top: 1.5cqw solid #e2231a; opacity: 0;
 }
@@ -268,16 +274,9 @@ body { display: grid; place-items: center; }
 }
 .card.hd svg.swoosh { position: absolute; inset: 0; width: 100%; height: 100%; }
 .card.hd .day { position: absolute; left: 3.4cqw; top: 6.4cqh; font-weight: 600; font-size: 3.1cqw; letter-spacing: .02em; text-transform: uppercase; }
-.card.hd .mark { position: absolute; right: 4cqw; top: 3.4cqh; width: 15cqw; height: 13cqh; }
-.card.hd .mark .seven { position: absolute; left: 0; top: 0; height: 100%; width: auto; filter: drop-shadow(0 .15cqw .3cqw rgba(0,30,0,.5)); }
-/* the HD box sits at 2,307 - 234,398 in the 553 x 431 logo image: show only that part */
-.card.hd .mark .hdbox {
-  position: absolute; right: 0; bottom: 6%; width: 8.2cqw; aspect-ratio: 232 / 91; overflow: hidden;
-  filter: drop-shadow(0 .12cqw .25cqw rgba(0,30,0,.6));
-}
-.card.hd .mark .hdbox img {
-  position: absolute; width: calc(100% * 553 / 232); left: calc(-100% * 2 / 232); top: calc(-100% * 307 / 91);
-  filter: brightness(0) invert(1);
+.card.hd .mark {   /* measured from the 2007 footage */
+  position: absolute; right: 4.3cqw; top: 4.6cqh; width: 12.9cqw; height: auto;
+  filter: drop-shadow(0 .15cqw .35cqw rgba(0,30,0,.45));
 }
 .card.hd .row { position: absolute; left: 3.4cqw; right: 2cqw; top: 21.5cqh; display: flex; gap: 1cqw; }
 .card.hd .t { text-align: right; padding-right: 1cqw; border-right: .12cqw solid rgba(220,240,200,.55); }

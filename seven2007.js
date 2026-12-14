@@ -14,17 +14,19 @@
     ['Newcastle', -32.93, 151.78], ['Perth', -31.95, 115.86], ['Sydney', -33.87, 151.21],
     ['Townsville', -19.26, 146.82], ['Wollongong', -34.42, 150.89]
   ];
-  // The world clocks strip, also alphabetical, two at a time.
+  // The world clocks strip, screen by screen as in the 2007 footage: alphabetical, two at a time,
+  // with Los Angeles on its own.
   const CLOCKS = [
-    ['Athens', 'Europe/Athens'], ['Auckland', 'Pacific/Auckland'], ['Baghdad', 'Asia/Baghdad'],
-    ['Bangkok', 'Asia/Bangkok'], ['Beijing', 'Asia/Shanghai'], ['Berlin', 'Europe/Berlin'],
-    ['Brisbane', 'Australia/Brisbane'], ['Chicago', 'America/Chicago'], ['Dubai', 'Asia/Dubai'],
-    ['Hong Kong', 'Asia/Hong_Kong'], ['Jakarta', 'Asia/Jakarta'], ['Kabul', 'Asia/Kabul'],
-    ['London', 'Europe/London'], ['Los Angeles', 'America/Los_Angeles'], ['Melbourne', 'Australia/Melbourne'],
-    ['Moscow', 'Europe/Moscow'], ['Mumbai', 'Asia/Kolkata'], ['New York', 'America/New_York'],
-    ['Paris', 'Europe/Paris'], ['Perth', 'Australia/Perth'], ['Rome', 'Europe/Rome'],
-    ['Singapore', 'Asia/Singapore'], ['Sydney', 'Australia/Sydney'], ['Tehran', 'Asia/Tehran'],
-    ['Tokyo', 'Asia/Tokyo'], ['Wellington', 'Pacific/Auckland']
+    [['Baghdad', 'Asia/Baghdad'], ['Beijing', 'Asia/Shanghai']],
+    [['Brisbane', 'Australia/Brisbane'], ['Chicago', 'America/Chicago']],
+    [['Kabul', 'Asia/Kabul'], ['London', 'Europe/London']],
+    [['Los Angeles', 'America/Los_Angeles']],
+    [['Melbourne', 'Australia/Melbourne'], ['Moscow', 'Europe/Moscow']],
+    [['Mumbai', 'Asia/Kolkata'], ['New Delhi', 'Asia/Kolkata']],
+    [['New York', 'America/New_York'], ['Paris', 'Europe/Paris']],
+    [['Perth', 'Australia/Perth'], ['Rome', 'Europe/Rome']],
+    [['Singapore', 'Asia/Singapore'], ['Sydney', 'Australia/Sydney']],
+    [['Tehran', 'Asia/Tehran'], ['Tokyo', 'Asia/Tokyo']]
   ];
   const NOT_PROMOTED = /^(news|newsmagazine|current affairs|public affairs|shopping|infomercial|religious|talk)$/i;
 
@@ -291,8 +293,11 @@
   function setHeading(text) {
     if (text === heading) return;
     heading = text;
-    const h = $('left-h');
-    h.querySelector('span').textContent = text;
+    const h = $('left-h'), span = h.querySelector('span');
+    span.textContent = text;
+    // no wider than PROGRAM GUIDE was in the 2007 footage, about a quarter of the picture
+    squeeze(span, $('stage').clientWidth * 0.245);
+    h.style.setProperty('--end', span.getBoundingClientRect().width + 'px');   // where the pointer comes to rest
     h.classList.remove('wipe');
     void h.offsetWidth;   // restart the wipe
     h.classList.add('wipe');
@@ -389,9 +394,8 @@
   }
   function showClocks() {
     const box = $('cities');
-    const pair = [CLOCKS[clockIdx % CLOCKS.length], CLOCKS[(clockIdx + 1) % CLOCKS.length]];
     box.textContent = '';
-    for (const [name, tz] of pair) {
+    for (const [name, tz] of CLOCKS[clockIdx % CLOCKS.length]) {
       const s = el('span', null, name);
       s.appendChild(el('b', null, zoneTime(tz)));
       box.appendChild(s);
@@ -400,7 +404,7 @@
   function nextClocks() {
     const box = $('cities');
     box.classList.add('out');
-    setTimeout(() => { clockIdx = (clockIdx + 2) % CLOCKS.length; showClocks(); box.classList.remove('out'); }, 300);
+    setTimeout(() => { clockIdx = (clockIdx + 1) % CLOCKS.length; showClocks(); box.classList.remove('out'); }, 300);
   }
 
   /* ---------- weather: each place's today, tomorrow and three days ---------- */
@@ -536,17 +540,10 @@
   function hdCard(p) {
     const c = el('div', 'card hd');
     c.innerHTML = SWOOSH;   // fixed decoration only
-    // the 7, and the HD box cut from Seven's 2004 "7 HD digital" logo, turned white for the green card
-    const mark = el('div', 'mark');
-    const seven = el('img', 'seven');
-    seven.src = 'Seven_(2003).svg';
-    seven.alt = '';
-    const hd = el('div', 'hdbox');
-    const hdImg = el('img');
-    hdImg.src = '7HDdigital_2004.webp';
-    hdImg.alt = 'HD';
-    hd.appendChild(hdImg);
-    mark.append(seven, hd);
+    // Seven's glossy 7HD logo of the time, as on the card in the 2007 footage
+    const mark = el('img', 'mark');
+    mark.src = '7HD_Glossy.webp';
+    mark.alt = '7HD';
     const row = el('div', 'row');
     const t = el('div', 't');
     t.append(el('b', null, fmtTime(p.start)), el('small', null, ampm(p.start).toUpperCase()));
