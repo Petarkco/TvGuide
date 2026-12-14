@@ -1,0 +1,551 @@
+{
+ "updated": "2026-12-14T02:13:01Z",
+ "items": [
+  {
+   "title": "It's Academic",
+   "start": "2026-12-13 04:30:00",
+   "end": "2026-12-13 05:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Million Dollar Minute",
+   "start": "2026-12-13 05:00:00",
+   "end": "2026-12-13 05:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Million Dollar Minute",
+   "start": "2026-12-13 05:30:00",
+   "end": "2026-12-13 06:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-13 06:00:00",
+   "end": "2026-12-13 07:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Weekend Sunrise",
+   "start": "2026-12-13 07:00:00",
+   "end": "2026-12-13 10:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "The Morning Show - Weekend",
+   "start": "2026-12-13 10:00:00",
+   "end": "2026-12-13 12:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Border Security: International",
+   "start": "2026-12-13 12:00:00",
+   "end": "2026-12-13 12:30:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-13 12:30:00",
+   "end": "2026-12-13 13:20:00",
+   "rating": ""
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-13 13:20:00",
+   "end": "2026-12-13 15:20:00",
+   "rating": ""
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-13 15:20:00",
+   "end": "2026-12-13 16:00:00",
+   "rating": ""
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-13 16:00:00",
+   "end": "2026-12-13 18:00:00",
+   "rating": ""
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-13 18:00:00",
+   "end": "2026-12-13 19:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-13 19:00:00",
+   "end": "2026-12-13 21:00:00",
+   "rating": ""
+  },
+  {
+   "title": "7NEWS Spotlight",
+   "start": "2026-12-13 21:00:00",
+   "end": "2026-12-13 22:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Madeleine McCann: The Hunt for the Prime Suspect",
+   "start": "2026-12-13 22:00:00",
+   "end": "2026-12-13 23:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Crime Investigation Australia",
+   "start": "2026-12-13 23:00:00",
+   "end": "2026-12-14 00:10:00",
+   "rating": "MA 15+"
+  },
+  {
+   "title": "Pure Genius",
+   "start": "2026-12-14 00:10:00",
+   "end": "2026-12-14 01:10:00",
+   "rating": "M"
+  },
+  {
+   "title": "Harry's Practice",
+   "start": "2026-12-14 01:10:00",
+   "end": "2026-12-14 02:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-14 02:00:00",
+   "end": "2026-12-14 02:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-14 02:30:00",
+   "end": "2026-12-14 03:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-14 03:00:00",
+   "end": "2026-12-14 03:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-14 03:30:00",
+   "end": "2026-12-14 04:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-14 04:00:00",
+   "end": "2026-12-14 05:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Sunrise 5AM News",
+   "start": "2026-12-14 05:00:00",
+   "end": "2026-12-14 05:30:00",
+   "rating": ""
+  },
+  {
+   "title": "Sunrise",
+   "start": "2026-12-14 05:30:00",
+   "end": "2026-12-14 09:00:00",
+   "rating": ""
+  },
+  {
+   "title": "The Morning Show",
+   "start": "2026-12-14 09:00:00",
+   "end": "2026-12-14 12:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-14 12:00:00",
+   "end": "2026-12-14 12:50:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-14 12:50:00",
+   "end": "2026-12-14 13:40:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Motorbike Cops",
+   "start": "2026-12-14 13:40:00",
+   "end": "2026-12-14 14:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Bridge of Lies",
+   "start": "2026-12-14 14:00:00",
+   "end": "2026-12-14 15:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "The Chase",
+   "start": "2026-12-14 15:00:00",
+   "end": "2026-12-14 16:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Seven News at 4",
+   "start": "2026-12-14 16:00:00",
+   "end": "2026-12-14 17:00:00",
+   "rating": ""
+  },
+  {
+   "title": "The Chase Australia",
+   "start": "2026-12-14 17:00:00",
+   "end": "2026-12-14 18:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-14 18:00:00",
+   "end": "2026-12-14 19:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Highway Patrol",
+   "start": "2026-12-14 19:00:00",
+   "end": "2026-12-14 19:30:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Highway Patrol",
+   "start": "2026-12-14 19:30:00",
+   "end": "2026-12-14 20:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Mrs Brown's Boys",
+   "start": "2026-12-14 20:00:00",
+   "end": "2026-12-14 20:45:00",
+   "rating": "M"
+  },
+  {
+   "title": "Mrs Brown's Boys",
+   "start": "2026-12-14 20:45:00",
+   "end": "2026-12-14 21:30:00",
+   "rating": "M"
+  },
+  {
+   "title": "The Hunting Party",
+   "start": "2026-12-14 21:30:00",
+   "end": "2026-12-14 22:30:00",
+   "rating": "MA 15+"
+  },
+  {
+   "title": "The Hunting Party",
+   "start": "2026-12-14 22:30:00",
+   "end": "2026-12-14 23:30:00",
+   "rating": "M"
+  },
+  {
+   "title": "Family Guy",
+   "start": "2026-12-14 23:30:00",
+   "end": "2026-12-15 00:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "American Dad!",
+   "start": "2026-12-15 00:00:00",
+   "end": "2026-12-15 00:30:00",
+   "rating": "M"
+  },
+  {
+   "title": "Transplant",
+   "start": "2026-12-15 00:30:00",
+   "end": "2026-12-15 01:30:00",
+   "rating": "MA 15+"
+  },
+  {
+   "title": "Harry's Practice",
+   "start": "2026-12-15 01:30:00",
+   "end": "2026-12-15 02:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-15 02:00:00",
+   "end": "2026-12-15 02:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-15 02:30:00",
+   "end": "2026-12-15 03:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-15 03:00:00",
+   "end": "2026-12-15 03:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-15 03:30:00",
+   "end": "2026-12-15 04:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-15 04:00:00",
+   "end": "2026-12-15 05:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Sunrise 5AM News",
+   "start": "2026-12-15 05:00:00",
+   "end": "2026-12-15 05:30:00",
+   "rating": ""
+  },
+  {
+   "title": "Sunrise",
+   "start": "2026-12-15 05:30:00",
+   "end": "2026-12-15 09:00:00",
+   "rating": ""
+  },
+  {
+   "title": "The Morning Show",
+   "start": "2026-12-15 09:00:00",
+   "end": "2026-12-15 12:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-15 12:00:00",
+   "end": "2026-12-15 12:50:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-15 12:50:00",
+   "end": "2026-12-15 13:40:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Motorbike Cops",
+   "start": "2026-12-15 13:40:00",
+   "end": "2026-12-15 14:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Bridge of Lies",
+   "start": "2026-12-15 14:00:00",
+   "end": "2026-12-15 15:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "The Chase",
+   "start": "2026-12-15 15:00:00",
+   "end": "2026-12-15 16:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Seven News at 4",
+   "start": "2026-12-15 16:00:00",
+   "end": "2026-12-15 17:00:00",
+   "rating": ""
+  },
+  {
+   "title": "The Chase Australia",
+   "start": "2026-12-15 17:00:00",
+   "end": "2026-12-15 18:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-15 18:00:00",
+   "end": "2026-12-15 19:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2026-12-15 19:00:00",
+   "end": "2026-12-15 22:30:00",
+   "rating": ""
+  },
+  {
+   "title": "BBL Post Game",
+   "start": "2026-12-15 22:30:00",
+   "end": "2026-12-15 23:00:00",
+   "rating": ""
+  },
+  {
+   "title": "The Amazing Race",
+   "start": "2026-12-15 23:00:00",
+   "end": "2026-12-16 00:30:00",
+   "rating": "PG"
+  },
+  {
+   "title": "It's Always Sunny in Philadelphia",
+   "start": "2026-12-16 00:30:00",
+   "end": "2026-12-16 01:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "The Path",
+   "start": "2026-12-16 01:00:00",
+   "end": "2026-12-16 02:00:00",
+   "rating": "MA 15+"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-16 02:00:00",
+   "end": "2026-12-16 02:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-16 02:30:00",
+   "end": "2026-12-16 03:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-16 03:00:00",
+   "end": "2026-12-16 03:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-16 03:30:00",
+   "end": "2026-12-16 04:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-16 04:00:00",
+   "end": "2026-12-16 05:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Sunrise 5AM News",
+   "start": "2026-12-16 05:00:00",
+   "end": "2026-12-16 05:30:00",
+   "rating": ""
+  },
+  {
+   "title": "Sunrise",
+   "start": "2026-12-16 05:30:00",
+   "end": "2026-12-16 09:00:00",
+   "rating": ""
+  },
+  {
+   "title": "The Morning Show",
+   "start": "2026-12-16 09:00:00",
+   "end": "2026-12-16 12:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-16 12:00:00",
+   "end": "2026-12-16 12:50:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-16 12:50:00",
+   "end": "2026-12-16 13:40:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Motorbike Cops",
+   "start": "2026-12-16 13:40:00",
+   "end": "2026-12-16 14:00:00",
+   "rating": "PG"
+  },
+  {
+   "title": "Bridge of Lies",
+   "start": "2026-12-16 14:00:00",
+   "end": "2026-12-16 15:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "The Chase",
+   "start": "2026-12-16 15:00:00",
+   "end": "2026-12-16 16:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Seven News at 4",
+   "start": "2026-12-16 16:00:00",
+   "end": "2026-12-16 17:00:00",
+   "rating": ""
+  },
+  {
+   "title": "The Chase Australia",
+   "start": "2026-12-16 17:00:00",
+   "end": "2026-12-16 18:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-16 18:00:00",
+   "end": "2026-12-16 19:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2026-12-16 19:00:00",
+   "end": "2026-12-16 22:30:00",
+   "rating": ""
+  },
+  {
+   "title": "BBL Post Game",
+   "start": "2026-12-16 22:30:00",
+   "end": "2026-12-16 23:00:00",
+   "rating": ""
+  },
+  {
+   "title": "Chicago Fire",
+   "start": "2026-12-16 23:00:00",
+   "end": "2026-12-17 00:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Riviera",
+   "start": "2026-12-17 00:00:00",
+   "end": "2026-12-17 01:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Riviera",
+   "start": "2026-12-17 01:00:00",
+   "end": "2026-12-17 02:00:00",
+   "rating": "M"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-17 02:00:00",
+   "end": "2026-12-17 02:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-17 02:30:00",
+   "end": "2026-12-17 03:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-17 03:00:00",
+   "end": "2026-12-17 03:30:00",
+   "rating": "G"
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-17 03:30:00",
+   "end": "2026-12-17 04:00:00",
+   "rating": "G"
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-17 04:00:00",
+   "end": "2026-12-17 05:00:00",
+   "rating": "G"
+  }
+ ]
+}

@@ -7,6 +7,8 @@ its headlines change, so "updated" is the time of the last change.
   headlines.json       7NEWS, from its RSS feed          (seven.html)
   headlines-nine.json  nine.com.au, from its front page  (nine.html)
   captions-nine.json   which Nine programmes are captioned, from the yourtv.com.au guide (nine.html)
+  guide-seven.json     Seven's Sydney schedule, from tvguidetonight.com.au (seven.html); that
+                       site's API does not let other sites read it, so it is copied here
 
 Headline files hold titles and links only.
 """
@@ -15,7 +17,7 @@ import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -108,6 +110,33 @@ def airing_flags(channel_id: int, out_name: str) -> list[dict]:
     return sorted(items, key=lambda i: i["start"])
 
 
+def tvgt_schedule(channel_id: str) -> list[dict]:
+    """A channel's Sydney schedule from yesterday to two days ahead, from tvguidetonight.com.au.
+
+    Each day there runs 4am to 4am and gives Sydney local start times with a duration in
+    minutes. Yesterday is included because before 4am the programme on air is in its file.
+    """
+    today = datetime.now(ZoneInfo("Australia/Sydney")).date()
+    items = {}
+    for offset in range(-1, 3):
+        day = (today + timedelta(days=offset)).isoformat()
+        guide = json.loads(fetch(f"https://tvguidetonight.com.au/api/guide/sydney/{day}"))
+        channel = next(c for c in guide["schedule"] if c["channel"]["id"] == channel_id)
+        for listing in channel["listings"]:
+            title = (listing.get("name") or "").strip()
+            if not title or not listing.get("date") or not listing.get("duration"):
+                continue
+            start = datetime.fromisoformat(listing["date"])
+            items[listing["date"]] = {   # days overlap at 4am: keyed by start so each airing appears once
+                "title": title,
+                "start": start.strftime("%Y-%m-%d %H:%M:%S"),
+                "end": (start + timedelta(minutes=listing["duration"])).strftime("%Y-%m-%d %H:%M:%S"),
+                "rating": listing.get("rating") or "",
+            }
+        time.sleep(0.25)   # go gently
+    return [items[k] for k in sorted(items)]
+
+
 def write(name: str, items: list[dict]) -> None:
     out = ROOT / name
     try:
@@ -127,6 +156,7 @@ def main() -> int:
         ("headlines.json", seven),
         ("headlines-nine.json", nine),
         ("captions-nine.json", lambda: airing_flags(18671, "captions-nine.json")),   # Nine, Sydney
+        ("guide-seven.json", lambda: tvgt_schedule("104028")),                       # 7 Sydney
     )
     for name, source in sources:
         try:

@@ -2,6 +2,7 @@
   'use strict';
 
   const TZ = 'Australia/Sydney';
+  const OWN_GUIDE_URL = 'guide-seven.json';
   const EPG_URL = 'https://webepg.xyz/api/py/epg/channels/xmlepg_FTASYD/18891auepg-com-au?timezone=Australia%2FSydney';
   const STREAM_URL = 'https://i.mjh.nz/.r/seven-syd.m3u8';
   const NEWS_RSS = 'https://7news.com.au/rss';
@@ -75,17 +76,35 @@
   /* ---------- programme guide ---------- */
   let programs = [];   // merged, sorted: {start, end, title}
 
-  async function loadEpg() {
+  // Seven's own schedule, copied from tvguidetonight.com.au by the "Update headlines" GitHub
+  // Action. It is used while it covers the time now; otherwise the page reads the XMLTV feed.
+  async function ownGuide() {
+    try {
+      const res = await fetch(OWN_GUIDE_URL, { cache: 'no-store' });
+      if (!res.ok) return null;
+      const list = ((await res.json()).items || [])
+        .filter(p => p && p.title && p.start && p.end)
+        .map(p => ({ start: p.start, end: p.end, title: String(p.title).trim() }));
+      const now = sydneyParts().stamp;
+      return list.some(p => p.start <= now && now < p.end) ? list : null;
+    } catch (e) { return null; }
+  }
+
+  async function feedGuide() {
     const res = await fetch(EPG_URL, { cache: 'no-store' });
     if (!res.ok) throw new Error('EPG HTTP ' + res.status);
     const data = await res.json();
-    const all = Object.values(data.programs || {}).flat()
+    return Object.values(data.programs || {}).flat()
       .filter(p => p && p.title && p.title !== 'No Data Available' && p.start_time && p.end_time)
       .map(p => ({
         start: p.start_time, end: p.end_time,
         // the feed lists Test match cricket simply as "Test"
         title: p.title.trim() === 'Test' && (p.categories || []).includes('Sports') ? 'Test Cricket' : p.title.trim()
-      }))
+      }));
+  }
+
+  async function loadEpg() {
+    const all = ((await ownGuide()) || (await feedGuide()))
       .sort((a, b) => a.start < b.start ? -1 : a.start > b.start ? 1 : 0);
     // Back-to-back listings of the same show (split sessions, repeats) become one entry.
     const merged = [];
