@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven Guide (2003 re-creation)</title>
+<meta name="description" content="A fan re-creation of the 2003 digital TV programme guide layout, driven by live schedule, headline and weather data.">
+<link rel="stylesheet" href="seven2003.css">
+</head>
+<body>
+<main id="stage" aria-label="Seven Guide">
+  <div id="head"><div id="day">&nbsp;</div><div id="month">&nbsp;</div><div id="date">&nbsp;</div><div id="clock">&nbsp;</div></div>
+
+  <!-- the red band with its orange tip, and the 7 -->
+  <svg id="band" viewBox="0 0 248 54" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="tip" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#c8183e"/>
+        <stop offset=".22" stop-color="#ff4a06"/>
+        <stop offset=".6" stop-color="#ff8a00"/>
+        <stop offset="1" stop-color="#ffb000"/>
+      </linearGradient>
+      <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ff1e05"/>
+        <stop offset="1" stop-color="#f51a04"/>
+      </linearGradient>
+    </defs>
+    <polygon points="0,0 213,0 185,54 0,54" fill="url(#red)"/>
+    <polygon points="213,0 248,54 185,54" fill="url(#tip)"/>
+  </svg>
+  <img id="logo" src="Seven_Network_2000.svg" alt="Seven">
+
+  <!-- the live picture, with Now On / Coming Up beside it -->
+  <div id="tv" title="Click to turn sound on or off">
+    <video id="video" playsinline></video>
+    <div class="hint">CLICK FOR SOUND</div>
+  </div>
+  <div id="onair">
+    <div class="oa-h now">NOW ON!</div>
+    <div class="oa-row"><b id="now-tm"></b><span id="now-ttl"></span></div>
+    <div class="oa-h">COMING UP...</div>
+    <div class="oa-row"><b id="next-tm"></b><span id="next-ttl"></span></div>
+  </div>
+
+  <div id="cities"></div>
+
+  <!-- a Seven face, left; the day's guide, or TONIGHT, right -->
+  <div id="face"></div>
+  <div id="main">
+    <div id="pg" class="pane"><div id="pg-track"></div></div>
+    <div id="tn" class="pane">
+      <div id="tn-h" aria-label="TONIGHT"></div>
+      <div id="tn-rule"></div>
+      <div id="tn-body">
+        <div id="tonight" class="sub"><div id="tonight-track"></div></div>
+        <div id="detail" class="sub"><div class="d-ttl"></div><p class="d-syn"></p></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="news">
+    <div class="lbl">seven news</div>
+    <div id="ticker"><div id="ticker-track"></div></div>
+  </div>
+  <div id="wx">
+    <div class="lbl" id="wx-lbl"></div>
+    <div id="wx-text"></div>
+  </div>
+  <!-- shooting stars behind the two labels -->
+  <canvas id="stars" aria-hidden="true"></canvas>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script src="streaks.js"></script>
+<script src="seven2003.js"></script>
+</body>
+</html>

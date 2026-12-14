@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="956.96539"
+   height="1000"
+   version="1.1"
+   id="svg28"
+   sodipodi:docname="Seven_Involving_Logo_2000.svg"
+   inkscape:version="1.0.2 (e86c870879, 2021-01-15)">
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1366"
+     inkscape:window-height="705"
+     id="namedview30"
+     showgrid="false"
+     inkscape:zoom="0.4865444"
+     inkscape:cx="539.20627"
+     inkscape:cy="577.74731"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="svg28" />
+  <defs
+     id="defs12">
+    <linearGradient
+       y2="474.03806"
+       x2="484.94989"
+       y1="580.84753"
+       x1="350.78687"
+       spreadMethod="pad"
+       id="svg_52"
+       gradientTransform="matrix(2.4461076,0,0,2.9946768,-326.7461,-1320.6583)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-opacity="0.996094"
+         stop-color="rgb(206, 65, 0)"
+         id="stop2" />
+      <stop
+         offset="1"
+         stop-opacity="0.996094"
+         stop-color="rgb(255, 255, 86)"
+         id="stop4" />
+    </linearGradient>
+    <linearGradient
+       y2="740.96198"
+       x2="282.24475"
+       y1="716.6886"
+       x1="199.86221"
+       spreadMethod="pad"
+       id="svg_61"
+       gradientTransform="matrix(3.860966,0,0,1.8972717,-362.7062,-1322.0729)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0.011719"
+         stop-opacity="0.996094"
+         stop-color="rgb(206, 65, 0)"
+         id="stop7" />
+      <stop
+         offset="1"
+         stop-opacity="0.996094"
+         stop-color="rgb(135, 0, 0)"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
+       y2="740.96198"
+       x2="282.24475"
+       y1="716.6886"
+       x1="199.86221"
+       spreadMethod="pad"
+       id="svg_30"
+       gradientTransform="matrix(3.8664351,0,0,1.8999592,-178.08449,-1639.0546)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-opacity="0.996094"
+         stop-color="rgb(224, 0, 0)"
+         id="stop9-5" />
+      <stop
+         offset="1"
+         stop-opacity="0.996094"
+         stop-color="rgb(95, 0, 191)"
+         id="stop11" />
+    </linearGradient>
+    <linearGradient
+       y2="474.03806"
+       x2="484.94989"
+       y1="580.84753"
+       x1="350.78687"
+       spreadMethod="pad"
+       id="svg_37"
+       gradientTransform="matrix(2.4495726,0,0,2.9989189,-142.29802,-1639.0545)"
+       gradientUnits="userSpaceOnUse">
+      <stop
+         offset="0"
+         stop-opacity="0.996094"
+         stop-color="rgb(224, 0, 0)"
+         id="stop14" />
+      <stop
+         offset="1"
+         stop-opacity="0.996094"
+         stop-color="rgb(255, 255, 86)"
+         id="stop16" />
+    </linearGradient>
+  </defs>
+  <metadata
+     id="metadata3022">image/svg+xml<rdf:RDF>
+  <cc:Work
+     rdf:about="">
+    <dc:format>image/svg+xml</dc:format>
+    <dc:type
+       rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+  </cc:Work>
+</rdf:RDF>
+</metadata>
+  <g
+     id="g894">
+    <path
+       d="M 208.76466,354.48092 0,0 H 743.91205 L 536.92201,354.48092 Z"
+       fill="url(#svg_61)"
+       id="path3038"
+       style="fill:url(#svg_61);stroke-width:2.70653"
+       sodipodi:nodetypes="ccccc" />
+    <path
+       d="M 587.07976,1000 H 158.53297 L 743.91205,0 956.96539,354.48092 Z"
+       fill="url(#svg_52)"
+       id="path3040"
+       style="fill:url(#svg_52);stroke-width:2.70653"
+       sodipodi:nodetypes="ccccc" />
+  </g>
+</svg>

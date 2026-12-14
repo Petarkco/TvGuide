@@ -1,0 +1,204 @@
+/* Seven's 2003 guide. Positions are measured from the August 2003 footage (854 x 480) and given as
+   percentages of the picture; type is sized in cqw so everything scales like a TV picture. */
+@font-face { font-family: "Guide Sans"; font-weight: 300; font-display: swap; src: url("fonts/Gill%20Sans%20Light.otf") format("opentype"); }
+@font-face { font-family: "Guide Sans"; font-weight: 400; font-display: swap; src: url("fonts/Gill%20Sans.otf") format("opentype"); }
+@font-face { font-family: "Guide Sans"; font-weight: 500; font-display: swap; src: url("fonts/Gill%20Sans%20Medium.otf") format("opentype"); }
+@font-face { font-family: "Guide Sans"; font-weight: 700; font-display: swap; src: url("fonts/Gill%20Sans%20Bold.otf") format("opentype"); }
+@font-face { font-family: "Guide Sans"; font-weight: 700; font-style: italic; font-display: swap; src: url("fonts/Gill%20Sans%20Bold%20Italic.otf") format("opentype"); }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #000; overflow: hidden; }
+body { display: grid; place-items: center; }
+
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  container-type: size;
+  overflow: hidden;
+  background: #fff;
+  font-family: "Guide Sans", "Gill Sans", "Gill Sans MT", Calibri, sans-serif;
+  color: #1c1e1e;
+  user-select: none;
+}
+#stage > * { position: absolute; }
+
+/* ---------- day, month, date and time, right-aligned against the picture ---------- */
+#head { right: 63.35%; top: 4.5%; text-align: right; white-space: nowrap; line-height: 1; }
+#day   { font-size: 3.3cqw; color: #ef8a2b; letter-spacing: .01em; }
+#month { font-size: 2.3cqw; color: #f0a25e; margin-top: .05cqw; }
+#date  { font-weight: 300; font-size: 5.6cqw; line-height: .86; color: #ec8d38; margin-top: .25cqw; letter-spacing: -.02em; }
+#clock { font-size: 2.3cqw; color: #111; margin-top: .45cqw; }
+
+/* ---------- the red band and the 7 ---------- */
+#band { left: 0; top: 28.1%; width: 29.05%; height: 11.25%; display: block; }
+#logo { left: 30.6%; top: 29.4%; width: 4.4%; height: auto; }
+
+/* ---------- live picture ---------- */
+#tv { left: 37.7%; top: 5.85%; width: 24.6%; height: 28.5%; background: #000; overflow: hidden; cursor: pointer; }
+#tv video { width: 100%; height: 100%; object-fit: contain; display: block; background: #000; }
+#tv .hint {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: .4cqw .6cqw;
+  font-size: 1.1cqw; font-weight: 700; color: #fff; text-align: center; letter-spacing: .04em;
+  background: linear-gradient(transparent, rgba(0,0,0,.7)); opacity: 0; transition: opacity .25s;
+}
+#tv:hover .hint, #tv.msg .hint, #tv.quiet .hint { opacity: 1; }
+
+/* ---------- NOW ON! / COMING UP... ---------- */
+#onair { left: 63.3%; top: 5.3%; right: 1%; }
+.oa-h { font-size: 3.65cqw; line-height: 1; color: #dc3c1c; letter-spacing: .015em; white-space: nowrap; }
+.oa-h + .oa-row { margin-top: 1.15cqw; }
+.oa-row + .oa-h { margin-top: 2.55cqw; }
+.oa-row { display: flex; align-items: baseline; font-size: 1.85cqw; line-height: 1; text-transform: uppercase; white-space: nowrap; }
+.oa-row b { font-weight: 400; font-size: .9em; width: 4.85cqw; flex: none; }
+.oa-row span { overflow: hidden; text-overflow: ellipsis; }
+/* NOW ON! fades nearly out and back about every 1.5 s, as on air */
+.oa-h.now { animation: now-on 1.5s ease-in-out infinite; }
+@keyframes now-on { 0%, 35% { opacity: 1; } 65% { opacity: .18; } 100% { opacity: 1; } }
+
+/* ---------- world clocks ---------- */
+#cities {
+  left: 37.7%; top: 34.6%; right: 0; height: 5.2%;
+  /* solid, shading left to right from amber to a deeper orange, as measured from the footage */
+  background: linear-gradient(90deg, #ffb000 0%, #ffb000 42%, #ffa700 62%, #ff9b00 85%, #ff9c00 100%);
+  padding-left: .65cqw; display: flex; align-items: center; gap: 1.9cqw; white-space: nowrap;
+  font-size: 1.85cqw; letter-spacing: .02em; color: #3a1400; text-transform: uppercase;
+  transition: color .25s;
+}
+#cities b { font-weight: 700; text-transform: none; margin-left: .45cqw; }
+#cities.out { color: transparent; }
+
+/* ---------- a Seven face, black and white, fading into the white ---------- */
+#face { left: 0; top: 39.4%; width: 37.6%; height: 36.9%; overflow: hidden; }
+#face img {
+  position: absolute; left: 0; top: 0; width: 100%; height: 100%;
+  object-fit: cover; object-position: 45% 22%;
+  filter: grayscale(1) contrast(1.12) brightness(1.06);
+  -webkit-mask-image: linear-gradient(90deg, #000 62%, transparent 97%), linear-gradient(180deg, transparent 0%, #000 8%);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+  mask-image: linear-gradient(90deg, #000 62%, transparent 97%), linear-gradient(180deg, transparent 0%, #000 8%);
+  opacity: 0; transition: opacity 1.2s ease-in-out;
+}
+#face img.on { opacity: 1; }
+
+/* ---------- the day's guide and TONIGHT ---------- */
+#main { left: 37.7%; top: 39.8%; right: 0; height: 36.45%; overflow: hidden; }
+.pane { position: absolute; inset: 0; opacity: 0; visibility: hidden; transition: opacity .4s, visibility 0s .4s; }
+.pane.on { opacity: 1; visibility: visible; transition: opacity .4s; }
+
+.lrow {
+  display: flex; align-items: baseline; height: 4.8cqh; padding-left: .5cqw;
+  font-size: 2cqw; line-height: 4.8cqh; text-transform: uppercase; letter-spacing: .01em; white-space: nowrap;
+}
+.lrow .tm { width: 6.2cqw; flex: none; font-size: .92em; }
+.lrow .ttl { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+#pg .lrow { color: #33608f; }
+.part {
+  margin: 3.2cqh 0 .9cqh .5cqw; padding-bottom: .15cqh;
+  font-size: 1.8cqw; letter-spacing: .14em; color: #4675a4; line-height: 1.15;
+  border-bottom: .12cqw solid #5a86b4;
+}
+#pg-track { will-change: transform; }
+
+/* classification symbols, drawn in the text colour */
+.badge {
+  display: inline-block; margin-left: .55cqw; padding: 0 .25cqw; vertical-align: .1em;
+  border: .12cqw solid currentColor; font-size: .62em; line-height: 1.15; font-weight: 700;
+}
+.cls {
+  display: inline-block; height: 1.02em; margin-left: .6cqw; vertical-align: -.14em;
+  background: currentColor;
+  -webkit-mask: var(--sym) center / contain no-repeat; mask: var(--sym) center / contain no-repeat;
+}
+
+/* TONIGHT: orange letters with a white edge and a soft grey shadow, each flipping into place */
+#tn-h {
+  position: absolute; left: 2.5cqw; top: 1.2cqh; display: flex; perspective: 30cqw;
+  font-weight: 500; font-size: 4cqw; line-height: 1; letter-spacing: .06em;
+}
+#tn-h span {   /* beveled metal gold and a large soft blue-grey shadow, sampled from the 2003 footage */
+  display: inline-block; transform-origin: 50% 55%;
+  color: #f29a40;
+  background: linear-gradient(180deg, #a8682f 13%, #d08442 17.5%, #f99e41 26%, #fa9a3a 37%, #f4ab55 49%, #f5b957 62%, #eebd62 72%, #c89650 77%, #9c7038 80%);  /* stops placed over the capitals, which fill about 10-80% of the line */
+  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: .05cqw #b0682a;
+  filter: drop-shadow(.5cqw .22cqw .22cqw rgba(120,135,170,.68));
+}
+#tn-rule { position: absolute; left: 0; right: 0; top: 9.35cqh; height: .12cqw; background: #2a2f2e; }
+#tn-body { position: absolute; left: 0; right: 0; top: 9.5cqh; bottom: 0; overflow: hidden; }
+.sub { position: absolute; inset: 0; will-change: transform; visibility: hidden; }
+.sub.on { visibility: visible; }
+#tonight { padding-top: 1.6cqh; overflow: hidden; }
+#tonight .lrow { height: 4.6cqh; line-height: 4.6cqh; color: #1c1e1e; }
+#tonight .lrow.hi { color: #d5791f; }
+#tonight-track { transition: transform .5s ease-in-out; }
+
+#detail { padding: 3.4cqh 0 0 .5cqw; }
+.d-ttl {
+  font-weight: 700; font-size: 3.05cqw; line-height: 1; color: #1a4b87; padding-left: 1.4cqw;
+  white-space: nowrap; transform-origin: left center;
+}
+.d-syn { margin-top: .5cqh; width: 43cqw; font-size: 1.8cqw; line-height: 1.12; color: #18191a; max-height: 4.48em; overflow: hidden; }
+.d-syn b { font-weight: 700; }
+
+/* ---------- seven news crawl ---------- */
+#news {
+  left: 0; right: 0; top: 76.25%; height: 9%; color: #fff;
+  background:
+    linear-gradient(180deg, rgba(255,190,160,.85) 0, rgba(255,190,160,0) .35cqh),
+    linear-gradient(90deg, #8f1a00 0%, #c23a0c 20%, #cf3b10 37.4%, #f0703a 37.5%, #d52b02 37.9%, #d42700 70%, #cf2400 100%);
+}
+#news::before {   /* the faint light swirls behind the label */
+  content: ""; position: absolute; left: 0; top: 0; width: 37.5%; height: 100%;
+  background:
+    radial-gradient(ellipse 60% 22% at 35% 55%, rgba(255,170,120,.35), rgba(255,170,120,0) 70%),
+    radial-gradient(ellipse 45% 14% at 70% 30%, rgba(255,200,160,.3), rgba(255,200,160,0) 70%);
+}
+#news .lbl, #wx .lbl {
+  position: absolute; left: 0; top: 0; bottom: 0; width: 37.05%;
+  display: flex; flex-direction: column; justify-content: center; align-items: flex-end; text-align: right;
+}
+#news .lbl { font-weight: 700; font-size: 2.7cqw; letter-spacing: .005em; padding-bottom: .2cqh; text-shadow: 0 .06cqw .1cqw rgba(80,10,0,.4); }
+#ticker { position: absolute; left: 37.9%; right: 0; top: 0; bottom: 0; overflow: hidden; }
+#ticker-track {
+  position: absolute; left: 0; top: 0; height: 100%; display: flex; align-items: center; white-space: nowrap;
+  font-weight: 700; font-style: italic; font-size: 2.4cqw;
+  animation: crawl 60s linear infinite; will-change: transform;
+}
+#ticker-track span { padding-right: 3.3cqw; }
+@keyframes crawl { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+
+/* ---------- weather ---------- */
+#wx {
+  left: 0; right: 0; top: 85.25%; height: 9.2%; color: #fff;
+  background:
+    linear-gradient(180deg, rgba(150,190,255,.5) 0, rgba(150,190,255,0) .4cqh),
+    linear-gradient(90deg, #053088 0%, #0a4cae 22%, #1157bd 37.3%, #2a76d8 37.45%, #0050c4 37.7%, #003aa8 60%, #0036a4 100%);
+  border-bottom: .12cqw solid #00246a;
+}
+#wx .lbl { line-height: 1; letter-spacing: .02em; padding-right: .3cqw; }
+#wx .lbl b { display: block; font-weight: 700; font-size: 2cqw; }
+#wx .lbl span { display: block; font-size: 2cqw; }
+#wx .lbl.today b { font-size: 2.7cqw; }
+#wx-text {
+  position: absolute; left: 38.85%; top: 0; bottom: 0; display: flex; align-items: center; gap: .55cqw;
+  font-size: 2.85cqw; white-space: nowrap; transition: opacity .35s;
+}
+#wx-text.out { opacity: 0; }
+#wx-text .ico { width: 3cqw; height: 3cqw; flex: none; }
+#wx-text .ico svg { width: 100%; height: 100%; display: block; }
+
+/* shooting stars: faint streaks over the label end of both bars, fading out towards the crawl */
+#stars {
+  left: 0; top: 76.25%; width: 37.5%; height: 18.2%; pointer-events: none; mix-blend-mode: screen;
+  filter: blur(.06cqw);
+  -webkit-mask-image: linear-gradient(90deg, #000 0%, #000 60%, transparent 100%);
+  mask-image: linear-gradient(90deg, #000 0%, #000 60%, transparent 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pane, #face img, #wx-text, #cities, #tonight-track { transition: none; }
+  .oa-h.now { animation: none; }
+  #ticker-track { animation-duration: 240s !important; }
+  #stars { display: none; }
+}
