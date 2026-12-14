@@ -294,18 +294,80 @@
     }
   }
 
+  // The heading is redrawn the way the 2007 footage shows it: a red arrow pointing right sweeps
+  // along it, each new letter arriving behind it as a large hollow outline that shrinks into
+  // place, while old letters ahead of the arrow stay until it passes. Over TONIGHT the arrow then
+  // stops past the word, turns to point down at the list, holds and fades; past PROGRAM GUIDE it
+  // simply fades. Speeds and pauses are measured from the footage.
   let heading = '';
-  function setHeading(text) {
-    if (text === heading) return;
+  function setHeading(text, again) {
+    if (text === heading && !again) return;
     heading = text;
-    const h = $('left-h'), span = h.querySelector('span');
-    span.textContent = text;
+    const h = $('left-h'), arrow = h.querySelector('i'), stage = $('stage').clientWidth;
+    const old = h.querySelector('.hd');
+    h.querySelectorAll('.ghost').forEach(g => g.remove());
+    const span = el('span', 'hd');
+    span.setAttribute('aria-label', text);
+    for (const ch of text) span.appendChild(el('span', 'ch', ch === ' ' ? '\u00a0' : ch));
+    h.insertBefore(span, arrow);
     // no wider than PROGRAM GUIDE was in the 2007 footage, about a quarter of the picture
-    squeeze(span, $('stage').clientWidth * 0.245);
-    h.style.setProperty('--end', span.getBoundingClientRect().width + 'px');   // where the pointer comes to rest
-    h.classList.remove('wipe');
-    void h.offsetWidth;   // restart the wipe
-    h.classList.add('wipe');
+    squeeze(span, stage * 0.245);
+    const fx = span.getBoundingClientRect().width / (span.offsetWidth || 1);   // the squeeze
+    const box = h.getBoundingClientRect(), width = span.getBoundingClientRect().width;
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) { if (old) old.remove(); return; }
+
+    const speed = stage * 0.33 / 1000;                 // px per ms: TONIGHT in about 0.55 s
+    const sweep = width / speed;
+    const aw = arrow.offsetWidth || stage * 0.0145;
+
+    // old letters give way as the arrow passes
+    if (old) {
+      old.getAnimations().forEach(a => a.cancel());
+      old.animate([{ clipPath: 'inset(0 0 0 0)' }, { clipPath: 'inset(0 0 0 100%)' }], { duration: sweep, easing: 'linear', fill: 'forwards' })
+        .finished.then(() => old.remove(), () => {});
+    }
+    // new letters arrive behind it
+    for (const ch of span.children) {
+      const r = ch.getBoundingClientRect();
+      const at = (r.left + r.width / 2 - box.left) / speed;
+      ch.animate([{ opacity: 0 }, { opacity: 1 }], { delay: at + 150, duration: 120, fill: 'backwards' });
+      if (ch.textContent.trim() === '') continue;
+      const g = el('span', 'ghost', ch.textContent);
+      g.style.left = (r.left - box.left) + 'px';
+      g.style.top = (r.top - box.top) + 'px';
+      g.style.width = (r.width / fx) + 'px';
+      h.appendChild(g);
+      g.animate([
+        { opacity: 0, transform: `scale(${1.7 * fx}, 1.7)` },
+        { opacity: 1, transform: `scale(${1.5 * fx}, 1.5)`, offset: 0.2 },
+        { opacity: 0, transform: `scale(${fx}, 1)` }
+      ], { delay: Math.max(0, at - 40), duration: 360, easing: 'ease-out', fill: 'both' })
+        .finished.then(() => g.remove(), () => {});
+    }
+    // the arrow
+    arrow.getAnimations().forEach(a => a.cancel());
+    const restX = width + stage * 0.045;
+    const at = (x, deg = 0) => `translateX(${x}px) rotate(${deg}deg)`;
+    const turnsDown = text !== 'PROGRAM GUIDE';
+    const run = sweep + 250;
+    const frames = turnsDown ? [
+      { opacity: 1, transform: at(-aw), offset: 0 },
+      { opacity: 1, transform: at(width), offset: sweep / (run + 1450) },
+      { opacity: 1, transform: at(restX), offset: run / (run + 1450) },
+      { opacity: 1, transform: at(restX), offset: (run + 150) / (run + 1450) },
+      { opacity: 1, transform: at(restX, 90), offset: (run + 350) / (run + 1450) },
+      { opacity: 1, transform: at(restX, 90), offset: (run + 1050) / (run + 1450) },
+      { opacity: 0, transform: at(restX, 90), offset: 1 }
+    ] : [
+      { opacity: 1, transform: at(-aw), offset: 0 },
+      { opacity: 1, transform: at(width), offset: sweep / (run + 200) },
+      { opacity: 0, transform: at(restX), offset: 1 }
+    ];
+    arrow.animate(frames, { duration: turnsDown ? run + 1450 : run + 200, easing: 'linear', fill: 'both' });
+    // add ?sweep=600 to the address to hold the first sweep at 600 ms, for checking it
+    const hold = +new URLSearchParams(location.search).get('sweep');
+    if (hold && !old) h.getAnimations({ subtree: true }).forEach(a => { a.pause(); a.currentTime = hold; });
   }
   function showPane(id) {
     for (const p of document.querySelectorAll('.pane')) p.classList.toggle('on', p.id === id);
@@ -343,6 +405,7 @@
           await wait(9000);
           highlight(null);
           showPane('tonight');
+          setHeading(label, true);   // as on air, the arrow sweeps TONIGHT again
           await wait(1500);
         }
         await wait(6000);

@@ -71,29 +71,27 @@ body { display: grid; place-items: center; }
 #news-text.out { opacity: 0; }
 
 /* ---------- left column ---------- */
-#left-h {
-  left: 9.6%; top: 26.8%; height: 4.6%; display: flex; align-items: center; gap: 1.2cqw; white-space: nowrap;
+#left-h { left: 9.6%; top: 26.8%; width: 30cqw; height: 4.6%; white-space: nowrap; }
+/* the heading, one span per letter so each can be drawn in behind the arrow */
+#left-h .hd { position: absolute; left: 0; top: 0; height: 100%; display: flex; align-items: center; transform-origin: left center; }
+#left-h .ch, #left-h .ghost {
+  display: inline-block; font-family: "Michroma", Arial, sans-serif; font-size: 2.55cqw; letter-spacing: .03em; line-height: 1;
 }
-#left-h span {
-  font-family: "Michroma", Arial, sans-serif; font-size: 2.55cqw; letter-spacing: .03em; line-height: 1;
+#left-h .ch {
   background: linear-gradient(180deg, #e8262b 0%, #c0101a 55%, #8f0b12 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent;
   -webkit-text-stroke: .07cqw #b90f18;
-  transform-origin: left center;
 }
-#left-h.wipe span { animation: wipe .9s ease-out; }
-@keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
-/* the small red pointer that sweeps across as the heading changes */
+/* a letter arriving: a large hollow outline that shrinks into place */
+#left-h .ghost {
+  position: absolute; color: transparent; -webkit-text-stroke: .09cqw #d8261b; pointer-events: none;
+  transform-origin: center center; opacity: 0;
+}
+/* the red arrow: drawn pointing right, turned to point down at the list */
 #left-h i {
-  position: absolute; left: calc(var(--end, 18cqw) + 1.2cqw); top: 50%; margin-top: -.75cqw;
-  width: 0; height: 0; border-left: 1.3cqw solid transparent; border-right: 1.3cqw solid transparent;
-  border-top: 1.5cqw solid #e2231a; opacity: 0;
-}
-#left-h.wipe i { animation: pointer .9s ease-out; }
-@keyframes pointer {
-  0% { opacity: 1; transform: translateX(-24cqw) rotate(-90deg); }
-  70% { opacity: 1; transform: translateX(0) rotate(0); }
-  100% { opacity: 0; transform: translateX(0) rotate(0); }
+  position: absolute; left: 0; top: 50%; width: 0; height: 0; margin-top: -1.05cqw; opacity: 0;
+  border-left: 1.45cqw solid #e2231a; border-top: 1.05cqw solid transparent; border-bottom: 1.05cqw solid transparent;
+  transform-origin: 35% 50%;
 }
 .rule {
   left: 0; top: 32.4%; width: 41%; height: .38cqw;
@@ -294,4 +292,5 @@ body { display: grid; place-items: center; }
 @media (prefers-reduced-motion: reduce) {
   .pane, .card, #news-text, #wx-body { transition: none; }
   #onair .oa-h:first-child span { animation: none; }
+  #left-h .ghost, #left-h i { display: none; }
 }
