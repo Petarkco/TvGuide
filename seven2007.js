@@ -6,17 +6,21 @@
   const EPG_URL = 'https://webepg.xyz/api/py/epg/channels/xmlepg_FTASYD/18891auepg-com-au?timezone=Australia%2FSydney';
   const STREAM_URL = 'https://i.mjh.nz/.r/seven-syd.m3u8';
   const NEWS_RSS = 'https://7news.com.au/rss';
-  // The weather box works through these in alphabetical order, as the original did.
+  // The weather box works through these in alphabetical order. The 2007 footage (Melbourne's
+  // feed) shows Adelaide, Bairnsdale, Brisbane, Canberra, Darwin, Frankston and Geelong in turn:
+  // the capitals with Victorian towns among them. After Geelong the footage stops, so the rest
+  // are the other capitals.
   const PLACES = [
-    ['Adelaide', -34.93, 138.60], ['Brisbane', -27.47, 153.03], ['Cairns', -16.92, 145.77],
-    ['Canberra', -35.28, 149.13], ['Darwin', -12.46, 130.84], ['Geelong', -38.15, 144.36],
-    ['Gold Coast', -28.02, 153.40], ['Hobart', -42.88, 147.33], ['Melbourne', -37.81, 144.96],
-    ['Newcastle', -32.93, 151.78], ['Perth', -31.95, 115.86], ['Sydney', -33.87, 151.21],
-    ['Townsville', -19.26, 146.82], ['Wollongong', -34.42, 150.89]
+    ['Adelaide', -34.93, 138.60], ['Bairnsdale', -37.83, 147.63], ['Brisbane', -27.47, 153.03], ['Canberra', -35.28, 149.13],
+    ['Darwin', -12.46, 130.84], ['Frankston', -38.14, 145.12], ['Geelong', -38.15, 144.36],
+    ['Hobart', -42.88, 147.33], ['Melbourne', -37.81, 144.96], ['Perth', -31.95, 115.86],
+    ['Sydney', -33.87, 151.21]
   ];
-  // The world clocks strip, screen by screen as in the 2007 footage: alphabetical, two at a time,
-  // with Los Angeles on its own.
+  // The world clocks strip, screen by screen as in the 2007 footage: the whole loop, alphabetical,
+  // two at a time, with Los Angeles on its own. (November 2007 shows Baghdad to Tokyo; June 2007
+  // shows Tehran, Toronto, Adelaide and on round to Baghdad.)
   const CLOCKS = [
+    [['Adelaide', 'Australia/Adelaide'], ['Auckland', 'Pacific/Auckland']],
     [['Baghdad', 'Asia/Baghdad'], ['Beijing', 'Asia/Shanghai']],
     [['Brisbane', 'Australia/Brisbane'], ['Chicago', 'America/Chicago']],
     [['Kabul', 'Asia/Kabul'], ['London', 'Europe/London']],
@@ -26,7 +30,8 @@
     [['New York', 'America/New_York'], ['Paris', 'Europe/Paris']],
     [['Perth', 'Australia/Perth'], ['Rome', 'Europe/Rome']],
     [['Singapore', 'Asia/Singapore'], ['Sydney', 'Australia/Sydney']],
-    [['Tehran', 'Asia/Tehran'], ['Tokyo', 'Asia/Tokyo']]
+    [['Tehran', 'Asia/Tehran'], ['Tokyo', 'Asia/Tokyo']],
+    [['Toronto', 'America/Toronto'], ['Wellington', 'Pacific/Auckland']]
   ];
   const NOT_PROMOTED = /^(news|newsmagazine|current affairs|public affairs|shopping|infomercial|religious|talk)$/i;
 

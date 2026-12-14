@@ -240,6 +240,10 @@ body { display: grid; place-items: center; }
 .oa-h { display: flex; justify-content: space-between; align-items: baseline; color: #e8341c; font-size: 2.15cqw; line-height: 1.05; white-space: nowrap; }
 .oa-h b { font-weight: 700; }
 .oa-h span, .oa-h b { letter-spacing: .01em; }
+/* NOW ON! pulses, as on air: about every 1.5 s it holds full red, fades almost to the panel and returns.
+   The time beside it and COMING UP... stay steady. */
+#onair .oa-h:first-child span { animation: now-on 1.5s ease-in-out infinite; }
+@keyframes now-on { 0%, 30% { opacity: 1; } 62% { opacity: .15; } 100% { opacity: 1; } }
 .oa-ttl {
   color: #111; font-size: 1.66cqw; line-height: 1.12; margin: .1cqw 0 .35cqw;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
@@ -289,4 +293,5 @@ body { display: grid; place-items: center; }
 
 @media (prefers-reduced-motion: reduce) {
   .pane, .card, #news-text, #wx-body { transition: none; }
+  #onair .oa-h:first-child span { animation: none; }
 }
