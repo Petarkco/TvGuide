@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seven Guide (2007 re-creation)</title>
+<meta name="description" content="A fan re-creation of the 2007 digital TV programme guide layout, driven by live schedule, headline and weather data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@700;800&family=Michroma&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="seven2007.css">
+</head>
+<body>
+<main id="stage" aria-label="Seven Guide">
+  <!-- red panels behind the news box, top right -->
+  <div class="bg-bar"></div>
+  <div class="bg-news"></div>
+  <div class="bg-pink"></div>
+  <div class="bg-edge"></div>
+
+  <div id="head"><div id="day">&nbsp;</div><div id="date">&nbsp;</div><div id="clock">&nbsp;</div></div>
+  <img id="logo" src="Seven_(2003).svg" alt="Seven">
+
+  <div id="news">
+    <div class="news-h"><span>SEVEN NEWS</span><small>7news.com.au</small></div>
+    <div id="news-text"></div>
+  </div>
+
+  <!-- left column: TONIGHT, then the day's PROGRAM GUIDE -->
+  <div id="left-h"><span>TONIGHT</span><i></i></div>
+  <div class="rule"></div>
+  <div id="left">
+    <div id="tonight" class="pane"></div>
+    <div id="detail" class="pane"><div class="d-head"><b class="d-tm"></b><div class="d-ttl"></div></div><p class="d-syn"></p></div>
+    <div id="pg" class="pane"><div id="pg-track"></div></div>
+  </div>
+
+  <div id="cities"></div>
+  <div id="wx"><div id="wx-h"></div><div id="wx-body"></div></div>
+
+  <!-- the live picture in its silver frame, with Now On / Coming Up beside it -->
+  <div id="frame">
+    <div id="tv" title="Click to turn sound on or off">
+      <video id="video" playsinline></video>
+      <div class="hint">CLICK FOR SOUND</div>
+    </div>
+    <div id="onair">
+      <div class="oa-h"><span>NOW ON!</span><b id="now-tm"></b></div>
+      <div class="oa-ttl" id="now-ttl"></div>
+      <div class="oa-h"><span>COMING UP...</span><b id="next-tm"></b></div>
+      <div class="oa-ttl" id="next-ttl"></div>
+    </div>
+  </div>
+
+  <div id="promo"></div>
+</main>
+
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script src="seven2007.js"></script>
+</body>
+</html>

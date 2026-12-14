@@ -110,12 +110,19 @@ def airing_flags(channel_id: int, out_name: str) -> list[dict]:
     return sorted(items, key=lambda i: i["start"])
 
 
-def tvgt_schedule(channel_id: str) -> list[dict]:
+def tvgt_schedule(channel_id: str, out_name: str) -> list[dict]:
     """A channel's Sydney schedule from yesterday to two days ahead, from tvguidetonight.com.au.
 
     Each day there runs 4am to 4am and gives Sydney local start times with a duration in
     minutes. Yesterday is included because before 4am the programme on air is in its file.
+    Movies also carry their lead actors, from each film's own page; those already saved are
+    reused, so a normal run only asks about films it has not seen before.
     """
+    try:
+        known = {i["link"]: i["starring"] for i in json.loads((ROOT / out_name).read_text(encoding="utf-8"))["items"]
+                 if i.get("link") and "starring" in i}
+    except (OSError, ValueError, KeyError):
+        known = {}
     today = datetime.now(ZoneInfo("Australia/Sydney")).date()
     items = {}
     for offset in range(-1, 3):
@@ -127,13 +134,34 @@ def tvgt_schedule(channel_id: str) -> list[dict]:
             if not title or not listing.get("date") or not listing.get("duration"):
                 continue
             start = datetime.fromisoformat(listing["date"])
-            items[listing["date"]] = {   # days overlap at 4am: keyed by start so each airing appears once
+            link = listing.get("link") or ""
+            item = {
                 "title": title,
                 "start": start.strftime("%Y-%m-%d %H:%M:%S"),
                 "end": (start + timedelta(minutes=listing["duration"])).strftime("%Y-%m-%d %H:%M:%S"),
                 "rating": listing.get("rating") or "",
+                "genre": ((listing.get("genres") or [""])[0] or "").strip(),
+                "episode": (listing.get("episodeName") or "").strip(),
+                "synopsis": (listing.get("synopsis") or "").strip(),
             }
+            if "CC" in (listing.get("attributes") or []):   # Seven's guide marks captions here, when it does
+                item["cc"] = True
+            if link.startswith("/movies/"):
+                item["movie"] = True
+                item["link"] = link
+            items[listing["date"]] = item   # days overlap at 4am: keyed by start so each airing appears once
         time.sleep(0.25)   # go gently
+    for item in items.values():
+        if not item.get("movie"):
+            continue
+        if item["link"] not in known:
+            try:
+                film = json.loads(fetch("https://tvguidetonight.com.au/api/programs" + item["link"]))
+                known[item["link"]] = [str(n).strip() for n in (film.get("cast") or [])[:2] if str(n).strip()]
+            except Exception:   # no cast line is better than no guide
+                known[item["link"]] = []
+            time.sleep(0.25)
+        item["starring"] = known[item["link"]]
     return [items[k] for k in sorted(items)]
 
 
@@ -156,7 +184,7 @@ def main() -> int:
         ("headlines.json", seven),
         ("headlines-nine.json", nine),
         ("captions-nine.json", lambda: airing_flags(18671, "captions-nine.json")),   # Nine, Sydney
-        ("guide-seven.json", lambda: tvgt_schedule("104028")),                       # 7 Sydney
+        ("guide-seven.json", lambda: tvgt_schedule("104028", "guide-seven.json")),     # 7 Sydney
     )
     for name, source in sources:
         try:
