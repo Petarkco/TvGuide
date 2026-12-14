@@ -145,10 +145,8 @@ body { display: grid; place-items: center; }
 .d-ttl .movie {
   display: block; font-family: "Michroma", Arial, sans-serif; font-size: 2.45cqw; letter-spacing: .03em; color: #222;
 }
-.d-syn {
-  margin-top: 2.6cqh; font-size: 1.68cqw; line-height: 1.32; color: #2b2b2b;
-  display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden;
-}
+/* sizes from the 2007 footage; the script fits each write-up into five lines at most */
+.d-syn { margin-top: 2.6cqh; font-size: 1.55cqw; line-height: 1.5; color: #2b2b2b; max-height: 7.5em; overflow: hidden; }
 .d-syn b { font-weight: 700; }
 
 /* the day's guide rolling up under the heading */

@@ -265,7 +265,31 @@
       }
       squeeze(big, ttl.clientWidth);
     }
-    syn.appendChild(document.createTextNode(p.synopsis || p.episode || p.genre || ''));
+    const words = document.createTextNode(p.synopsis || p.episode || p.genre || '');
+    syn.appendChild(words);
+    fitSynopsis(syn, words);
+  }
+
+  // On air the write-up was always shown whole. Here it gets up to five lines; if it needs more,
+  // the type comes down a little, and only then is it cut, at a sentence end where one fits.
+  function fitSynopsis(syn, words) {
+    syn.style.fontSize = '';
+    const over = () => syn.scrollHeight > syn.clientHeight + 1;
+    const base = parseFloat(getComputedStyle(syn).fontSize);
+    for (let size = base; over() && size > base * 0.86; size -= base * 0.035) syn.style.fontSize = size + 'px';
+    if (!over()) return;
+    const text = words.data;
+    const ends = [...text.matchAll(/[.!?](?=\s|$)/g)].map(m => m.index + 1).reverse();
+    for (const end of ends) {
+      words.data = text.slice(0, end);
+      if (!over()) return;
+    }
+    let cut = text.split(/\s+/);
+    while (cut.length > 3) {
+      cut.pop();
+      words.data = cut.join(' ').replace(/[,;:\-–]$/, '') + '…';
+      if (!over()) return;
+    }
   }
 
   function partOf(stamp) {
