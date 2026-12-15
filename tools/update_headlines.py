@@ -13,11 +13,13 @@ its headlines change, so "updated" is the time of the last change.
 Headline files hold titles and links only.
 """
 import json
+import re
 import sys
 import time
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -34,14 +36,59 @@ def fetch(url: str) -> bytes:
         return res.read()
 
 
+SYDNEY = ZoneInfo("Australia/Sydney")
+MAX_AGE = timedelta(days=2)   # a ticker carries today's news, not last month's
+
+# Headlines a news ticker would not run: teasers, reader-facing pieces, guides, rankings.
+_NOT_TICKER = re.compile(
+    r"^\W*(\w+\s)?moment\b"          # "Moment medic realised…", "Beautiful moment as…"
+    r"|(^|:\s*)(inside|watch|revealed|what to know|how|why|here’s|here's|the \w+ for)\b"
+    r"|\b(you|your|you’re|you're)\b"
+    r"|\?"
+    r"|\bguide\b|\bbest time\b|\bworst to best\b|\bfind of a lifetime\b"
+    r"|\bper cent off\b|%\s*off\b|\$\d[\d,]*\s*off\b|\bsale\b|\bshoppers\b",
+    re.IGNORECASE,
+)
+# opening and closing quote marks; a closing ’ is also an apostrophe, as in "Don’t"
+_OPEN, _CLOSE = "'\"‘“", "'\"’”"
+
+
+def ticker_title(title: str) -> str | None:
+    """The headline as a ticker would run it, or None if a ticker would not run it at all."""
+    title = " ".join(title.split())
+    # a ticker does not open on a quote: "'Felt a zap': Moment medic realised…"
+    if re.match(rf"^[{_OPEN}].+?[{_CLOSE}]\s*:", title):
+        return None
+    # but a quote tacked on the end can go: "Warning as cash withdrawals surge: 'Don't drain…'"
+    title = re.sub(rf":\s*[{_OPEN}].*[{_CLOSE}]$", "", title).strip()
+    if not title or _NOT_TICKER.search(title):
+        return None
+    return title
+
+
+# 7NEWS sections a ticker draws on; entertainment only when someone has died
+_SEVEN_SECTIONS = ("news", "politics", "business", "weather", "sport")
+_DEATH = re.compile(r"\b(dies|died|dead|death)\b", re.IGNORECASE)
+
+
 def seven() -> list[dict]:
     root = ET.fromstring(fetch("https://7news.com.au/rss"))
+    now = datetime.now(timezone.utc)
     items = []
     for item in root.iter("item"):
-        title = (item.findtext("title") or "").strip()
+        title = ticker_title(item.findtext("title") or "")
         link = (item.findtext("link") or "").strip()
-        if title and link.startswith("https://7news.com.au/"):
-            items.append({"title": title, "link": link})
+        if not title or not link.startswith("https://7news.com.au/"):
+            continue
+        section = link.removeprefix("https://7news.com.au/").split("/")[0]
+        if section not in _SEVEN_SECTIONS and not (section == "entertainment" and _DEATH.search(title)):
+            continue
+        try:
+            if now - parsedate_to_datetime(item.findtext("pubDate") or "") > MAX_AGE:
+                continue
+        except (TypeError, ValueError):
+            pass
+        items.append({"title": title, "link": link})
     return items[:LIMIT]
 
 
@@ -50,14 +97,21 @@ def nine() -> list[dict]:
     page = fetch("https://www.nine.com.au/").decode("utf-8", "replace")
     marker = "window.__APOLLO_STATE__ = "
     state, _ = json.JSONDecoder().raw_decode(page, page.index(marker) + len(marker))
+    oldest = (datetime.now(SYDNEY) - MAX_AGE).strftime("%Y%m%d")
     items, seen = [], set()
     for asset in state.values():
         if not isinstance(asset, dict) or asset.get("__typename") != "ArticleAsset":
             continue
-        title = ((asset.get("headlines") or {}).get("headline") or "").strip()
+        title = ticker_title((asset.get("headlines") or {}).get("headline") or "")
         path = (((asset.get("urls") or {}).get("canonical") or {}).get("path") or "").strip()
         # news sections only: the page also lists sport, celebrity, shopping and so on
         if not title or not path.startswith(("/australia-news/", "/world-news/")) or path in seen:
+            continue
+        if "/60-minutes/" in path:   # long-form features, not news
+            continue
+        # the front page keeps old stories for months; the date is in the address
+        dated = re.search(r"-(\d{8})-p\w+\.html$", path)
+        if dated and dated.group(1) < oldest:
             continue
         seen.add(path)
         items.append({"title": title, "link": "https://www.nine.com.au" + path})
