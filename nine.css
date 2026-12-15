@@ -40,7 +40,7 @@ body { display: grid; place-items: center; }
 /* the supplied logo file is dark blue; used as a mask so it shows in white like the original */
 #ident .logo { width: 7cqw; aspect-ratio: 1000 / 470; background: #fff; filter: drop-shadow(0.13cqw 0.13cqw 0 rgba(0, 0, 40, .6));
   -webkit-mask: url("Nine_%282001%29.svg") center / contain no-repeat; mask: url("Nine_%282001%29.svg") center / contain no-repeat; }
-#ident span { font-size: 1.12cqw; font-weight: 400; letter-spacing: .08em; margin-top: .3cqw; align-self: stretch; text-align: center; }
+#ident span { font-family: "Eurostile Extended", "Eurostile Ext", "Microgramma D Extended", "Microgramma", Michroma, Arial, sans-serif; font-size: .88cqw; font-weight: 400; letter-spacing: .12em; margin-right: -.12em; white-space: nowrap; margin-top: .3cqw; align-self: stretch; text-align: center; }
 #wx-h { left: 26.2%; top: 7.2%; font-size: 1.6cqw; white-space: nowrap; }
 #wx   { left: 26.2%; top: 11.3%; font-size: 1.6cqw; white-space: nowrap; transition: opacity .4s; }
 #when { right: 17.6%; top: 7.8%; display: flex; gap: 2.4cqw; font-size: 1.4cqw; white-space: nowrap; }
