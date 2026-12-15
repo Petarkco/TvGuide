@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nine Guide (2003 re-creation)</title>
+<meta name="description" content="A fan re-creation of the 2003 digital TV programme guide layout, driven by live schedule, headline and weather data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&display=swap">
+<link rel="stylesheet" href="nine2003.css">
+</head>
+<body>
+<main id="stage" aria-label="Nine Guide">
+  <!-- left: close-up glossy red spheres, out of focus, as in the 2002 idents -->
+  <svg id="bokeh" viewBox="0 0 600 480" preserveAspectRatio="none" aria-hidden="true">
+    <defs>
+      <radialGradient id="ball" cx=".38" cy=".3" r=".75">
+        <stop offset="0" stop-color="#f0605a"/>
+        <stop offset=".4" stop-color="#d42826"/>
+        <stop offset=".8" stop-color="#a00d0e"/>
+        <stop offset="1" stop-color="#7c0708"/>
+      </radialGradient>
+      <radialGradient id="rim" cx=".5" cy=".5" r=".5">
+        <stop offset=".86" stop-color="#ff8f86" stop-opacity="0"/>
+        <stop offset=".95" stop-color="#ffb0a6" stop-opacity=".7"/>
+        <stop offset="1" stop-color="#ffb0a6" stop-opacity="0"/>
+      </radialGradient>
+      <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4"/></filter>
+      <filter id="softer" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="14"/></filter>
+    </defs>
+    <rect width="600" height="480" fill="#a51114"/>
+    <g filter="url(#softer)">
+      <circle cx="560" cy="-30" r="150" fill="url(#ball)"/>
+      <circle cx="250" cy="20" r="130" fill="url(#ball)" opacity=".8"/>
+    </g>
+    <g filter="url(#soft)">
+      <circle cx="120" cy="250" r="190" fill="url(#ball)"/>
+      <circle cx="120" cy="250" r="190" fill="url(#rim)"/>
+      <circle cx="470" cy="330" r="160" fill="url(#ball)"/>
+      <circle cx="470" cy="330" r="160" fill="url(#rim)"/>
+      <circle cx="60" cy="520" r="150" fill="url(#ball)"/>
+      <circle cx="60" cy="520" r="150" fill="url(#rim)"/>
+    </g>
+  </svg>
+  <div id="veil"></div>
+
+  <!-- right: the white set with floating red spheres and their reflections -->
+  <div id="set">
+    <i class="sp" style="--x:99%;--y:35.4%;--d:16.7cqh"></i>
+    <i class="sp" style="--x:90.1%;--y:35.4%;--d:5.8cqh"></i>
+    <i class="sp" style="--x:62.8%;--y:46.7%;--d:11.5cqh"></i>
+    <i class="sp" style="--x:76%;--y:45%;--d:7.7cqh"></i>
+    <i class="sp" style="--x:84.3%;--y:54.7%;--d:9.8cqh"></i>
+    <i class="sp ref" style="--x:83.1%;--y:67.7%;--d:11.5cqh"></i>
+    <i class="sp ref" style="--x:74.4%;--y:69.6%;--d:6.9cqh"></i>
+    <i class="sp ref" style="--x:90.1%;--y:74.2%;--d:5.8cqh"></i>
+    <i class="sp ref" style="--x:62.7%;--y:77.6%;--d:10.4cqh"></i>
+  </div>
+
+  <!-- left column -->
+  <div id="news-h">NATIONAL NINE NEWS</div>
+  <div id="news"><a id="news-text" target="_blank" rel="noopener"></a></div>
+
+  <div class="tab tab-now">NOW</div>
+  <div class="row" id="now-row"><span class="tm"></span><span class="ttl"></span><span class="rt"></span></div>
+
+  <div id="tv" title="Click to turn sound on or off">
+    <video id="video" playsinline></video>
+    <div class="hint">CLICK FOR SOUND</div>
+  </div>
+
+  <div class="tab tab-next">NEXT</div>
+  <div class="row" id="next-row"><span class="tm"></span><span class="ttl"></span><span class="rt"></span></div>
+  <div id="next-rule"></div>
+  <div id="later"><div id="later-track"></div></div>
+
+  <div id="when"><span id="day">&nbsp;</span><span id="date"></span><span id="clock"></span></div>
+
+  <!-- right column -->
+  <div id="wx-h">TOMORROW'S WEATHER</div>
+  <div id="wx"><span id="wx-text">&nbsp;</span></div>
+  <div id="wx-icon" aria-hidden="true"></div>
+
+  <div class="bar bar-tonight">TONIGHT</div>
+  <div id="tonight"><div class="t-row"><span class="tm"></span><span class="ttl"></span></div><p class="syn"></p></div>
+
+  <div class="bar bar-promo" id="promo-h">&nbsp;</div>
+  <div id="promo"><div class="p-ttl"></div><p class="p-syn"></p></div>
+
+  <div id="ident"><img src="Nine_%282002%29_%28Red%29.svg" alt="Nine"><span>DIGITAL</span></div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script src="nine2003.js"></script>
+</body>
+</html>

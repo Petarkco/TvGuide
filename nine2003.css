@@ -1,0 +1,120 @@
+/* Nine Guide, 2003 look: red half with the ident's spheres in close-up, white half with them floating. */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #000; overflow: hidden; }
+body { display: grid; place-items: center; }
+
+/* 16:9 stage. Everything inside is sized in cqw / cqh so it scales like a TV picture. */
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  container-type: size;
+  overflow: hidden;
+  background: #fff;
+  /* the on-air face is a DIN; these are the nearest each system has */
+  font-family: "DIN Alternate", Bahnschrift, "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
+  font-weight: 500;
+  font-stretch: semi-condensed;
+  color: #fff;
+  user-select: none;
+}
+#stage > * { position: absolute; }
+
+/* ---------- backdrops ---------- */
+#bokeh { left: 0; top: 0; width: 59.7%; height: 100%; }
+/* the guide area is a shade flatter than the spheres around it */
+#veil { left: 19%; top: 19.4%; width: 40.7%; height: 62.6%; background: linear-gradient(90deg, rgba(178,22,24,0), rgba(178,22,24,.5) 12%, rgba(178,22,24,.55) 40%, rgba(178,22,24,.45)); }
+
+#set { left: 59.7%; top: 0; width: 40.3%; height: 100%; overflow: hidden;
+  background:
+    radial-gradient(ellipse 70% 9% at 55% 44%, rgba(150,150,150,.28), transparent 70%),
+    linear-gradient(180deg, #fafafa 0%, #f1f1f1 30%, #d9d9d9 44%, #e6e6e6 48%, #f7f7f7 62%, #ececec 80%, #f6f6f6 100%); }
+.sp { position: absolute; left: var(--x); top: var(--y); width: var(--d); aspect-ratio: 1; border-radius: 50%;
+  translate: -50% -50%;
+  background:
+    radial-gradient(circle at 36% 28%, rgba(255,255,255,.75) 0 4%, rgba(255,255,255,0) 11%),
+    radial-gradient(circle at 40% 34%, #f0423b 0%, #cf1715 38%, #9a0606 70%, #6a0000 92%, #8a1010 100%);
+  box-shadow: inset -.3cqh -.5cqh 1cqh rgba(60,0,0,.35), inset .2cqh .2cqh .6cqh rgba(255,140,130,.35);
+  animation: float var(--t, 14s) ease-in-out infinite alternate; }
+/* reflections on the floor: paler, softer, upside down, moving against the spheres above */
+.sp.ref { opacity: .32; filter: blur(.35cqh); scale: 1 -1; animation-direction: alternate-reverse;
+  background: radial-gradient(circle at 45% 60%, #f6a3a0 0%, #e0605c 45%, #c53a37 80%, rgba(197,58,55,.6) 100%); box-shadow: none; }
+.sp:nth-child(2n) { --t: 17s; --dy: -1.6cqh; }
+.sp:nth-child(3n) { --t: 21s; --dx: -1.2cqh; }
+@keyframes float { from { transform: translate(0, 0); } to { transform: translate(var(--dx, 1cqh), var(--dy, 1.4cqh)); } }
+
+/* ---------- shared text ---------- */
+.ttl { overflow: hidden; }
+.fit { display: inline-block; transform-origin: left center; white-space: nowrap; }
+.tm { font-variant-numeric: tabular-nums; }
+
+/* ---------- left column ---------- */
+#news-h { left: 18.85%; top: 8.8%; font-size: 1.5cqw; letter-spacing: .02em; white-space: nowrap; }
+#news   { left: 19.2%; top: 12.1%; width: 38.8%; font-size: 1.5cqw; white-space: nowrap; overflow: hidden; }
+#news-text { display: block; color: inherit; text-decoration: none; transition: opacity .5s; }
+#news-text[href]:hover { text-decoration: underline; }
+
+/* white tabs off the left edge with the word in red */
+.tab { left: 0; width: 24.1%; height: 3.25%; background: #fff; color: #cc1a1c; font-size: 1.8cqw; line-height: 3.3cqh;
+  text-align: right; padding-right: .6cqw; letter-spacing: .02em; }
+.tab-now  { top: 16.1%; }
+.tab-next { top: 53.6%; }
+
+.row { left: 19.1%; width: 39.4%; height: 4.2%; display: flex; align-items: center; font-size: 1.6cqw; white-space: nowrap; }
+#now-row  { top: 20.2%; }
+#next-row { top: 57.3%; }
+.row .tm, .lrow .tm { width: 5.1cqw; flex: none; text-align: right; }
+.row .ttl, .lrow .ttl { flex: 1; padding-left: 1.1cqw; }
+.row .rt, .lrow .rt { flex: none; text-align: right; padding-left: .8cqw; word-spacing: .35em; }
+#next-rule { left: 19.1%; top: 62.05%; width: 40.6%; height: .32%; background: #fff; }
+
+#tv { left: 25.9%; top: 25.6%; width: 27.8%; height: calc((27.8cqw - .5cqw) * 9 / 16 + .5cqw);
+  background: #000; border: .25cqw solid #d8d8d8; box-shadow: 0 0 0 .06cqw rgba(90,0,0,.5); overflow: hidden; cursor: pointer; }
+#tv video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+#tv .hint { position: absolute; left: 0; right: 0; bottom: 0; padding: .4cqw .6cqw; font-size: 1cqw; text-align: center; letter-spacing: .04em;
+  background: linear-gradient(transparent, rgba(0,0,0,.7)); opacity: 0; transition: opacity .25s; }
+#tv:hover .hint, #tv.msg .hint, #tv.quiet .hint { opacity: 1; }
+
+/* the rest of the day rolls slowly upward under the rule */
+#later { left: 19.1%; top: 62.4%; width: 39.4%; height: 19.6%; overflow: hidden; }
+#later-track { will-change: transform; }
+.lrow { height: 4.9cqh; display: flex; align-items: center; font-size: 1.6cqw; white-space: nowrap; }
+.lhead { height: 4.9cqh; display: flex; align-items: center; }
+.lhead span { width: 100%; margin-left: .2cqw; height: 3.2cqh; line-height: 3.3cqh; padding-left: 1.4cqw; font-size: 1.6cqw;
+  background: rgba(130, 8, 10, .55); letter-spacing: .02em; }
+
+#when { left: 0; top: 82%; width: 59.7%; height: 8.2%; padding-left: 19.1%; display: flex; align-items: center; gap: 2.3cqw;
+  background: #d02a22; font-weight: 500; white-space: nowrap; }
+#day { font-size: 2.75cqw; letter-spacing: .02em; }
+#date, #clock { font-size: 2.15cqw; padding-top: .3cqw; }
+#date { margin-left: .2cqw; }
+
+/* ---------- right column ---------- */
+#wx-h { left: 60.15%; top: 8.8%; font-size: 1.5cqw; color: #8a1212; letter-spacing: .01em; white-space: nowrap; }
+#wx   { left: 59.7%; top: 12%; width: 17.9%; height: 3.6%; background: #8f1414; padding-left: .6cqw; font-size: 1.5cqw; line-height: 3.7cqh; white-space: nowrap; overflow: hidden; }
+#wx-text { transition: opacity .4s; }
+#wx-icon { left: 78.05%; top: 9.2%; width: 3.6%; height: 6.45%; background: #0c0c0c; transition: opacity .4s; }
+#wx-icon svg { width: 100%; height: 100%; display: block; }
+
+.bar { left: 59.7%; right: 0; height: 3.25%; background: #c91d1e; font-size: 1.8cqw; line-height: 3.35cqh; padding-left: 1.05cqw; letter-spacing: .02em; white-space: nowrap; }
+.bar-tonight { top: 16.1%; }
+.bar-promo   { top: 58.85%; }
+
+#tonight { left: 60.4%; top: 20.6%; width: 21.2%; transition: opacity .5s; }
+#tonight .t-row { height: 3.25cqh; display: flex; align-items: center; background: #c91d1e; font-size: 1.5cqw; white-space: nowrap; padding: 0 .35cqw; }
+#tonight .tm { flex: none; }
+#tonight .ttl { flex: 1; padding-left: .7cqw; }
+#tonight .syn, #promo .p-syn { color: #c41a1c; font-size: 1.5cqw; line-height: 1.24; margin-top: .9cqh; padding-left: .25cqw; font-weight: 500;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+
+#promo { left: 60.45%; top: 63.3%; width: 21.2%; transition: opacity .5s; }
+#promo .p-ttl { color: #c41a1c; font-size: 1.5cqw; font-weight: 600; line-height: 1.24; text-transform: uppercase; letter-spacing: .01em;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+#promo .p-syn { margin-top: .6cqh; -webkit-line-clamp: 2; }
+.bar-promo, #promo-h { transition: opacity .5s; }
+
+#ident { left: 72.6%; top: 82.6%; width: 8.7%; display: flex; flex-direction: column; align-items: stretch; }
+#ident img { width: 100%; display: block; }
+#ident span { margin-top: .5cqh; color: #8c8c8c; font-family: Arial, Helvetica, sans-serif; font-weight: 400; font-size: 1.42cqw;
+  letter-spacing: .07em; text-align: center; line-height: 1; }
