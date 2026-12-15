@@ -1,188 +1,6 @@
 {
- "updated": "2026-12-14T17:46:23Z",
+ "updated": "2026-12-15T13:31:00Z",
  "items": [
-  {
-   "id": 3656899,
-   "start": "2026-12-14 23:19:00",
-   "title": "NBL Overtime",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3656949,
-   "start": "2026-12-15 00:09:00",
-   "title": "Tipping Point",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657005,
-   "start": "2026-12-15 01:05:00",
-   "title": "Drive TV",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657036,
-   "start": "2026-12-15 01:36:00",
-   "title": "TV Shop - Home Shopping",
-   "captions": false,
-   "widescreen": true
-  },
-  {
-   "id": 3657065,
-   "start": "2026-12-15 02:05:00",
-   "title": "TV Shop - Home Shopping",
-   "captions": false,
-   "widescreen": true
-  },
-  {
-   "id": 3657093,
-   "start": "2026-12-15 02:33:00",
-   "title": "Global Shop",
-   "captions": false,
-   "widescreen": true
-  },
-  {
-   "id": 3657122,
-   "start": "2026-12-15 03:02:00",
-   "title": "TV Shop - Home Shopping",
-   "captions": false,
-   "widescreen": true
-  },
-  {
-   "id": 3657150,
-   "start": "2026-12-15 03:30:00",
-   "title": "TV Shop - Home Shopping",
-   "captions": false,
-   "widescreen": true
-  },
-  {
-   "id": 3657179,
-   "start": "2026-12-15 03:59:00",
-   "title": "Skippy",
-   "captions": false,
-   "widescreen": true
-  },
-  {
-   "id": 3657211,
-   "start": "2026-12-15 04:31:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657240,
-   "start": "2026-12-15 05:00:00",
-   "title": "Today Early News",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657269,
-   "start": "2026-12-15 05:29:00",
-   "title": "Today",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657480,
-   "start": "2026-12-15 09:00:00",
-   "title": "Today Extra Summer",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657630,
-   "start": "2026-12-15 11:30:00",
-   "title": "9News Morning",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657661,
-   "start": "2026-12-15 12:01:00",
-   "title": "Croc Country",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657720,
-   "start": "2026-12-15 13:00:00",
-   "title": "Taronga: Who's Who In The Zoo",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657782,
-   "start": "2026-12-15 14:02:00",
-   "title": "Pointless",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657838,
-   "start": "2026-12-15 14:58:00",
-   "title": "Tipping Point",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657900,
-   "start": "2026-12-15 16:00:00",
-   "title": "9News Afternoon",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3657956,
-   "start": "2026-12-15 16:56:00",
-   "title": "Tipping Point Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3658019,
-   "start": "2026-12-15 17:59:00",
-   "title": "9News",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3658080,
-   "start": "2026-12-15 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3658111,
-   "start": "2026-12-15 19:31:00",
-   "title": "Jamie Durie's Future House",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3658179,
-   "start": "2026-12-15 20:39:00",
-   "title": "Love Island Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3658243,
-   "start": "2026-12-15 21:43:00",
-   "title": "The Summer I Turned Pretty",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3658299,
-   "start": "2026-12-15 22:39:00",
-   "title": "The Summer I Turned Pretty",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3658347,
    "start": "2026-12-15 23:27:00",
@@ -369,6 +187,174 @@
    "id": 3659800,
    "start": "2026-12-16 23:40:00",
    "title": "Sight Unseen",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3659844,
+   "start": "2026-12-17 00:24:00",
+   "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3659916,
+   "start": "2026-12-17 01:36:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3659945,
+   "start": "2026-12-17 02:05:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3659973,
+   "start": "2026-12-17 02:33:00",
+   "title": "Global Shop",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3660002,
+   "start": "2026-12-17 03:02:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3660030,
+   "start": "2026-12-17 03:30:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3660059,
+   "start": "2026-12-17 03:59:00",
+   "title": "Skippy",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3660091,
+   "start": "2026-12-17 04:31:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660120,
+   "start": "2026-12-17 05:00:00",
+   "title": "Today Early News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660149,
+   "start": "2026-12-17 05:29:00",
+   "title": "Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660360,
+   "start": "2026-12-17 09:00:00",
+   "title": "Today Extra Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660510,
+   "start": "2026-12-17 11:30:00",
+   "title": "9News Morning",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660540,
+   "start": "2026-12-17 12:00:00",
+   "title": "Melt My Heart This Christmas",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660657,
+   "start": "2026-12-17 13:57:00",
+   "title": "Pointless",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660718,
+   "start": "2026-12-17 14:58:00",
+   "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660780,
+   "start": "2026-12-17 16:00:00",
+   "title": "9News Afternoon",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660838,
+   "start": "2026-12-17 16:58:00",
+   "title": "Tipping Point Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660899,
+   "start": "2026-12-17 17:59:00",
+   "title": "9News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660960,
+   "start": "2026-12-17 19:00:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3660991,
+   "start": "2026-12-17 19:31:00",
+   "title": "Great Getaways",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3661052,
+   "start": "2026-12-17 20:32:00",
+   "title": "Paramedics",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3661111,
+   "start": "2026-12-17 21:31:00",
+   "title": "RPA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3661171,
+   "start": "2026-12-17 22:31:00",
+   "title": "A&E: After Dark",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3661226,
+   "start": "2026-12-17 23:26:00",
+   "title": "Pretty Hard Cases",
    "captions": true,
    "widescreen": true
   }
