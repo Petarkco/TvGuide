@@ -1,0 +1,110 @@
+/* Nine Guide, 2007 look: dark slate backdrop, the 2006 blue 9, orange accents, a black bar along the foot.
+   Positions are measured from the June 2007 footage (reference/Nine Network VPG - Digital TV (June 2007)). */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; background: #000; overflow: hidden; }
+body { display: grid; place-items: center; }
+
+#stage {
+  position: relative;
+  width: min(100vw, calc(100vh * 16 / 9));
+  aspect-ratio: 16 / 9;
+  container-type: size;
+  overflow: hidden;
+  /* lit from the top left, falling away to black at the right */
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.03) 0%, rgba(0,0,0,0) 40%, rgba(0,0,0,.12) 100%),
+    linear-gradient(90deg, #42494d 0%, #474e53 40%, #353c42 60%, #1d242b 75%, #0b1015 88%, #030507 100%);
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  color: #fff;
+  text-shadow: .08cqw .1cqw .15cqw rgba(0, 0, 0, .6);
+  user-select: none;
+}
+#stage > * { position: absolute; }
+
+.fit { display: inline-block; transform-origin: left center; white-space: nowrap; }
+.tm { font-variant-numeric: tabular-nums; }
+
+/* ---------- live picture, in a black frame with a shadow below ---------- */
+#tv { left: 21.55%; top: 9.58%; width: 24.84%; height: 24.58%; background: #000; overflow: hidden; cursor: pointer;
+  box-shadow: .1cqw .9cqh 1.1cqh rgba(0, 0, 0, .55); }
+#tv video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
+#tv .hint { position: absolute; left: 0; right: 0; bottom: 0; padding: .4cqw .6cqw; font-size: .95cqw; text-align: center; letter-spacing: .04em;
+  background: linear-gradient(transparent, rgba(0,0,0,.7)); opacity: 0; transition: opacity .25s; }
+#tv:hover .hint, #tv.msg .hint, #tv.quiet .hint { opacity: 1; }
+
+/* ---------- now / next ---------- */
+.lbl { color: #d86a1c; font-size: 1.2cqw; letter-spacing: .02em; line-height: 1; text-shadow: none; }
+#now-l  { left: 49.4%; top: 12%; }
+#next-l { left: 49.4%; top: 25.9%; }
+#now-arrow { left: 47.4%; top: 15.1%; width: 1.6%; height: 3.3%; background: #e0681c; border-radius: .15cqw;
+  box-shadow: inset 0 .2cqh .3cqh rgba(255,200,140,.45); }
+#now-arrow::after { content: ""; position: absolute; left: 35%; top: 26%; border: solid transparent; border-width: .82cqh 0 .82cqh .62cqw; border-left-color: #fff; }
+.ttl-line { left: 49.4%; width: 22%; display: flex; align-items: center; white-space: nowrap; line-height: 1; }
+.ttl-line .t { overflow: hidden; flex: 0 1 auto; min-width: 0; }
+#now-ttl  { top: 14.7%; height: 4.2%; font-size: 2.25cqw; }
+#next-tm  { left: 49.4%; top: 28.6%; font-size: 1.62cqw; line-height: 1; }
+#next-ttl { top: 31.6%; height: 3.2%; font-size: 1.62cqw; font-weight: 600; }
+#now-ttl .cls  { height: 2.5cqw; margin-left: 1.3cqw; }
+#next-ttl .cls { height: 1.75cqw; margin-left: 1cqw; }
+
+#logo { left: 72.18%; top: 23.06%; width: 9.17%; aspect-ratio: 1; box-shadow: .15cqw .3cqh .6cqh rgba(0,0,0,.35); }
+
+/* ---------- classification and captions marks: coloured tiles with the Board's symbol ---------- */
+.cls { display: inline-block; flex: none; position: relative; aspect-ratio: 1.12; border-radius: .12cqw;
+  background: var(--bg); box-shadow: inset 0 .15cqh .2cqh rgba(255,255,255,.25), inset 0 -.15cqh .2cqh rgba(0,0,0,.25); }
+.cls::after { content: ""; position: absolute; inset: 14%; background: var(--fg, #fff);
+  -webkit-mask: var(--sym) center / contain no-repeat; mask: var(--sym) center / contain no-repeat; }
+.cls.G  { --bg: #13a03a; }
+.cls.PG { --bg: #e6d71a; --fg: #3a3400; }
+.cls.M  { --bg: #2196e0; }
+.cls.MA15\+ { --bg: #d6262b; }
+.cls.R18\+, .cls.X18\+ { --bg: #222; }
+.cls.txt { --bg: #555; font-size: .55em; padding: 0 .3em; aspect-ratio: auto; display: inline-flex; align-items: center; }
+.cls.txt::after { display: none; }
+/* captioned: Nine's grey tile with a white S */
+.cc { display: inline-flex; flex: none; align-items: center; justify-content: center; aspect-ratio: 1.12; border-radius: .12cqw;
+  background: linear-gradient(#5c5c5c, #3a3a3a); color: #fff; font-weight: 800; font-size: 1.25cqw; line-height: 1; font-style: italic;
+  letter-spacing: -.05em; text-shadow: none; }
+
+/* ---------- promo: an orange strip down the left, the show's art, a black footer ---------- */
+#promo { left: 21.55%; top: 41.67%; width: 24.84%; height: 41.8%; background: #000; overflow: hidden; transition: opacity .5s; }
+#promo .strip { position: absolute; left: 0; top: 0; bottom: 0; width: 15.8%; background: linear-gradient(90deg, #f05308, #e44700); }
+#promo .pic { position: absolute; left: 15.8%; right: 0; top: 0; bottom: 13.6%; overflow: hidden; background: #111; }
+#promo .pic img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 30%; display: block; }
+#promo .pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 62%, rgba(0,0,0,.75) 100%); }
+#promo .p-ttl { position: absolute; left: 3.6%; right: 3%; bottom: 4%; z-index: 1; font-family: "Trajan Pro", Trajan, Cinzel, Georgia, serif;
+  font-weight: 500; font-size: 2.05cqw; line-height: .95; text-transform: uppercase; letter-spacing: .02em; font-variant: small-caps; }
+#promo .foot { position: absolute; left: 15.8%; right: 0; bottom: 0; height: 13.6%; border-top: .12cqw solid #e05a10;
+  padding-left: 3.6%; display: flex; flex-direction: column; justify-content: center; line-height: 1; }
+#promo .p-tag  { color: #e0601a; font-size: .95cqw; font-weight: 400; letter-spacing: .03em; text-shadow: none; }
+#promo .p-when { font-size: 1.75cqw; font-weight: 400; margin-top: .3cqh; letter-spacing: .01em; }
+
+/* ---------- the rest of the day, rolling up in a dark panel ---------- */
+#list { left: 48.43%; top: 41.25%; width: 32.9%; height: 42.6%; overflow: hidden;
+  background: linear-gradient(180deg, rgba(14,20,24,.94), rgba(4,8,11,.96)); }
+#list-track { will-change: transform; }
+.lrow { height: 5.7cqh; display: flex; align-items: center; font-size: 1.45cqw; letter-spacing: .09em; white-space: nowrap; padding-right: 1.2cqw; }
+.lrow .tm { width: 4.6cqw; flex: none; text-align: right; letter-spacing: .02em; }
+.lrow .ttl { flex: 1; min-width: 0; padding-left: .5cqw; overflow: hidden; line-height: 1.05; }
+.lrow .ttl.two { white-space: normal; font-size: .95em; }
+.lrow .mk { flex: none; display: flex; gap: .3cqw; height: 1.55cqw; }
+.lrow .mk > * { height: 100%; }
+.lhead { height: 6.4cqh; display: flex; align-items: center; padding-left: .2cqw; color: #e2701e; font-size: 2.1cqw; letter-spacing: .08em; }
+
+/* ---------- bottom bar ---------- */
+#rule { left: 1.1%; width: 97.5%; top: 85.7%; height: .42%; background: linear-gradient(90deg, #b8561c, #c96424 50%, #b8561c); }
+#bar  { left: 0; right: 0; top: 86.1%; height: 5.6%; background: #000; }
+/* below the bar the slate shows again */
+#stage::after { content: ""; position: absolute; left: 0; right: 0; top: 91.7%; bottom: 0;
+  background: linear-gradient(90deg, #4b5155 0%, #474d52 40%, #2c3238 62%, #0a0d10 80%, #000 100%); }
+#clock { left: 21.55%; top: 86.1%; height: 5.6%; display: flex; align-items: center; font-size: 1.72cqw; white-space: nowrap; word-spacing: .05em; }
+#wx { left: 54.3%; top: 86.7%; height: 4.7%; display: flex; align-items: stretch; font-size: 1.62cqw; transition: opacity .35s; }
+#wx-city { width: 16.2cqw; display: flex; align-items: center; justify-content: flex-end; padding-right: .9cqw; letter-spacing: .03em; white-space: nowrap;
+  background: linear-gradient(90deg, #002aae 0%, #002cb4 60%, #0046d2 100%); }
+#wx-min, #wx-max { width: 2.95cqw; display: flex; align-items: center; justify-content: center; }
+#wx-min { background: linear-gradient(#2f8ff0, #1468d8); }
+#wx-max { background: linear-gradient(#f2620e, #d84e02); }
+#wx-icon { width: 2.6cqw; margin-left: .25cqw; }
+#wx-icon svg { width: 100%; height: 100%; display: block; }

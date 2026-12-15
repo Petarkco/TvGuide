@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nine Guide (2007 re-creation)</title>
+<meta name="description" content="A fan re-creation of the 2007 digital TV programme guide layout, driven by live schedule and weather data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500&display=swap">
+<link rel="stylesheet" href="nine2007.css">
+</head>
+<body>
+<main id="stage" aria-label="Nine Guide">
+  <div id="tv" title="Click to turn sound on or off">
+    <video id="video" playsinline></video>
+    <div class="hint">CLICK FOR SOUND</div>
+  </div>
+
+  <div class="lbl" id="now-l">NOW</div>
+  <i id="now-arrow" aria-hidden="true"></i>
+  <div id="now-ttl" class="ttl-line"></div>
+
+  <div class="lbl" id="next-l">NEXT</div>
+  <div id="next-tm"></div>
+  <div id="next-ttl" class="ttl-line"></div>
+
+  <img id="logo" src="Nine_%282006%29.svg" alt="Nine">
+
+  <div id="promo">
+    <div class="strip"></div>
+    <div class="pic"><img alt=""><div class="p-ttl"></div></div>
+    <div class="foot"><span class="p-tag"></span><span class="p-when"></span></div>
+  </div>
+
+  <div id="list"><div id="list-track"></div></div>
+
+  <div id="rule"></div>
+  <div id="bar"></div>
+  <div id="clock"></div>
+  <div id="wx"><span id="wx-city"></span><span id="wx-min"></span><span id="wx-max"></span><span id="wx-icon" aria-hidden="true"></span></div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/hls.js@1/dist/hls.min.js"></script>
+<script src="nine2007.js"></script>
+</body>
+</html>
