@@ -16,6 +16,7 @@ body { display: grid; place-items: center; }
   font-family: "FF DIN", "DIN Pro", "DIN Next LT Pro", "DINPro", Barlow, Arial, sans-serif;
   font-weight: 600;
   color: #fff;
+  text-shadow: .1cqw .1cqw .18cqw rgba(70, 0, 0, .55);   /* the soft dark shadow white text has on air */
   user-select: none;
 }
 #stage > * { position: absolute; }
@@ -49,8 +50,8 @@ body { display: grid; place-items: center; }
 .tm { font-variant-numeric: tabular-nums; }
 
 /* ---------- left column ---------- */
-#news-h { left: 18.85%; top: 8.8%; font-size: 1.5cqw; letter-spacing: .02em; white-space: nowrap; }
-#news   { left: 19.2%; top: 12.1%; width: 38.8%; font-size: 1.5cqw; white-space: nowrap; overflow: hidden; }
+#news-h { left: 18.85%; top: 8.8%; font-size: 1.5cqw; letter-spacing: .035em; white-space: nowrap; }
+#news   { left: 19.2%; top: 12.1%; width: 38.8%; font-size: 1.5cqw; font-weight: 500; letter-spacing: .025em; white-space: nowrap; overflow: hidden; }
 #news-text { display: block; color: inherit; text-decoration: none; transition: opacity .5s; }
 #news-text[href]:hover { text-decoration: underline; }
 
@@ -118,3 +119,6 @@ body { display: grid; place-items: center; }
 /* the DIGITAL wordmark is set in Eurostile Extended; Michroma (after Microgramma) where that is missing */
 #ident span { margin-top: .55cqh; color: #9a9a9a; font-family: "Eurostile Extended", "Eurostile Ext", "Microgramma D Extended", "Microgramma", Michroma, Arial, sans-serif; font-weight: 400;
   font-size: 1.12cqw; letter-spacing: .15em; margin-right: -.15em; text-align: center; line-height: 1; white-space: nowrap; }
+
+/* red text on the white side, and the red-on-white tabs, carry no shadow */
+.tab, #wx-h, #tonight .syn, #promo, #ident span { text-shadow: none; }
