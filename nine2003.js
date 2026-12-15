@@ -174,16 +174,8 @@
       showTonight(0);
     }
 
-    // The promo panel: prime-time programmes on the coming nights.
-    const seen = new Set();
-    const promos = programs.filter(p => {
-      const d = p.start.slice(0, 10), hm = p.start.slice(11, 16);
-      if (d <= now.date || hm < '19:30' || hm > '21:30' || /news|today|a current affair/i.test(p.title)) return false;
-      if (seen.has(p.title)) return false;
-      seen.add(p.title);
-      return true;
-    }).slice(0, 10);
-    const pKey = JSON.stringify(promos.map(p => p.start));
+    const promos = flagships(now);
+    const pKey = JSON.stringify(promos.map(p => [p.start, p.image]));
     if (pKey !== promoKey) {
       promoKey = pKey;
       promoList = promos;
@@ -267,13 +259,53 @@
     fade(box, put);
   }
 
+  /* ---------- the promo panel: Nine's flagship shows on the coming nights ----------
+     shows-nine.json is 9now's shows and their 16:9 key art, refreshed by the "Update headlines"
+     GitHub Action. A flagship here is a show that fills prime time this week and has key art on
+     9now; each is promoted at its next airing after tonight. With no key art at all the panel
+     falls back to titles and write-ups, as the original did for a show without a picture. */
+  const PRIME = ['19:00', '21:30'];
+  const NOT_PROMOTED = /news|^today|a current affair|^movie/i;
+  let art = new Map();   // normalised title -> image URL
+  const norm = t => t.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, ' ').trim().replace(/^the /, '');
+  async function loadShows() {
+    try {
+      const j = await (await fetch('shows-nine.json', { cache: 'no-store' })).json();
+      art = new Map((j.items || []).map(i => [norm(i.title), i.image]));
+      promoKey = '';
+      renderGuide();
+    } catch (e) { /* the panel keeps to titles */ }
+  }
+  function flagships(now) {
+    const prime = programs.filter(p => {
+      const hm = p.start.slice(11, 16);
+      return hm >= PRIME[0] && hm <= PRIME[1] && !NOT_PROMOTED.test(p.title);
+    });
+    const shows = new Map();   // title -> {slots, next}
+    for (const p of prime) {
+      const s = shows.get(p.title) || { slots: 0, next: null };
+      s.slots++;
+      if (!s.next && p.start.slice(0, 10) > now.date) s.next = p;
+      shows.set(p.title, s);
+    }
+    let list = [...shows.values()].filter(s => s.next)
+      .map(s => ({ ...s.next, slots: s.slots, image: art.get(norm(s.next.title)) || '' }));
+    if (list.some(p => p.image)) list = list.filter(p => p.image);
+    return list.sort((a, b) => b.slots - a.slots || (a.start < b.start ? -1 : 1))
+      .slice(0, 6)
+      .sort((a, b) => a.start < b.start ? -1 : 1);
+  }
+
   function showPromo(step) {
     const box = $('promo'), head = $('promo-h');
     const put = () => {
       const p = promoList[promoIdx];
       box.style.visibility = p ? '' : 'hidden';
-      head.textContent = p ? `${fmtTime(p.start)} ${weekday(p.start)}` : ' ';
+      head.textContent = p ? `${fmtTime(p.start)} ${weekday(p.start)}` : '\u00a0';
       if (!p) return;
+      const img = box.querySelector('img');
+      box.classList.toggle('pic', !!p.image);
+      if (p.image) { img.src = p.image; img.alt = p.title; } else img.removeAttribute('src');
       box.querySelector('.p-ttl').textContent = p.title;
       box.querySelector('.p-syn').textContent = p.desc;
     };
@@ -291,14 +323,15 @@
     : c <= 67 || (c >= 80 && c <= 82) ? 'rain' : c <= 86 ? 'snow' : 'storm';
   const CLOUD = (fill, dx = 0, dy = 0) =>
     `<path transform="translate(${dx} ${dy})" fill="${fill}" d="M12 30a7 7 0 0 1 1-13.9A9 9 0 0 1 30 13a7 7 0 0 1 6 11 6 6 0 0 1-2 6z"/>`;
+  // the sun's rays on air are small pale triangles pointing outward
   const SUN = (cx, cy, r) => {
     let rays = '';
-    for (let i = 0; i < 8; i++) {
-      const a = i * Math.PI / 4, c = Math.cos(a), s = Math.sin(a);
-      rays += `<line x1="${cx + c * (r + 2.5)}" y1="${cy + s * (r + 2.5)}" x2="${cx + c * (r + 6)}" y2="${cy + s * (r + 6)}"/>`;
+    for (let i = 0; i < 12; i++) {
+      const a = i * Math.PI / 6, c = Math.cos(a), s = Math.sin(a), w = 0.17;
+      const p = (rad, ang) => `${(cx + Math.cos(ang) * rad).toFixed(2)},${(cy + Math.sin(ang) * rad).toFixed(2)}`;
+      rays += `<polygon points="${p(r + 2, a - w)} ${p(r + 2, a + w)} ${p(r + 6.5, a)}"/>`;
     }
-    return `<g stroke="#ffc21a" stroke-width="2.4" stroke-linecap="round">${rays}</g>` +
-      `<circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#wxsun)"/>`;
+    return `<g fill="#fff4c8">${rays}</g><circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#wxsun)"/>`;
   };
   function wxIcon(kind) {
     const defs = '<defs><radialGradient id="wxsun" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#fff3a0"/>' +
@@ -417,6 +450,7 @@
   refreshEpg();
   loadWeather();
   loadCaptions();
+  loadShows();
 
   setInterval(renderGuide, 5000);                 // clock, now/next roll-over
   setInterval(() => showTonight(1), 8000);
@@ -425,4 +459,5 @@
   setInterval(refreshEpg, 30 * 60 * 1000);
   setInterval(loadWeather, 30 * 60 * 1000);
   setInterval(loadCaptions, 30 * 60 * 1000);
+  setInterval(loadShows, 6 * 60 * 60 * 1000);
 })();

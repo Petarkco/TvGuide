@@ -22,11 +22,11 @@ body { display: grid; place-items: center; }
 #stage > * { position: absolute; }
 
 /* ---------- backdrops ---------- */
-#bokeh { left: 0; top: 0; width: 59.7%; height: 100%; }
+#bokeh { left: 0; top: 0; width: 59.7%; height: 90.2%; }
 /* the guide area is a shade flatter than the spheres around it */
 #veil { left: 19%; top: 19.4%; width: 40.7%; height: 62.6%; background: linear-gradient(90deg, rgba(178,22,24,0), rgba(178,22,24,.5) 12%, rgba(178,22,24,.55) 40%, rgba(178,22,24,.45)); }
 
-#set { left: 59.7%; top: 0; width: 40.3%; height: 100%; overflow: hidden;
+#set { left: 59.7%; top: 0; width: 40.3%; height: 90.2%; overflow: hidden;
   background:
     radial-gradient(ellipse 70% 9% at 55% 44%, rgba(150,150,150,.28), transparent 70%),
     linear-gradient(180deg, #fafafa 0%, #f1f1f1 30%, #d9d9d9 44%, #e6e6e6 48%, #f7f7f7 62%, #ececec 80%, #f6f6f6 100%); }
@@ -68,8 +68,10 @@ body { display: grid; place-items: center; }
 .row .rt, .lrow .rt { flex: none; text-align: right; padding-left: .8cqw; word-spacing: .35em; }
 #next-rule { left: 19.1%; top: 62.05%; width: 40.6%; height: .32%; background: #fff; }
 
+/* an embossed white frame: lit top and left, shaded bottom and right, casting a shadow down-right */
 #tv { left: 25.9%; top: 25.6%; width: 27.8%; height: calc((27.8cqw - .5cqw) * 9 / 16 + .5cqw);
-  background: #000; border: .25cqw solid #d8d8d8; box-shadow: 0 0 0 .06cqw rgba(90,0,0,.5); overflow: hidden; cursor: pointer; }
+  background: #000; border: .25cqw solid; border-color: #fff #bdbdbd #a8a8a8 #f4f4f4; overflow: hidden; cursor: pointer;
+  box-shadow: .18cqw .2cqw .28cqw rgba(60, 0, 0, .7), -.05cqw -.05cqw 0 rgba(255, 210, 205, .5), inset .1cqw .1cqw .12cqw rgba(0, 0, 0, .8); }
 #tv video { width: 100%; height: 100%; object-fit: cover; display: block; background: #000; }
 #tv .hint { position: absolute; left: 0; right: 0; bottom: 0; padding: .4cqw .6cqw; font-size: 1cqw; text-align: center; letter-spacing: .04em;
   background: linear-gradient(transparent, rgba(0,0,0,.7)); opacity: 0; transition: opacity .25s; }
@@ -93,7 +95,8 @@ body { display: grid; place-items: center; }
 #wx-h { left: 60.15%; top: 8.8%; font-size: 1.5cqw; color: #8a1212; letter-spacing: .01em; white-space: nowrap; }
 #wx   { left: 59.7%; top: 12%; width: 17.9%; height: 3.6%; background: #8f1414; padding-left: .6cqw; font-size: 1.5cqw; line-height: 3.7cqh; white-space: nowrap; overflow: hidden; }
 #wx-text { transition: opacity .4s; }
-#wx-icon { left: 78.05%; top: 9.2%; width: 3.6%; height: 6.45%; background: #0c0c0c; transition: opacity .4s; }
+#wx-icon { left: 78.05%; top: 9.2%; width: 3.6%; height: 6.45%; border-radius: .55cqw; transition: opacity .4s; overflow: hidden;
+  background: linear-gradient(180deg, #4a4a4a, #262626 60%, #1c1c1c); box-shadow: 0 0 0 .1cqw #c4c4c4, .08cqw .1cqw .2cqw rgba(0,0,0,.35); }
 #wx-icon svg { width: 100%; height: 100%; display: block; }
 
 .bar { left: 59.7%; right: 0; height: 3.25%; background: #c91d1e; font-size: 1.8cqw; line-height: 3.35cqh; padding-left: 1.05cqw; letter-spacing: .02em; white-space: nowrap; }
@@ -107,16 +110,20 @@ body { display: grid; place-items: center; }
 #tonight .syn, #promo .p-syn { color: #c41a1c; font-size: 1.5cqw; line-height: 1.24; margin-top: .9cqh; padding-left: .25cqw; font-weight: 500;
   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
-#promo { left: 60.45%; top: 63.3%; width: 21.2%; transition: opacity .5s; }
+#promo { left: 60.8%; top: 62.9%; width: 21.2%; transition: opacity .5s; }
+#promo img { display: none; width: 16.75cqw; aspect-ratio: 16 / 9; object-fit: cover; }
+#promo.pic img { display: block; }
+#promo.pic .p-ttl, #promo.pic .p-syn { display: none; }
 #promo .p-ttl { color: #c41a1c; font-size: 1.5cqw; font-weight: 600; line-height: 1.24; text-transform: uppercase; letter-spacing: .01em;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 #promo .p-syn { margin-top: .6cqh; -webkit-line-clamp: 2; }
 .bar-promo, #promo-h { transition: opacity .5s; }
 
+#blackbar { left: 0; right: 0; top: 90.2%; bottom: 0; background: #000; }
 #ident { left: 72.6%; top: 82.6%; width: 8.7%; display: flex; flex-direction: column; align-items: stretch; }
 #ident img { width: 100%; display: block; }
 /* the DIGITAL wordmark is set in Eurostile Extended; Michroma (after Microgramma) where that is missing */
-#ident span { margin-top: .55cqh; color: #9a9a9a; font-family: "Eurostile Extended", "Eurostile Ext", "Microgramma D Extended", "Microgramma", Michroma, Arial, sans-serif; font-weight: 400;
+#ident span { margin-top: .55cqh; color: #cfcfcf; font-family: "Eurostile Extended", "Eurostile Ext", "Microgramma D Extended", "Microgramma", Michroma, Arial, sans-serif; font-weight: 400;
   font-size: 1.12cqw; letter-spacing: .15em; margin-right: -.15em; text-align: center; line-height: 1; white-space: nowrap; }
 
 /* red text on the white side, and the red-on-white tabs, carry no shadow */

@@ -9,6 +9,8 @@ its headlines change, so "updated" is the time of the last change.
   headlines-abc.json   ABC News, NSW and sport RSS feeds (abc.html); these also keep each
                        story's one-line summary, which the ABC pages show under the headline
   captions-nine.json   which Nine programmes are captioned, from the yourtv.com.au guide (nine.html)
+  shows-nine.json      9now's shows and their key art, from its genre pages (nine2003.html);
+                       refetched at most every twelve hours
   guide-seven.json     Seven's Sydney schedule, from tvguidetonight.com.au (seven.html); that
                        site's API does not let other sites read it, so it is copied here
 
@@ -282,6 +284,36 @@ def tvgt_schedule(channel_id: str, out_name: str) -> list[dict]:
     return [items[k] for k in sorted(items)]
 
 
+_SHOW_CARD = re.compile(
+    r'<h2 class="show_card__name">(.*?)</h2>.*?<source type="image/webp" srcSet="([^"]*)"', re.DOTALL)
+SHOWS_MAX_AGE = timedelta(hours=12)   # the genre pages are large and the key art changes rarely
+
+
+def nine_shows(out_name: str) -> list[dict]:
+    """Every show on 9now's genre pages with its 16:9 key art, for the promo panel (nine2003.html)."""
+    try:
+        saved = json.loads((ROOT / out_name).read_text(encoding="utf-8"))
+        age = datetime.now(timezone.utc) - datetime.fromisoformat(saved["updated"].replace("Z", "+00:00"))
+        if age < SHOWS_MAX_AGE and saved["items"]:
+            return saved["items"]
+    except (OSError, ValueError, KeyError):
+        pass
+    genres = sorted(set(re.findall(r'href="/shows/([a-z0-9-]+)"', fetch("https://www.9now.com.au/genres").decode("utf-8"))))
+    shows = {}
+    for genre in genres:
+        try:
+            page = fetch(f"https://www.9now.com.au/shows/{genre}").decode("utf-8")
+        except Exception:   # one genre failing leaves the others
+            continue
+        for name, srcset in _SHOW_CARD.findall(page):
+            name = html.unescape(re.sub(r"<[^>]+>", "", name)).strip()
+            sizes = {int(w): u for u, w in re.findall(r"(\S+) (\d+)w", srcset)}
+            if name and sizes and name not in shows:
+                shows[name] = sizes.get(480) or sizes[min(sizes, key=lambda w: abs(w - 480))]
+        time.sleep(0.25)   # go gently
+    return [{"title": t, "image": shows[t]} for t in sorted(shows)]
+
+
 def write(name: str, items: list[dict]) -> None:
     out = ROOT / name
     try:
@@ -303,6 +335,7 @@ def main() -> int:
         ("headlines-abc.json", abc),
         ("captions-nine.json", lambda: airing_flags(18671, "captions-nine.json")),   # Nine, Sydney
         ("guide-seven.json", lambda: tvgt_schedule("104028", "guide-seven.json")),     # 7 Sydney
+        ("shows-nine.json", lambda: nine_shows("shows-nine.json")),
     )
     for name, source in sources:
         try:
