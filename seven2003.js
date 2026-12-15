@@ -486,7 +486,7 @@
     async () => {
       const j = await getJson('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(NEWS_RSS));
       if (j.status !== 'ok') throw new Error('rss2json');
-      return j.items.map(i => ({ title: i.title, link: i.link }));
+      return tickerHeadlines(j.items.map(i => ({ title: i.title, link: i.link, pubDate: i.pubDate })));
     }
   ];
   async function loadHeadlines() {

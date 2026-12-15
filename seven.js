@@ -212,11 +212,13 @@
     const doc = new DOMParser().parseFromString(xml, 'text/xml');
     return [...doc.querySelectorAll('item')].map(i => ({
       title: (i.querySelector('title')?.textContent || '').trim(),
-      link: (i.querySelector('link')?.textContent || '').trim()
+      link: (i.querySelector('link')?.textContent || '').trim(),
+      pubDate: (i.querySelector('pubDate')?.textContent || '').trim()
     }));
   }
   // 7news.com.au does not send CORS headers, so a browser cannot read it directly.
-  // The relays below are only a fallback for when headlines.json is missing or out of date.
+  // The relays below are only a fallback for when headlines.json is missing or out of date;
+  // they read the raw feed, so their items go through tickerHeadlines (headline-filter.js).
   const NEWS_SOURCES = [
     async () => {   // headlines.json is refreshed by the "Update headlines" GitHub Action
       const j = await (await fetch('headlines.json', { cache: 'no-store' })).json();
@@ -227,11 +229,11 @@
       const r = await fetch('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(NEWS_RSS));
       const j = await r.json();
       if (j.status !== 'ok') throw new Error('rss2json');
-      return j.items.map(i => ({ title: i.title, link: i.link }));
+      return tickerHeadlines(j.items.map(i => ({ title: i.title, link: i.link, pubDate: i.pubDate })));
     },
-    async () => parseRss(await (await fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(NEWS_RSS))).text()),
-    async () => parseRss(await (await fetch('https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(NEWS_RSS))).text()),
-    async () => parseRss(await (await fetch(NEWS_RSS)).text())
+    async () => tickerHeadlines(parseRss(await (await fetch('https://api.allorigins.win/raw?url=' + encodeURIComponent(NEWS_RSS))).text())),
+    async () => tickerHeadlines(parseRss(await (await fetch('https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(NEWS_RSS))).text())),
+    async () => tickerHeadlines(parseRss(await (await fetch(NEWS_RSS)).text()))
   ];
   async function loadHeadlines() {
     for (const source of NEWS_SOURCES) {
