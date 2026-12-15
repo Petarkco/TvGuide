@@ -59,7 +59,8 @@ body { display: grid; place-items: center; }
 .cls.G  { --bg: #13a03a; }
 .cls.PG { --bg: #e6d71a; --fg: #3a3400; }
 .cls.M  { --bg: #2196e0; }
-.cls.MA15\+ { --bg: #d6262b; }
+.cls.MA15\+ { --bg: #d6262b; aspect-ratio: 1.75; }
+.cls.MA15\+::after { inset: 10% 8%; }
 .cls.R18\+, .cls.X18\+ { --bg: #222; }
 .cls.txt { --bg: #555; font-size: .55em; padding: 0 .3em; aspect-ratio: auto; display: inline-flex; align-items: center; }
 .cls.txt::after { display: none; }
@@ -72,8 +73,11 @@ body { display: grid; place-items: center; }
 #promo { left: 21.55%; top: 41.67%; width: 24.84%; height: 41.8%; background: #000; overflow: hidden; transition: opacity .5s; }
 #promo .strip { position: absolute; left: 0; top: 0; bottom: 0; width: 15.8%; background: linear-gradient(90deg, #f05308, #e44700); }
 #promo .pic { position: absolute; left: 15.8%; right: 0; top: 0; bottom: 13.6%; overflow: hidden; background: #111; }
-#promo .pic img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 30%; display: block; }
+/* 9now's key art is 16:9 and carries the show's title, so it is shown whole, over a blurred, darkened copy of itself */
+#promo .pic::before { content: ""; position: absolute; inset: -10%; background: var(--art) center / cover no-repeat; filter: blur(1.2cqw) brightness(.45); }
+#promo .pic img { position: relative; width: 100%; height: 100%; object-fit: contain; display: block; }
 #promo .pic::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 62%, rgba(0,0,0,.75) 100%); }
+#promo.has-art .pic::after, #promo.has-art .p-ttl { display: none; }
 #promo .p-ttl { position: absolute; left: 3.6%; right: 3%; bottom: 4%; z-index: 1; font-family: "Trajan Pro", Trajan, Cinzel, Georgia, serif;
   font-weight: 500; font-size: 2.05cqw; line-height: .95; text-transform: uppercase; letter-spacing: .02em; font-variant: small-caps; }
 #promo .foot { position: absolute; left: 15.8%; right: 0; bottom: 0; height: 13.6%; border-top: .12cqw solid #e05a10;

@@ -284,6 +284,8 @@
       if (!p) return;
       const img = box.querySelector('img');
       img.style.visibility = p.image ? '' : 'hidden';
+      box.classList.toggle('has-art', !!p.image);
+      box.querySelector('.pic').style.setProperty('--art', p.image ? `url("${p.image}")` : 'none');
       if (p.image) { img.src = p.image; img.alt = p.title; } else img.removeAttribute('src');
       box.querySelector('.p-ttl').textContent = p.title;
       const tomorrow = addHours(sydneyParts().date + ' 12:00:00', 24).slice(0, 10);
