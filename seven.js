@@ -289,10 +289,6 @@
     track.textContent = '';
     const build = () => {
       const frag = document.createDocumentFragment();
-      if (!headlines.length && !weather.length) {
-        const a = el('a', null, 'Headlines are unavailable right now.');
-        frag.appendChild(a);
-      }
       const news = el('span', 'part'), wx = el('span', 'part');
       news.dataset.label = 'headlines'; wx.dataset.label = 'weather';
       for (const h of headlines) {

@@ -504,8 +504,8 @@
     tickerKey = key;
     const track = $('ticker-track');
     track.textContent = '';
-    const lines = headlines.length ? headlines.map(h => /[.!?]$/.test(h.title) ? h.title : h.title + '.')
-      : ['Headlines are unavailable right now.'];
+    // no headlines: the crawl is left blank
+    const lines = headlines.map(h => /[.!?]$/.test(h.title) ? h.title : h.title + '.');
     for (let copy = 0; copy < 2; copy++) for (const t of lines) track.appendChild(el('span', null, t));
     paceTicker();
   }

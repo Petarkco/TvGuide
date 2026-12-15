@@ -247,7 +247,6 @@
         if (first) showHeadline(0);
       }
     } catch (e) { /* keep whatever is showing */ }
-    if (!headlines.length) $('news-text').textContent = 'Headlines are unavailable right now.';
   }
   function showHeadline(step) {
     if (!headlines.length) return;
