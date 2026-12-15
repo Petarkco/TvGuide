@@ -52,8 +52,7 @@ body { display: grid; place-items: center; }
 /* ---------- left column ---------- */
 #news-h { left: 18.85%; top: 8.8%; font-size: 1.5cqw; letter-spacing: .035em; white-space: nowrap; }
 #news   { left: 19.2%; top: 12.1%; width: 38.8%; font-size: 1.5cqw; font-weight: 500; letter-spacing: .025em; white-space: nowrap; overflow: hidden; }
-#news-text { display: block; color: inherit; text-decoration: none; transition: opacity .5s; }
-#news-text[href]:hover { text-decoration: underline; }
+#news-text { display: inline-block; transform-origin: left center; }   /* the slogan, squeezed only if it must */
 
 /* white tabs off the left edge with the word in red */
 .tab { left: 0; width: 24.1%; height: 3.25%; background: #fff; color: #cc1a1c; font-size: 1.8cqw; line-height: 3.3cqh;

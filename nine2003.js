@@ -343,34 +343,6 @@
     setTimeout(put, 400);
   }
 
-  /* ---------- the news line: one headline at a time ----------
-     headlines-nine.json is refreshed from the nine.com.au front page by the "Update headlines" GitHub Action. */
-  let headlines = [], newsIdx = 0;
-  async function loadHeadlines() {
-    try {
-      const j = await (await fetch('headlines-nine.json', { cache: 'no-store' })).json();
-      const items = (j.items || []).filter(i => i.title);
-      if (items.length) {
-        const first = !headlines.length;
-        headlines = items;
-        if (first) showHeadline(0);
-      }
-    } catch (e) { /* keep whatever is showing */ }
-  }
-  function showHeadline(step) {
-    if (!headlines.length) return;
-    newsIdx = (newsIdx + step) % headlines.length;
-    const a = $('news-text'), h = headlines[newsIdx];
-    const put = () => {
-      setFitted(a, h.title);
-      if (/^https:\/\/www\.nine\.com\.au\//.test(h.link)) a.href = h.link; else a.removeAttribute('href');
-      a.style.opacity = '1';
-    };
-    if (!step) return put();
-    a.style.opacity = '0';
-    setTimeout(put, 500);
-  }
-
   /* ---------- live picture ---------- */
   function startVideo() {
     const video = $('video'), tv = $('tv'), hint = tv.querySelector('.hint');
@@ -431,11 +403,11 @@
 
   /* ---------- go ---------- */
   window.addEventListener('resize', () => {
-    document.querySelectorAll('.ttl, #news-text').forEach(fit);
+    document.querySelectorAll('.ttl, #news').forEach(fit);
     remeasureLater();
   });
   // the fallback web font can arrive after the first layout
-  if (document.fonts) document.fonts.ready.then(() => { laterKey = ''; renderGuide(); showHeadline(0); });
+  if (document.fonts) document.fonts.ready.then(() => { laterKey = ''; renderGuide(); fit($('news')); });
 
   renderGuide();
   startVideo();
@@ -444,16 +416,13 @@
   const refreshEpg = () => loadEpg().then(renderGuide).catch(e => console.warn('Guide data unavailable:', e));
   refreshEpg();
   loadWeather();
-  loadHeadlines();
   loadCaptions();
 
   setInterval(renderGuide, 5000);                 // clock, now/next roll-over
   setInterval(() => showTonight(1), 8000);
   setInterval(() => showPromo(1), 10000);
   setInterval(() => showWeather(1), 6000);
-  setInterval(() => showHeadline(1), 9000);
   setInterval(refreshEpg, 30 * 60 * 1000);
   setInterval(loadWeather, 30 * 60 * 1000);
-  setInterval(loadHeadlines, 10 * 60 * 1000);
   setInterval(loadCaptions, 30 * 60 * 1000);
 })();
