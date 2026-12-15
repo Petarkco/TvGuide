@@ -6,12 +6,15 @@ its headlines change, so "updated" is the time of the last change.
 
   headlines.json       7NEWS, from its RSS feed          (seven.html)
   headlines-nine.json  nine.com.au, from its front page  (nine.html)
+  headlines-abc.json   ABC News, NSW and sport RSS feeds (abc.html); these also keep each
+                       story's one-line summary, which the ABC pages show under the headline
   captions-nine.json   which Nine programmes are captioned, from the yourtv.com.au guide (nine.html)
   guide-seven.json     Seven's Sydney schedule, from tvguidetonight.com.au (seven.html); that
                        site's API does not let other sites read it, so it is copied here
 
-Headline files hold titles and links only.
+Headline files hold titles and links only, apart from headlines-abc.json.
 """
+import html
 import json
 import re
 import sys
@@ -145,6 +148,39 @@ def nine() -> list[dict]:
     return bulletin(items)   # Nine's list here is news sections only, so it has no sport
 
 
+_ABC_NSW = "https://www.abc.net.au/news/feed/52498/rss.xml"      # NSW: Digital 44 was a Sydney service
+_ABC_SPORT = "https://www.abc.net.au/news/feed/2942460/rss.xml"
+_ABC_NEWS_PLACES, _ABC_SPORT_PLACES = 12, 9   # four pages of three, then three pages of sport
+
+
+def _abc_feed(url: str) -> list[dict]:
+    """Newest-first stories from an ABC feed: headline, one-line summary and link."""
+    now = datetime.now(timezone.utc)
+    items = []
+    for item in ET.fromstring(fetch(url)).iter("item"):
+        title = ticker_title(item.findtext("title") or "")
+        link = (item.findtext("link") or "").strip()
+        if not title or not link.startswith("https://www.abc.net.au/"):
+            continue
+        try:
+            if now - parsedate_to_datetime(item.findtext("pubDate") or "") > MAX_AGE:
+                continue
+        except (TypeError, ValueError):
+            pass
+        summary = html.unescape(re.sub(r"<[^>]+>", " ", item.findtext("description") or ""))
+        items.append({"title": title, "summary": " ".join(summary.split()), "link": link})
+    return items
+
+
+def abc() -> list[dict]:
+    """NSW news, then sport. Sport stories also filed under NSW are kept for the sport pages."""
+    all_sport = _abc_feed(_ABC_SPORT)
+    sport = all_sport[:_ABC_SPORT_PLACES]
+    sport_links = {i["link"] for i in all_sport}
+    news = [i for i in _abc_feed(_ABC_NSW) if i["link"] not in sport_links][:_ABC_NEWS_PLACES]
+    return [{**i, "kind": "news"} for i in news] + [{**i, "kind": "sport"} for i in sport]
+
+
 _guide_days: dict[str, list] = {}
 
 
@@ -264,6 +300,7 @@ def main() -> int:
     sources = (
         ("headlines.json", seven),
         ("headlines-nine.json", nine),
+        ("headlines-abc.json", abc),
         ("captions-nine.json", lambda: airing_flags(18671, "captions-nine.json")),   # Nine, Sydney
         ("guide-seven.json", lambda: tvgt_schedule("104028", "guide-seven.json")),     # 7 Sydney
     )

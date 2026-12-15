@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ABC News Sport &amp; Weather on Digital 44 (2008 re-creation)</title>
+<meta name="description" content="A fan re-creation of the ABC's News Sport &amp; Weather datacast on Digital 44 in Sydney, 2008, driven by live ABC headlines and weather.">
+<link rel="stylesheet" href="abc.css">
+</head>
+<body>
+<!-- Laid out on the footage's own 854 x 480 picture and scaled to fit the window by abc.js. -->
+<main id="screen" aria-label="ABC News Sport and Weather">
+  <div id="bg" aria-hidden="true"></div>
+
+  <div id="datebox"><div id="date">&nbsp;</div><div id="time">&nbsp;</div></div>
+  <img id="abc" src="ABCTV2005.webp" alt="ABC">
+  <div id="titlebox"><div class="t1">News Sport &amp; Weather</div><div class="t2">From the ABC</div></div>
+  <div id="d44" aria-label="Digital 44 Datacast"><div class="mark"></div><div class="dc">DATACAST</div></div>
+  <div id="rule"></div>
+
+  <!-- left pillar: section icon and its name, cross-faded when the section changes -->
+  <div id="pillar"></div>
+  <div id="tile"></div>
+  <div id="icons"></div>
+  <div id="words"></div>
+
+  <div id="panel"></div>
+  <div id="page"></div>
+
+  <div id="bottom">
+    <div class="lbl">Weather</div>
+    <div class="url">abc.net.au/news</div>
+    <div id="cities"></div>
+  </div>
+</main>
+<script src="abc.js"></script>
+</body>
+</html>
