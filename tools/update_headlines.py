@@ -70,6 +70,26 @@ def ticker_title(title: str) -> str | None:
 _SEVEN_SECTIONS = ("news", "politics", "business", "weather", "sport")
 _DEATH = re.compile(r"\b(dies|died|dead|death)\b", re.IGNORECASE)
 
+# A bulletin runs news, then sport, then weather; each keeps a few places so a busy news
+# day does not crowd the others out. Places a group cannot fill go to news.
+_SPORT_PLACES, _WEATHER_PLACES = 3, 2
+_WEATHER = re.compile(
+    r"\b(weather|forecast|heatwave|swelters?|scorching|temperatures?|degrees?|\d+C"
+    r"|storms?|thunderstorms?|rain|rainfall|hail|cyclone|snow)\b",
+    re.IGNORECASE,
+)
+
+
+def bulletin(items: list[dict]) -> list[dict]:
+    """Newest-first items with a "kind" of news, sport or weather, as news, sport, weather."""
+    groups = {k: [i for i in items if i["kind"] == k] for k in ("news", "sport", "weather")}
+    sport = groups["sport"][:_SPORT_PLACES]
+    weather = groups["weather"][:_WEATHER_PLACES]
+    news = groups["news"][:LIMIT - len(sport) - len(weather)]
+    # too little news: give its places back to sport
+    sport = groups["sport"][:LIMIT - len(news) - len(weather)]
+    return [{"title": i["title"], "link": i["link"]} for i in news + sport + weather]
+
 
 def seven() -> list[dict]:
     root = ET.fromstring(fetch("https://7news.com.au/rss"))
@@ -88,8 +108,14 @@ def seven() -> list[dict]:
                 continue
         except (TypeError, ValueError):
             pass
-        items.append({"title": title, "link": link})
-    return items[:LIMIT]
+        if section == "sport":
+            kind = "sport"
+        elif (section == "weather" and "/earthquakes/" not in link) or _WEATHER.search(title):
+            kind = "weather"   # earthquakes are filed under weather but are news
+        else:
+            kind = "news"
+        items.append({"title": title, "link": link, "kind": kind})
+    return bulletin(items)
 
 
 def nine() -> list[dict]:
@@ -114,8 +140,9 @@ def nine() -> list[dict]:
         if dated and dated.group(1) < oldest:
             continue
         seen.add(path)
-        items.append({"title": title, "link": "https://www.nine.com.au" + path})
-    return items[:LIMIT]
+        items.append({"title": title, "link": "https://www.nine.com.au" + path,
+                      "kind": "weather" if _WEATHER.search(title) else "news"})
+    return bulletin(items)   # Nine's list here is news sections only, so it has no sport
 
 
 _guide_days: dict[str, list] = {}
