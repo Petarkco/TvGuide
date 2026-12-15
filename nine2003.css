@@ -12,10 +12,9 @@ body { display: grid; place-items: center; }
   container-type: size;
   overflow: hidden;
   background: #fff;
-  /* the on-air face is a DIN; these are the nearest each system has */
-  font-family: "DIN Alternate", Bahnschrift, "Barlow Semi Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 500;
-  font-stretch: semi-condensed;
+  /* the on-air face is FF DIN (round-topped 3, raised-dot times); Barlow is the nearest free cut */
+  font-family: "FF DIN", "DIN Pro", "DIN Next LT Pro", "DINPro", Barlow, Arial, sans-serif;
+  font-weight: 600;
   color: #fff;
   user-select: none;
 }
