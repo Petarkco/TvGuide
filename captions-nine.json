@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:31:00Z",
+ "updated": "2026-12-16T06:47:34Z",
  "items": [
   {
    "id": 3658347,
@@ -194,6 +194,13 @@
    "id": 3659844,
    "start": "2026-12-17 00:24:00",
    "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3659902,
+   "start": "2026-12-17 01:22:00",
+   "title": "Explore TV",
    "captions": true,
    "widescreen": true
   },
