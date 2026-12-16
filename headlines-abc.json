@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-16T06:47:32Z",
+ "updated": "2026-12-16T17:38:24Z",
  "items": [
   {
-   "title": "Christmas Day to deliver possible monsoon, heatwave and sunshine",
+   "title": "Christmas Day weather forecast for each Australian city",
    "summary": "A strong high pressure system this Christmas will control the weather across southern states, while a monsoon could arrive for the first time this wet season over the north.",
    "link": "https://www.abc.net.au/news/2026-12-16/christmas-day-weather-forecast-predicts-monsoon-heatwave/107507856",
    "kind": "news"
@@ -74,6 +74,12 @@
    "kind": "news"
   },
   {
+   "title": "Athletes say exclusion from 2032 Olympics could destroy kids' dreams",
+   "summary": "Overnight the International Olympic Committee (IOC) announced the first 38 of 47 disciplines to be recommend for inclusion at the Brisbane Olympics leaving 18 sports in limbo for the next four months.",
+   "link": "https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484",
+   "kind": "sport"
+  },
+  {
    "title": "Melbourne's Eli Katoa cleared for return to contact training",
    "summary": "Eli Katoa's quest to return to rugby league has received a major boost, with the Storm forward cleared to return to contact training after concussions caused seizure activity and a bleed on the brain.",
    "link": "https://www.abc.net.au/news/2026-12-16/eli-katoa-returns-to-melbourne-storm-training-after-concussions/107507066",
@@ -119,12 +125,6 @@
    "title": "Horner may want Ferrari's top job but unlikely to get it, says former F1 boss",
    "summary": "Christian Horner might accept the job of Ferrari team boss but is unlikely to be asked, according to former Formula 1 supremo Bernie Ecclestone.",
    "link": "https://www.abc.net.au/news/2026-12-15/ferrari-team-principal-christian-horner-bernie-ecclestone/107500002",
-   "kind": "sport"
-  },
-  {
-   "title": "Mitch Marsh signs huge T20 contract worth reported $13m in Pakistan",
-   "summary": "The deal would make the Australian T20 captain the highest-paid player in PSL history.",
-   "link": "https://www.abc.net.au/news/2026-12-15/mitch-marsh-signs-huge-t20-contract-worth-reported-13m/107500092",
    "kind": "sport"
   }
  ]
