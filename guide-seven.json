@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:38:46Z",
+ "updated": "2026-12-17T10:30:38Z",
  "items": [
   {
    "title": "NBC Today",
@@ -233,7 +233,7 @@
    "rating": "G",
    "genre": "Cricket",
    "episode": "Pre Match: Australia v New Zealand - 2nd Test",
-   "synopsis": "The Second Test, Australia v New Zealand, live from Adelaide."
+   "synopsis": "New Zealand resume at the crease after a strong opening session from the Black Caps."
   },
   {
    "title": "Test Cricket",
@@ -263,13 +263,13 @@
    "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
   },
   {
-   "title": "The Tea Break",
+   "title": "Test Cricket",
    "start": "2026-12-17 16:10:00",
    "end": "2026-12-17 16:30:00",
-   "rating": "",
+   "rating": "G",
    "genre": "Cricket",
-   "episode": "New Zealand v India, 2nd Test Day 1",
-   "synopsis": "Join our commentary team as they re-cap the day's play and analyse all the action."
+   "episode": "2nd Test, Day 1: Tea Break - Australia v New Zealand",
+   "synopsis": "New Zealand resume at the crease after a strong opening session from the Black Caps."
   },
   {
    "title": "Test Cricket",
@@ -422,7 +422,7 @@
    "rating": "G",
    "genre": "Cricket",
    "episode": "Pre Match: Australia v New Zealand - 2nd Test",
-   "synopsis": "The Second Test, Australia v New Zealand, live from Adelaide."
+   "synopsis": "New Zealand resume at the crease after a strong opening session from the Black Caps."
   },
   {
    "title": "Test Cricket",
@@ -452,13 +452,13 @@
    "synopsis": "Adelaide Oval"
   },
   {
-   "title": "Tea for Two",
+   "title": "Test Cricket",
    "start": "2026-12-18 16:10:00",
    "end": "2026-12-18 16:30:00",
-   "rating": "",
+   "rating": "G",
    "genre": "Cricket",
-   "episode": "Australia vs New Zealand 2nd Test, Day 2",
-   "synopsis": "Join our commentary team as they re-cap the day's play and analyse all the action."
+   "episode": "2nd Test, Day 2: Tea Break - Australia v New Zealand",
+   "synopsis": "New Zealand resume at the crease after a strong opening session from the Black Caps."
   },
   {
    "title": "Test Cricket",
@@ -485,7 +485,7 @@
    "rating": "PG",
    "genre": "Special",
    "episode": "",
-   "synopsis": "The School Spectacular features over 5,500 students from diverse backgrounds and communities from the length and breadth of NSW."
+   "synopsis": "Features over 5500 students from diverse backgrounds and communities from the length and breadth of NSW."
   },
   {
    "title": "2026 Victorian State Schools Spectacular",
@@ -584,7 +584,7 @@
    "rating": "G",
    "genre": "Cricket",
    "episode": "2nd Test, Day 3 Pre Game: Australia vs New Zealand:",
-   "synopsis": "The Second Test, Australia v New Zealand, live from Adelaide."
+   "synopsis": "New Zealand resume at the crease after a strong opening session from the Black Caps."
   },
   {
    "title": "Test Cricket",
