@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:56:08Z",
+ "updated": "2026-12-18T06:01:15Z",
  "items": [
   {
    "title": "#textmewhenyougethome",
@@ -308,10 +308,6 @@
   {
    "title": "AO Opening Week",
    "image": "https://imageresizer.static9.net.au/G01X3noeDav1Y1NulbbWmthyRZM=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F12%2F741442%2F9now_standardcard.png"
-  },
-  {
-   "title": "ATP Cup Tennis",
-   "image": "https://imageresizer.static9.net.au/Ai4jXCD1rQlg6pOO4oNzL5jr7kw=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2022%2F01%2F402362%2Fatp_cup2022_nextgen_zverev_reducedstandard-card.jpg"
   },
   {
    "title": "Aaron Hernandez and the Untold Murders of Bristol",
@@ -734,6 +730,10 @@
    "image": "https://imageresizer.static9.net.au/rXlPqRqcCNzXlOF9d8FoO_tAFM8=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F08%2F787766%2Fblackpatriotsheroesofthecivilwar_9now_standardcard.png"
   },
   {
+   "title": "Black Snow",
+   "image": "https://imageresizer.static9.net.au/hTbEQlvDPM6N3w9uY7sy2b-7xaI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F813166%2Fstandardcard.png"
+  },
+  {
    "title": "Bledisloe Cup: Wallabies v All Blacks Rugby",
    "image": "https://imageresizer.static9.net.au/xgLCl-qs9iIrIAD36RG2wVmfLEw=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F799557%2Fbledisloe26_nextgen_9now_standardcard.png"
   },
@@ -1008,6 +1008,14 @@
   {
    "title": "Croc Country",
    "image": "https://imageresizer.static9.net.au/QEqv4AgZFN4MdgCv85cgkylZuxQ=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F807452%2Fcroccountry_s1_9now_standardcard.png"
+  },
+  {
+   "title": "Crocodile Dundee",
+   "image": "https://imageresizer.static9.net.au/Bge02MixVkHVTTaeWZ3ihhrFSLY=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F11%2F732767%2Fstandardcard.jpg"
+  },
+  {
+   "title": "Crocodile Dundee II",
+   "image": "https://imageresizer.static9.net.au/Zidr46eokjYpeOYGT8EiNf0RUUc=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2023%2F12%2F555989%2Fstandardcard.jpg"
   },
   {
    "title": "Cross Court",
@@ -2318,6 +2326,10 @@
    "image": "https://imageresizer.static9.net.au/ZXInKewjNDOfLsiPq7crHcDqK2U=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F07%2F705415%2Floveislandbeyondthevilla_9now_standardcard.png"
   },
   {
+   "title": "Love On Deck",
+   "image": "https://imageresizer.static9.net.au/bKsCsmoX6Yw15AV8zzOPf5EHgQ4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F812998%2Floveondeck_9now_standardcard.png"
+  },
+  {
    "title": "Love Road",
    "image": "https://imageresizer.static9.net.au/68SM7gU3W2YpD0KIgY-9QjBw0hs=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F06%2F598535%2Fstandardcard.png"
   },
@@ -2424,18 +2436,6 @@
   {
    "title": "Mean Girl Murders",
    "image": "https://imageresizer.static9.net.au/Yqvmb3t_h7pRJi4pqujxdULkoOI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F778440%2Fmeangirlmurders_s3_9now_standardcard.png"
-  },
-  {
-   "title": "Melbourne Cup Carnival",
-   "image": "https://imageresizer.static9.net.au/yuLQdSC5wAAfRitEDSLnfZGcGN4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F802277%2Fmelbcupday26_9now_standardcard.png"
-  },
-  {
-   "title": "Melbourne Cup Official Film 2022",
-   "image": "https://imageresizer.static9.net.au/4N6hqrc_wf5NH3EESiEt4hcPNE4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F10%2F642387%2F9now_standardcard.png"
-  },
-  {
-   "title": "Melbourne Cup Official Film 2023",
-   "image": "https://imageresizer.static9.net.au/KfWH-Msoni-tfgQWlivnkYFfXyU=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F10%2F642391%2F2023_melbcup_officialfilm_9now9now_standardcard.png"
   },
   {
    "title": "Melt My Heart This Christmas",
@@ -2778,10 +2778,6 @@
    "image": "https://imageresizer.static9.net.au/XAcEyeTTJhNd4Iuj6Ni3OwsU6ps=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F779046%2Fojguiltyinvegas_9now_standardcard.png"
   },
   {
-   "title": "Oaks Day",
-   "image": "https://imageresizer.static9.net.au/sajH9Xy1IXN5hD-NtBG14JC2u3E=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F802285%2Foaksday26_nextgen_9now_standardcard.png"
-  },
-  {
    "title": "Ocean's 8",
    "image": "https://imageresizer.static9.net.au/O6KcNVCsnClfhMpIaUy9zEK1eyo=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F08%2F791264%2Fstandardcard.png"
   },
@@ -3062,12 +3058,12 @@
    "image": "https://imageresizer.static9.net.au/gZ2t7ERhQSWqmz9OpF9hffFWDq8=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F10%2F636113%2Frpa_s20_9now_nextgenstandardcard.png"
   },
   {
-   "title": "Race to the Melbourne Cup Carnival",
-   "image": "https://imageresizer.static9.net.au/bO9cUXLO8Lsa5_JKFs4gWky9M6U=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F802657%2Fracetothemelbournecup_9now_standardcard.png"
-  },
-  {
    "title": "Ravenswood",
    "image": "https://imageresizer.static9.net.au/LKSqc4yz0atAsXXLmIfYnuccdS0=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F11%2F733010%2Fravenswood_9now_standardcard.png"
+  },
+  {
+   "title": "Ray Martin: Conversations of a Lifetime",
+   "image": "https://imageresizer.static9.net.au/zwS_uOjdNgHJp-7mKk0Ht8GFKPI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F813191%2Fraymartinconversationsofalifetime_9now_standardcard.png"
   },
   {
    "title": "Ready Vet Go",
@@ -3428,10 +3424,6 @@
   {
    "title": "Sydney 2000: The Best Ever",
    "image": "https://imageresizer.static9.net.au/BNWTG9wKUH07bUjl0AzHMHtuxpM=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F10%2F724646%2Fstandardcard.png"
-  },
-  {
-   "title": "TAB Champions Stakes Day",
-   "image": "https://imageresizer.static9.net.au/5ePX36jVyKBG5RpPbxODzdDiNtA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F802293%2Fstakesday26_9now_standardcard.png"
   },
   {
    "title": "TODAY",
@@ -4307,7 +4299,7 @@
   },
   {
    "title": "Unskilled Adult",
-   "image": "https://imageresizer.static9.net.au/ukLi3t8UiNv7HwtV_Z7sdrTZZY0=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F804729%2Funskilledadult_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/R9aXLkBCpjCxAN7b3ZfkKujWhKU=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F813152%2Fstandardcard.png"
   },
   {
    "title": "Upload",
@@ -4328,10 +4320,6 @@
   {
    "title": "Very Superstitious with George Lopez",
    "image": "https://imageresizer.static9.net.au/-JXAH7AklkV1nDelBlXwE98oXfo=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F03%2F757200%2Fverysuperstitious_9now_standardcard.png"
-  },
-  {
-   "title": "Victoria Derby Day",
-   "image": "https://imageresizer.static9.net.au/RyF8r9Sae19qmvX7L4Se2YefjLI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F802268%2Fderbyday26_9now_standardcard.png"
   },
   {
    "title": "Virgins",
