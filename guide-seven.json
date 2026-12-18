@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:55:05Z",
+ "updated": "2026-12-18T00:49:38Z",
  "items": [
   {
    "title": "NBC Today",
@@ -425,13 +425,13 @@
    "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
   },
   {
-   "title": "The Tea Break",
+   "title": "Test Cricket",
    "start": "2026-12-19 16:10:00",
    "end": "2026-12-19 16:30:00",
-   "rating": "",
+   "rating": "G",
    "genre": "Cricket",
-   "episode": "Australia vs New Zealand 2nd Test, Day 3",
-   "synopsis": "Join our commentary team as they re-cap the day's play and analyse all the action."
+   "episode": "2nd Test, Day 3: Tea Break - Australia v New Zealand",
+   "synopsis": "New Zealand resume at the crease after a strong opening session from the Black Caps."
   },
   {
    "title": "Test Cricket",
@@ -635,13 +635,13 @@
    "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
   },
   {
-   "title": "The Tea Break",
+   "title": "Test Cricket",
    "start": "2026-12-20 16:10:00",
    "end": "2026-12-20 16:30:00",
-   "rating": "",
+   "rating": "G",
    "genre": "Cricket",
-   "episode": "Australia vs New Zealand 2nd Test, Day 4",
-   "synopsis": "Join our commentary team as they re-cap the day's play and analyse all the action."
+   "episode": "2nd Test, Day 4: Tea Break - Australia v New Zealand",
+   "synopsis": "New Zealand resume at the crease after a strong opening session from the Black Caps."
   },
   {
    "title": "Test Cricket",

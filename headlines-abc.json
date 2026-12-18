@@ -1,9 +1,27 @@
 {
- "updated": "2026-12-17T21:10:38Z",
+ "updated": "2026-12-18T00:49:33Z",
  "items": [
   {
-   "title": "Live: Antisemitism royal commission to deliver final report, one year after Bondi attack",
-   "summary": "More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism due to be released today. Follow live.",
+   "title": "NSW local council bows to backlash, abandons 70pc rate hike",
+   "summary": "The new rates hike proposal would mean a farmer currently paying $3,400 a year in general rates, would eventually pay almost $5,100.",
+   "link": "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470",
+   "kind": "news"
+  },
+  {
+   "title": "Extra counterterrorism resources would not have prevented Bondi attack, report finds",
+   "summary": "Virginia Bell delivers her final report into the Royal Commission on Antisemitism and Social Cohesion.",
+   "link": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
+   "kind": "news"
+  },
+  {
+   "title": "Man and woman charged with alleged murder of five-year-old boy",
+   "summary": "A 29-year-old man and 33-year-old woman are appearing before bail court today.",
+   "link": "https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026",
+   "kind": "news"
+  },
+  {
+   "title": "Live: Royal commission into antisemitism final report makes over 70 recommendations",
+   "summary": "More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.",
    "link": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
    "kind": "news"
   },
@@ -20,7 +38,7 @@
    "kind": "news"
   },
   {
-   "title": "What will and won’t be in the antisemitism royal commission’s final report",
+   "title": "What will and won't be in the antisemitism royal commission's final report",
    "summary": "The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.",
    "link": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064",
    "kind": "news"
@@ -56,22 +74,10 @@
    "kind": "news"
   },
   {
-   "title": "Shop workers stunned as thieves walk out with $1k worth of perfume",
-   "summary": "The pair could be seen openly filling up bags of perfume right in front of staff.",
-   "link": "https://www.abc.net.au/news/2026-12-17/merrylands-pharmacy-shoplifters-video/107513004",
-   "kind": "news"
-  },
-  {
-   "title": "Man completes three-year Hobart-Sydney odyssey in boat made from debris",
-   "summary": "The Tasmanian sailor spent years building the boat from cast-off pieces of local aquaculture farms before setting off on his years-long voyage.",
-   "link": "https://www.abc.net.au/news/2026-12-17/man-sails-boat-made-from-sea-debris-hobart-to-sydney/107507032",
-   "kind": "news"
-  },
-  {
-   "title": "Teen jailed for murder of intellectually disabled man at train station",
-   "summary": "A 17-year-old who fatally stabbed intellectually disabled man Jack Westren at a train station in Shellharbour is jailed for more than 10 years.",
-   "link": "https://www.abc.net.au/news/2026-12-17/teen-jailed-for-murdering-intellectually-disabled-man/107507424",
-   "kind": "news"
+   "title": "Live: Steve Smith takes ridiculous one-handed screamer to get early breakthrough",
+   "summary": "Mitchell Starc recovers from an injury scare to give Australia the perfect start to day two as Steve Smith adds another insane catch to his catalogue. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
+   "kind": "sport"
   },
   {
    "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
@@ -119,12 +125,6 @@
    "title": "Devils name first AFLW head coach, Pies announce history-making appointment",
    "summary": "The Tasmania Devils turn to an Adelaide Crows great ahead of their debut season, while Collingwood also names a new senior coach.",
    "link": "https://www.abc.net.au/news/2026-12-17/aflw-collingwood-tasmania-devils-senior-coach-randall-morecroft/107511236",
-   "kind": "sport"
-  },
-  {
-   "title": "Mitchell Starc limps off as NZ resists again on day one in Adelaide",
-   "summary": "Mitchell Starc gets Australia back into the contest after a strong start from New Zealand's opening pair but his day ends in pain.",
-   "link": "https://www.abc.net.au/news/2026-12-17/australia-vs-new-zealand-second-test-day-one-live-updates/107510462",
    "kind": "sport"
   }
  ]
