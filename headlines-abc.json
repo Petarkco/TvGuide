@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-18T06:00:13Z",
+ "updated": "2026-12-18T12:32:30Z",
  "items": [
+  {
+   "title": "Police treat man's death as homicide but rule out link to nearby stabbing",
+   "summary": "Police are appealing for information after a 23-year-old man was found outside a Tamworth home with fatal injuries to his abdomen.",
+   "link": "https://www.abc.net.au/news/2026-12-18/tamworth-homicide-investigation-injuries-unceratin/107517758",
+   "kind": "news"
+  },
   {
    "title": "Man found guilty over 140kph highway crash that killed four people",
    "summary": "A District Court judge finds Jack Bowd, 25, was driving a speeding ute that crashed head-on into a van on the Newell Highway south of Dubbo, killing four people.",
@@ -50,8 +56,8 @@
    "kind": "news"
   },
   {
-   "title": "Live: PM and premiers back antisemitism royal commission's recommendations",
-   "summary": "More than 340 witnesses and 20,000 submissions have informed the final report by the royal commission into antisemitism released today. Follow live.",
+   "title": "PM, premiers back royal commission's recommendations — as it happened",
+   "summary": "More than 340 witnesses and 20,000 submissions have informed the final report released by the royal commission into antisemitism.",
    "link": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
    "kind": "news"
   },
@@ -68,10 +74,22 @@
    "kind": "news"
   },
   {
-   "title": "What will and won't be in the antisemitism royal commission's final report",
-   "summary": "The Royal Commission on Antisemitism and Social Cohesion called hundreds of witnesses and received more than 20,000 submissions.",
-   "link": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-final-report-/107455064",
-   "kind": "news"
+   "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
+   "summary": "Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.",
+   "link": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038",
+   "kind": "sport"
+  },
+  {
+   "title": "Quick hits: Another Smudge spectacular as Latham gives him a life",
+   "summary": "Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.",
+   "link": "https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586",
+   "kind": "sport"
+  },
+  {
+   "title": "Aussie surfer faces off against son's babysitter at Pipe Masters",
+   "summary": "Jack Robinson trusts Kanoa Igarashi enough to babysit his toddler son, but that didn't stop him from downing the Japanese surfer at Pipe Masters.",
+   "link": "https://www.abc.net.au/news/2026-12-18/jack-robinson-beats-kanoa-igarashi-after-babysitting-son/107518618",
+   "kind": "sport"
   },
   {
    "title": "V'landys intervenes to end Wests Tigers boardroom stoush",
@@ -80,8 +98,8 @@
    "kind": "sport"
   },
   {
-   "title": "Live: Head comes out swinging after Kiwi tail frustrates Australia",
-   "summary": "Local boy Travis Head is flying out in the middle of Adelaide Oval, with Australia having belatedly ended New Zealand's first innings on 384. Follow live.",
+   "title": "Head continues Adelaide love affair as NZ bowlers strangle Aussies",
+   "summary": "Travis Head plays a crucial hand in the final session on day two as Australia is made to scrap against New Zealand in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
    "kind": "sport"
   },
@@ -107,24 +125,6 @@
    "title": "Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire",
    "summary": "New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074",
-   "kind": "sport"
-  },
-  {
-   "title": "Mitch Marsh and others facing lifetime ban from IPL",
-   "summary": "Australia's T20 captain Mitch Marsh could be slapped with a lifetime ban from the Indian Premier League after signing with a rival Pakistani competition.",
-   "link": "https://www.abc.net.au/news/2026-12-17/mitch-marsh-facing-lifetime-ipl-ban-liam-marsh-marco-jansen/107513986",
-   "kind": "sport"
-  },
-  {
-   "title": "Cricket Australia boss disappointed by Perth pitch after call for less lively decks",
-   "summary": "After asking curators to lean towards more batter-friendly pitches for this summer, Cricket Australia chief executive Todd Greenberg says the Perth surface was not lively enough.",
-   "link": "https://www.abc.net.au/news/2026-12-17/todd-greenberg-australia-new-zealand-test-pitches/107512388",
-   "kind": "sport"
-  },
-  {
-   "title": "Council's complaining hampered consideration for golf course management, premier says",
-   "summary": "SA Premier Peter Malinauskas has handed the operation of the redeveloped North Adelaide Golf Course to Adelaide Oval, passing over the city council due to their pushback on the project.",
-   "link": "https://www.abc.net.au/news/2026-12-17/sa-premier-blasts-adelaide-council-complaining-over-golf-course/107510026",
    "kind": "sport"
   }
  ]
