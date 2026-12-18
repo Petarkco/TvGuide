@@ -1,6 +1,54 @@
 {
- "updated": "2026-12-18T12:32:30Z",
+ "updated": "2026-12-18T21:52:59Z",
  "items": [
+  {
+   "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
+   "summary": "Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.",
+   "link": "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878",
+   "kind": "news"
+  },
+  {
+   "title": "Murdered NSW woman's loved ones question slow police response",
+   "summary": "A victim's grieving family cannot help but dwell on whether \"things could have been different\" if police had responded sooner.",
+   "link": "https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040",
+   "kind": "news"
+  },
+  {
+   "title": "Judge deliberates Alan Jones ruling as 82-day trial concludes",
+   "summary": "The Alan Jones trial across 82 days of hearings heard from five male complainants, who alleged indecent assault and sexual touching from the veteran broadcaster.",
+   "link": "https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142",
+   "kind": "news"
+  },
+  {
+   "title": "Moon landing technician too busy to notice 'one small step for man'",
+   "summary": "One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the \"out of this world\" technology he was using than the moon landing itself.",
+   "link": "https://www.abc.net.au/news/2026-12-19/honeysuckle-creek-tracking-station-apollo-11-moon-landing-role/107455494",
+   "kind": "news"
+  },
+  {
+   "title": "Severe heatwave brewing for southern Australia before Christmas",
+   "summary": "Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.",
+   "link": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
+   "kind": "news"
+  },
+  {
+   "title": "As Australia reckons with antisemitism, the political fallout continues",
+   "summary": "Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?",
+   "link": "https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812",
+   "kind": "news"
+  },
+  {
+   "title": "Survivors, families hope royal commission findings steer Australia forward",
+   "summary": "Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.",
+   "link": "https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030",
+   "kind": "news"
+  },
+  {
+   "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
+   "summary": "Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict \"mystifying\".",
+   "link": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
+   "kind": "news"
+  },
   {
    "title": "Police treat man's death as homicide but rule out link to nearby stabbing",
    "summary": "Police are appealing for information after a 23-year-old man was found outside a Tamworth home with fatal injuries to his abdomen.",
@@ -26,52 +74,16 @@
    "kind": "news"
   },
   {
-   "title": "Man accused of helping Dezi Freeman again denied bail",
-   "summary": "Mark Anthony Mahony, 66, who is charged with attempting to pervert the course of justice by providing accommodation to the police killer, was refused bail for a second time.",
-   "link": "https://www.abc.net.au/news/2026-12-18/man-accused-of-helping-dezi-freeman-denied-bail-second-time/107517308",
-   "kind": "news"
+   "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
+   "summary": "A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.",
+   "link": "https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542",
+   "kind": "sport"
   },
   {
-   "title": "Coroner refers balcony fall death to unsolved homicide squad",
-   "summary": "The NSW Police unsolved homicide team will investigate the death of a Steven Rausch, whose body was found in a garden bed a floor below his Port Macquarie unit.",
-   "link": "https://www.abc.net.au/news/2026-12-18/homicide-squad-investigate-port-macquarie-man-balcony-fall-death/107511230",
-   "kind": "news"
-  },
-  {
-   "title": "NSW local council bows to backlash, abandons 70pc rate hike",
-   "summary": "The new rates hike proposal would mean a farmer currently paying $3,400 a year in general rates, would eventually pay almost $5,100.",
-   "link": "https://www.abc.net.au/news/2026-12-18/yass-valley-council-bows-to-rate-hike-backlash/107511470",
-   "kind": "news"
-  },
-  {
-   "title": "Armed response police couldn't have prevented deaths, report finds",
-   "summary": "Virginia Bell delivers her final report into the Royal Commission on Antisemitism and Social Cohesion.",
-   "link": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684",
-   "kind": "news"
-  },
-  {
-   "title": "Man and woman charged with alleged murder of 5yo boy",
-   "summary": "A 29-year-old man and a 33-year-old woman have been refused bail in court today after being charged with murder.",
-   "link": "https://www.abc.net.au/news/2026-12-18/man-woman-charged-with-alleged-murder-of-5-year-old-in-grafton/107515026",
-   "kind": "news"
-  },
-  {
-   "title": "PM, premiers back royal commission's recommendations — as it happened",
-   "summary": "More than 340 witnesses and 20,000 submissions have informed the final report released by the royal commission into antisemitism.",
-   "link": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996",
-   "kind": "news"
-  },
-  {
-   "title": "PALM scheme worker paid $110 a week to share a garage with five others",
-   "summary": "The Australian Workers' Union is calling for improved accommodation standards for Pacific Australia Labour Mobility (PALM) scheme workers, after 26 fruit pickers were removed from their accommodation.",
-   "link": "https://www.abc.net.au/news/2026-12-18/palm-scheme-worker-living-conditions-investigated/107282940",
-   "kind": "news"
-  },
-  {
-   "title": "Scammers use teen's cancer videos for fake fundraiser",
-   "summary": "Cybercriminals have reused videos from a legitimate fundraising campaign for a teenager with brain cancer to redirect tens of thousands of dollars in donations to a scam page.",
-   "link": "https://www.abc.net.au/news/2026-12-18/byron-cancer-fraud-victim-scam-fundraiser-gofundme/107498630",
-   "kind": "news"
+   "title": "The questions Australian football's leaders don't want to answer",
+   "summary": "Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.",
+   "link": "https://www.abc.net.au/news/2026-12-19/simon-pearce-city-football-group-football-australia/107513822",
+   "kind": "sport"
   },
   {
    "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
@@ -113,18 +125,6 @@
    "title": "Aussies back 'freak of nature' Starc against NZ despite injury scare",
    "summary": "Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876",
-   "kind": "sport"
-  },
-  {
-   "title": "Carey's keeping elevates Australia when its bowling couldn't in Adelaide",
-   "summary": "On another day of hard graft for the Australian bowling unit, Alex Carey shows that wicketkeepers can be difference-makers too.",
-   "link": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-second-test-day-one-analysis/107514280",
-   "kind": "sport"
-  },
-  {
-   "title": "Quick hits: NZ skipper forgets his teammate's name and Carey clips an umpire",
-   "summary": "New Zealand makes enough changes to confuse captain Tom Latham, while Alex Carey blindsides an umpire with his throw and Mitchell Starc loses his radar. Here are the quick hits from day one of the second trans-Tasman Test in Adelaide.",
-   "link": "https://www.abc.net.au/news/2026-12-17/australia-new-zealand-adelaide-oval-test-day-one-quick-hits/107511074",
    "kind": "sport"
   }
  ]
