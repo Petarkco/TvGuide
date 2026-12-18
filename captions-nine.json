@@ -1,41 +1,6 @@
 {
- "updated": "2026-12-18T12:32:34Z",
+ "updated": "2026-12-18T17:52:54Z",
  "items": [
-  {
-   "id": 3662277,
-   "start": "2026-12-18 16:57:00",
-   "title": "Tipping Point Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3662339,
-   "start": "2026-12-18 17:59:00",
-   "title": "9News",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3662400,
-   "start": "2026-12-18 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3662431,
-   "start": "2026-12-18 19:31:00",
-   "title": "For the Love of Pets",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3662494,
-   "start": "2026-12-18 20:34:00",
-   "title": "Harry Potter And The Prisoner Of Azkaban",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3662659,
    "start": "2026-12-18 23:19:00",
@@ -236,6 +201,209 @@
    "id": 3664126,
    "start": "2026-12-19 23:46:00",
    "title": "Dirty John",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664182,
+   "start": "2026-12-20 00:42:00",
+   "title": "Great Getaways",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664242,
+   "start": "2026-12-20 01:42:00",
+   "title": "Innovation Nation",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664258,
+   "start": "2026-12-20 01:58:00",
+   "title": "The Incredible Journey",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3664286,
+   "start": "2026-12-20 02:26:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3664315,
+   "start": "2026-12-20 02:55:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3664343,
+   "start": "2026-12-20 03:23:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3664372,
+   "start": "2026-12-20 03:52:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3664400,
+   "start": "2026-12-20 04:20:00",
+   "title": "Global Shop",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3664429,
+   "start": "2026-12-20 04:49:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3664457,
+   "start": "2026-12-20 05:17:00",
+   "title": "Explore TV",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664470,
+   "start": "2026-12-20 05:30:00",
+   "title": "Helping Hands",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664500,
+   "start": "2026-12-20 06:00:00",
+   "title": "Hello SA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664530,
+   "start": "2026-12-20 06:30:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664560,
+   "start": "2026-12-20 07:00:00",
+   "title": "Weekend Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664740,
+   "start": "2026-12-20 10:00:00",
+   "title": "Cross Court",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664769,
+   "start": "2026-12-20 10:29:00",
+   "title": "Fishing Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664799,
+   "start": "2026-12-20 10:59:00",
+   "title": "Golfbarons",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664858,
+   "start": "2026-12-20 11:58:00",
+   "title": "Tasman Trails",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664917,
+   "start": "2026-12-20 12:57:00",
+   "title": "Find My Beach House Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3664946,
+   "start": "2026-12-20 13:26:00",
+   "title": "Blizzard",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665068,
+   "start": "2026-12-20 15:28:00",
+   "title": "Ready Vet Go",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665102,
+   "start": "2026-12-20 16:02:00",
+   "title": "Getaway Presents Antarctica",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665160,
+   "start": "2026-12-20 17:00:00",
+   "title": "9News First at Five",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665186,
+   "start": "2026-12-20 17:26:00",
+   "title": "RBT",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665219,
+   "start": "2026-12-20 17:59:00",
+   "title": "9News - Sunday",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665280,
+   "start": "2026-12-20 19:00:00",
+   "title": "Ray Martin - Conversations Of A Lifetime",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665408,
+   "start": "2026-12-20 21:08:00",
+   "title": "Events That Changed Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665468,
+   "start": "2026-12-20 22:08:00",
+   "title": "A Remarkable Place To Die",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665579,
+   "start": "2026-12-20 23:59:00",
+   "title": "Clarice",
    "captions": true,
    "widescreen": true
   }

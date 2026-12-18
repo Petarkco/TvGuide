@@ -1,195 +1,6 @@
 {
- "updated": "2026-12-18T12:32:36Z",
+ "updated": "2026-12-18T17:52:57Z",
  "items": [
-  {
-   "title": "NBC Today",
-   "start": "2026-12-17 04:00:00",
-   "end": "2026-12-17 05:00:00",
-   "rating": "G",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
-  },
-  {
-   "title": "Sunrise 5AM News",
-   "start": "2026-12-17 05:00:00",
-   "end": "2026-12-17 05:30:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
-  },
-  {
-   "title": "Sunrise",
-   "start": "2026-12-17 05:30:00",
-   "end": "2026-12-17 09:00:00",
-   "rating": "",
-   "genre": "Newsmagazine",
-   "episode": "",
-   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
-  },
-  {
-   "title": "The Morning Show",
-   "start": "2026-12-17 09:00:00",
-   "end": "2026-12-17 10:30:00",
-   "rating": "PG",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "Kylie Gillies and Larry Emdur present infotainment, celebrity interviews and live music performances. They cover segments ranging from health and fitness, to celebrity gossip, cooking and fashion."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-17 10:30:00",
-   "end": "2026-12-17 11:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "Pre Match: Australia v New Zealand - 2nd Test",
-   "synopsis": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-17 11:30:00",
-   "end": "2026-12-17 13:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
-  },
-  {
-   "title": "Lunch Break",
-   "start": "2026-12-17 13:30:00",
-   "end": "2026-12-17 14:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand, 2nd Test Day 1",
-   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-17 14:10:00",
-   "end": "2026-12-17 16:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-17 16:10:00",
-   "end": "2026-12-17 16:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 1: Tea Break - Australia v New Zealand",
-   "synopsis": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-17 16:30:00",
-   "end": "2026-12-17 18:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
-  },
-  {
-   "title": "Seven News",
-   "start": "2026-12-17 18:00:00",
-   "end": "2026-12-17 19:00:00",
-   "rating": "M",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "Big Bash League",
-   "start": "2026-12-17 19:00:00",
-   "end": "2026-12-17 22:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Hobart Hurricanes vs Brisbane Heat",
-   "synopsis": "Live from Ninja Stadium. Start time: 7:15pm AEDT."
-  },
-  {
-   "title": "BBL Post Game",
-   "start": "2026-12-17 22:30:00",
-   "end": "2026-12-17 23:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel considers the performance of the teams and players, breaking down what it means going forward."
-  },
-  {
-   "title": "Border Patrol",
-   "start": "2026-12-17 23:00:00",
-   "end": "2026-12-17 23:30:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "New Zealand's Customs officers attempt to enforce the law and keep New Zealand's borders safe from harm."
-  },
-  {
-   "title": "Police Custody USA",
-   "start": "2026-12-17 23:30:00",
-   "end": "2026-12-18 00:30:00",
-   "rating": "M",
-   "genre": "Crime",
-   "episode": "Meth Wars",
-   "synopsis": "Narcotics officers ensnare a drug-dealing couple. To help stop the flow of meth into Kansas City, they try to flip a local drug kingpin and go all the way to the top of the drugs supply chain."
-  },
-  {
-   "title": "Action",
-   "start": "2026-12-18 00:30:00",
-   "end": "2026-12-18 01:30:00",
-   "rating": "M",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "An exclusive sneak peek into the high-stakes world of stunts as Jonathan 'JoJo' Eusebio and his crew, Can Aydin, Cha-Lee Yoon, Phong Giang and Mitra Suri, jet off to Winnipeg, Canada, to film the heart-pounding Universal thriller, 'Violent Night'."
-  },
-  {
-   "title": "Harry's Practice",
-   "start": "2026-12-18 01:30:00",
-   "end": "2026-12-18 02:00:00",
-   "rating": "G",
-   "genre": "Animals",
-   "episode": "",
-   "synopsis": "Katrina shows how to teach your dog some table manners, whether they're just a puppy or fully grown, and Harry helps a dog who won't use her doggy door. Plus, Dr Harry faces a race against time with a bunny birth."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-18 02:00:00",
-   "end": "2026-12-18 02:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-18 02:30:00",
-   "end": "2026-12-18 03:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-18 03:00:00",
-   "end": "2026-12-18 03:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-18 03:30:00",
-   "end": "2026-12-18 04:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
   {
    "title": "NBC Today",
    "start": "2026-12-18 04:00:00",
@@ -755,6 +566,204 @@
    "title": "NBC Today",
    "start": "2026-12-21 04:00:00",
    "end": "2026-12-21 05:00:00",
+   "rating": "G",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
+  },
+  {
+   "title": "Sunrise 5AM News",
+   "start": "2026-12-21 05:00:00",
+   "end": "2026-12-21 05:30:00",
+   "rating": "",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
+  },
+  {
+   "title": "Sunrise",
+   "start": "2026-12-21 05:30:00",
+   "end": "2026-12-21 09:00:00",
+   "rating": "",
+   "genre": "Newsmagazine",
+   "episode": "",
+   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
+  },
+  {
+   "title": "The Morning Show",
+   "start": "2026-12-21 09:00:00",
+   "end": "2026-12-21 10:30:00",
+   "rating": "PG",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "Kylie Gillies and Larry Emdur present infotainment, celebrity interviews and live music performances. They cover segments ranging from health and fitness, to celebrity gossip, cooking and fashion."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-21 10:30:00",
+   "end": "2026-12-21 11:30:00",
+   "rating": "G",
+   "genre": "Cricket",
+   "episode": "2nd Test, Day 4 Pre Game: Australia vs New Zealand",
+   "synopsis": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-21 11:30:00",
+   "end": "2026-12-21 13:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "2nd Test, Day 5 Session 1: Australia vs. New Zealand",
+   "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
+  },
+  {
+   "title": "Lunch Break",
+   "start": "2026-12-21 13:30:00",
+   "end": "2026-12-21 14:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand, 2nd Test Day 5",
+   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-21 14:10:00",
+   "end": "2026-12-21 16:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "2nd Test, Day 5 Session 2: Australia vs. New Zealand",
+   "synopsis": "From Adelaide Oval in Adelaide, South Australia, Australia."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-21 16:10:00",
+   "end": "2026-12-21 16:30:00",
+   "rating": "G",
+   "genre": "Cricket",
+   "episode": "2nd Test, Day 5: Tea Break - Australia v New Zealand",
+   "synopsis": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-21 16:30:00",
+   "end": "2026-12-21 18:00:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "2nd Test, Day 5 Session 3: Australia vs. New Zealand",
+   "synopsis": "From Adelaide Oval in Adelaide, South Australia, Australia."
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-21 18:00:00",
+   "end": "2026-12-21 19:00:00",
+   "rating": "M",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2026-12-21 19:00:00",
+   "end": "2026-12-21 22:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Melbourne Stars vs Brisbane Heat",
+   "synopsis": "Live from the Junction Oval. Start time: 7:15pm AEDT."
+  },
+  {
+   "title": "Big Bash League Post Match",
+   "start": "2026-12-21 22:30:00",
+   "end": "2026-12-21 23:00:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "",
+   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel considers the performance of the teams and players, breaking down what it means going forward."
+  },
+  {
+   "title": "Family Guy",
+   "start": "2026-12-21 23:00:00",
+   "end": "2026-12-21 23:30:00",
+   "rating": "M",
+   "genre": "Animated",
+   "episode": "Phony Montana",
+   "synopsis": "After going on a date with a Cuban-American woman named Carmen, Brian inexplicably develops a Cuban accent."
+  },
+  {
+   "title": "American Dad!",
+   "start": "2026-12-21 23:30:00",
+   "end": "2026-12-22 00:00:00",
+   "rating": "M",
+   "genre": "Animated",
+   "episode": "Where the Wild Boars Are",
+   "synopsis": "Jeff comes of age with the help of an old man; Roger takes care of a 'special' shed."
+  },
+  {
+   "title": "Transplant",
+   "start": "2026-12-22 00:00:00",
+   "end": "2026-12-22 01:00:00",
+   "rating": "MA 15+",
+   "genre": "Medical",
+   "episode": "Shadows",
+   "synopsis": "Bash draws on his war zone experience when extreme weather causes the hospital to lose power."
+  },
+  {
+   "title": "Harry's Practice",
+   "start": "2026-12-22 01:00:00",
+   "end": "2026-12-22 01:30:00",
+   "rating": "G",
+   "genre": "Animals",
+   "episode": "",
+   "synopsis": "Harry meets a dog with a drinking problem and a duck that won't leave its owners alone; Katrina treats four itchy dogs with four common conditions."
+  },
+  {
+   "title": "Harry's Practice",
+   "start": "2026-12-22 01:30:00",
+   "end": "2026-12-22 02:00:00",
+   "rating": "G",
+   "genre": "Animals",
+   "episode": "",
+   "synopsis": "Harry meets a dog who may be biting off more than he can chew. Katrina shows how to care for a sick pet, and Harry helps a foal with a fifth hoof."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-22 02:00:00",
+   "end": "2026-12-22 02:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-22 02:30:00",
+   "end": "2026-12-22 03:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-22 03:00:00",
+   "end": "2026-12-22 03:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-22 03:30:00",
+   "end": "2026-12-22 04:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-22 04:00:00",
+   "end": "2026-12-22 05:00:00",
    "rating": "G",
    "genre": "Talk",
    "episode": "",
