@@ -1,8 +1,26 @@
 {
- "updated": "2026-12-19T20:29:55Z",
+ "updated": "2026-12-19T23:28:37Z",
  "items": [
   {
-   "title": "Antisemitic terror attack fears persist after royal commission findings",
+   "title": "NSW expands vape recycling network amid battery fire threat",
+   "summary": "The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.",
+   "link": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200",
+   "kind": "news"
+  },
+  {
+   "title": "Residents preserve town's historic buildings by simply moving in",
+   "summary": "They chose to live in the building instead of turning it into a museum.",
+   "link": "https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976",
+   "kind": "news"
+  },
+  {
+   "title": "Diver leaves wine bottles to age offshore in DIY project",
+   "summary": "A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.",
+   "link": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
+   "kind": "news"
+  },
+  {
+   "title": "Antisemitism royal commission 'vindicates' fears over online hate",
    "summary": "As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.",
    "link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
    "kind": "news"
@@ -14,7 +32,7 @@
    "kind": "news"
   },
   {
-   "title": "Couple raised millions in funding for their cosy solarpunk game",
+   "title": "Husband and wife quit their jobs to build the game they wanted to play",
    "summary": "New Australian game Loftia was built on naive ambitions and a vibrant social media community.",
    "link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
    "kind": "news"
@@ -56,22 +74,10 @@
    "kind": "news"
   },
   {
-   "title": "Judge deliberates Alan Jones ruling as 82-day trial concludes",
-   "summary": "The Alan Jones trial across 82 days of hearings heard from five male complainants, who alleged indecent assault and sexual touching from the veteran broadcaster.",
-   "link": "https://www.abc.net.au/news/2026-12-19/nsw-sydney-alan-jones-criminal-court-trial-concludes/107510142",
-   "kind": "news"
-  },
-  {
-   "title": "First moon walk wasn't broadcast by Parkes dish, but by unsung hero",
-   "summary": "One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the \"out of this world\" technology he was using than the moon landing itself.",
-   "link": "https://www.abc.net.au/news/2026-12-19/honeysuckle-creek-tracking-station-apollo-11-moon-landing-role/107455494",
-   "kind": "news"
-  },
-  {
-   "title": "Severe heatwave brewing for southern Australia before Christmas",
-   "summary": "Another heatwave is forecast to descend across Australia's southern states in the lead-up to Christmas.",
-   "link": "https://www.abc.net.au/news/2026-12-19/severe-heatwave-weather-brews-southern-australia-pre-xmas/107518050",
-   "kind": "news"
+   "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
+   "summary": "With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.",
+   "link": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
+   "kind": "sport"
   },
   {
    "title": "Matthew Dellavedova's 100-win season earns him a place among the greats",
@@ -119,12 +125,6 @@
    "title": "The questions Australian football's leaders don't want to answer",
    "summary": "Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.",
    "link": "https://www.abc.net.au/news/2026-12-19/simon-pearce-city-football-group-football-australia/107513822",
-   "kind": "sport"
-  },
-  {
-   "title": "Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers",
-   "summary": "Australia looked to be having a rare genuinely good day in Adelaide before some new but strangely familiar foes brought them to heel.",
-   "link": "https://www.abc.net.au/news/2026-12-18/duffy-smith-nz-partnership-hurts-australia-day-two-adelaide-test/107519038",
    "kind": "sport"
   }
  ]
