@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:32:04Z",
+ "updated": "2026-12-19T12:44:00Z",
  "items": [
   {
    "title": "Two die in Barton Highway crash a day after renewed calls for upgrades",
@@ -11,6 +11,12 @@
    "title": "Three people dead on NSW roads as police issue holiday warning",
    "summary": "Three people die in two crashes in the Hunter and Southern Tablelands regions as police warn against \"impatience\" on the road.",
    "link": "https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746",
+   "kind": "news"
+  },
+  {
+   "title": "'World class' Sydney underground train network opens abandoned tunnels",
+   "summary": "The \"massive engineering feat\" constructed with horse and carts opened to low fanfare, but is now part of everyday life.",
+   "link": "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686",
    "kind": "news"
   },
   {
@@ -68,10 +74,16 @@
    "kind": "news"
   },
   {
-   "title": "Man found guilty over 140kph highway crash that killed four people",
-   "summary": "A District Court judge finds Jack Bowd, 25, was driving a speeding ute that crashed head-on into a van on the Newell Highway south of Dubbo, killing four people.",
-   "link": "https://www.abc.net.au/news/2026-12-18/jack-bowd-guilty-newell-highway-fatal-crash/107299416",
-   "kind": "news"
+   "title": "Quick hits: Terrific Trav's heartfelt message and Inglis's agonising end",
+   "summary": "Travis Head sends a special message after another Adelaide Oval masterclass and Josh Inglis drops to his haunches after a heartbreaking end to a fantastic knock. Here are the quick hits from day three of the second Test.",
+   "link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-3/107519834",
+   "kind": "sport"
+  },
+  {
+   "title": "Head's annual Adelaide ton and Inglis's resilience rescue Australia",
+   "summary": "Test centuries are expected of Travis Head in Adelaide, and yet again the hometown hero delivered, but Josh Inglis's patient and resilient 99 might prove just as important.",
+   "link": "https://www.abc.net.au/news/2026-12-19/australia-new-zealand-second-test-day-three-analysis/107519868",
+   "kind": "sport"
   },
   {
    "title": "Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs",
@@ -80,8 +92,8 @@
    "kind": "sport"
   },
   {
-   "title": "Live: Starc falls shortly after tea with Aussies teetering after Head's ton",
-   "summary": "Travis Head receives a hometown ovation after another Adelaide Oval masterclass, but New Zealand appears headed to a first-innings lead in the second Test. Follow live.",
+   "title": "Black Caps reach stumps unscathed after Inglis falls for 99",
+   "summary": "Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
    "kind": "sport"
   },
@@ -113,18 +125,6 @@
    "title": "Quick hits: Another Smudge spectacular as Latham gives him a life",
    "summary": "Steve Smith's glorious catch in the first session is made all the more painful for New Zealand as Tom Latham drops his opposing captain late on day two. Here are the quick hits from the second Test at the Adelaide Oval.",
    "link": "https://www.abc.net.au/news/2026-12-18/australia-new-zealand-quick-hits-adelaide-oval-second-test-day-2/107516586",
-   "kind": "sport"
-  },
-  {
-   "title": "Aussie surfer faces off against son's babysitter at Pipe Masters",
-   "summary": "Jack Robinson trusts Kanoa Igarashi enough to babysit his toddler son, but that didn't stop him from downing the Japanese surfer at Pipe Masters.",
-   "link": "https://www.abc.net.au/news/2026-12-18/jack-robinson-beats-kanoa-igarashi-after-babysitting-son/107518618",
-   "kind": "sport"
-  },
-  {
-   "title": "V'landys intervenes to end Wests Tigers boardroom stoush",
-   "summary": "The NRL will have a direct say in the running of Wests Tigers as Peter V'landys moves to end the constant boardroom battles that have engulfed the club in recent years.",
-   "link": "https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068",
    "kind": "sport"
   }
  ]
