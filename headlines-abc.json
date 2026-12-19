@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:52:59Z",
+ "updated": "2026-12-19T01:13:41Z",
  "items": [
   {
    "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
@@ -20,7 +20,7 @@
    "kind": "news"
   },
   {
-   "title": "Moon landing technician too busy to notice 'one small step for man'",
+   "title": "First moon walk wasn't broadcast by Parkes dish, but by unsung hero",
    "summary": "One of the last living technicians of NASA's Apollo 11 mission says he was more impressed with the \"out of this world\" technology he was using than the moon landing itself.",
    "link": "https://www.abc.net.au/news/2026-12-19/honeysuckle-creek-tracking-station-apollo-11-moon-landing-role/107455494",
    "kind": "news"
@@ -32,21 +32,21 @@
    "kind": "news"
   },
   {
-   "title": "As Australia reckons with antisemitism, the political fallout continues",
+   "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
+   "summary": "Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict \"mystifying\".",
+   "link": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
+   "kind": "news"
+  },
+  {
+   "title": "Bondi's political fallout takes a new turn for both Albanese and the Coalition",
    "summary": "Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?",
    "link": "https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812",
    "kind": "news"
   },
   {
-   "title": "Survivors, families hope royal commission findings steer Australia forward",
+   "title": "Royal commission findings show potential for real change, Jewish community says",
    "summary": "Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.",
    "link": "https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030",
-   "kind": "news"
-  },
-  {
-   "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
-   "summary": "Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict \"mystifying\".",
-   "link": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
    "kind": "news"
   },
   {
@@ -72,6 +72,18 @@
    "summary": "While the antisemitism royal commission's recommendations are \"very promising\", Australian Jews do not yet feel safe, says one of the community's leaders.",
    "link": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
    "kind": "news"
+  },
+  {
+   "title": "Live: Smith falls early as Head approaches another Adelaide Oval century",
+   "summary": "Travis Head works his way towards a century but loses Steve Smith early on day three as New Zealand strikes in the morning session. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
+   "kind": "sport"
+  },
+  {
+   "title": "Distance stars cap breakout seasons with Aus Athletics awards",
+   "summary": "Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.",
+   "link": "https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660",
+   "kind": "sport"
   },
   {
    "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
@@ -113,18 +125,6 @@
    "title": "Head continues Adelaide love affair as NZ bowlers strangle Aussies",
    "summary": "Travis Head plays a crucial hand in the final session on day two as Australia is made to scrap against New Zealand in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
-   "kind": "sport"
-  },
-  {
-   "title": "McIlroy comes close to hitting 150-yard hole-in-one with putter",
-   "summary": "Rory McIlroy's golfing talent never ceases to amaze, but the Masters champion has astonished even himself with his latest shot of genius.",
-   "link": "https://www.abc.net.au/news/2026-12-18/rory-mcilory-almost-hits-hole-in-one-with-putter-donald-trump/107514956",
-   "kind": "sport"
-  },
-  {
-   "title": "Aussies back 'freak of nature' Starc against NZ despite injury scare",
-   "summary": "Australia will again pin its hopes on Mitchell Starc to crack New Zealand, despite the veteran quick collapsing to the turf on day one in Adelaide.",
-   "link": "https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876",
    "kind": "sport"
   }
  ]
