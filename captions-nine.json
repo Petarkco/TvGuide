@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-19T12:44:05Z",
+ "updated": "2026-12-19T17:22:38Z",
  "items": [
-  {
-   "id": 3663720,
-   "start": "2026-12-19 17:00:00",
-   "title": "9News First at Five",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3663748,
-   "start": "2026-12-19 17:28:00",
-   "title": "Find My Country House Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3663779,
-   "start": "2026-12-19 17:59:00",
-   "title": "9News Saturday",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3663840,
-   "start": "2026-12-19 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3663871,
-   "start": "2026-12-19 19:31:00",
-   "title": "Carols In The Domain",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3664030,
-   "start": "2026-12-19 22:10:00",
-   "title": "Four Christmases",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3664126,
    "start": "2026-12-19 23:46:00",
@@ -250,6 +208,167 @@
    "id": 3665579,
    "start": "2026-12-20 23:59:00",
    "title": "Clarice",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665633,
+   "start": "2026-12-21 00:53:00",
+   "title": "Fishing Australia",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3665662,
+   "start": "2026-12-21 01:22:00",
+   "title": "My Way",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665677,
+   "start": "2026-12-21 01:37:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3665705,
+   "start": "2026-12-21 02:05:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3665734,
+   "start": "2026-12-21 02:34:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3665762,
+   "start": "2026-12-21 03:02:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3665791,
+   "start": "2026-12-21 03:31:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3665819,
+   "start": "2026-12-21 03:59:00",
+   "title": "Skippy",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3665850,
+   "start": "2026-12-21 04:30:00",
+   "title": "Destination WA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665880,
+   "start": "2026-12-21 05:00:00",
+   "title": "Today Early News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3665909,
+   "start": "2026-12-21 05:29:00",
+   "title": "Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666120,
+   "start": "2026-12-21 09:00:00",
+   "title": "Today Extra Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666270,
+   "start": "2026-12-21 11:30:00",
+   "title": "9News Morning",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666300,
+   "start": "2026-12-21 12:00:00",
+   "title": "A Wild West Christmas",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666419,
+   "start": "2026-12-21 13:59:00",
+   "title": "Pointless",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666478,
+   "start": "2026-12-21 14:58:00",
+   "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666540,
+   "start": "2026-12-21 16:00:00",
+   "title": "9News Afternoon",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666596,
+   "start": "2026-12-21 16:56:00",
+   "title": "Tipping Point Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666659,
+   "start": "2026-12-21 17:59:00",
+   "title": "9News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666720,
+   "start": "2026-12-21 19:00:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666751,
+   "start": "2026-12-21 19:31:00",
+   "title": "Christmas With Delta",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666867,
+   "start": "2026-12-21 21:27:00",
+   "title": "Elf",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3666980,
+   "start": "2026-12-21 23:20:00",
+   "title": "NBL Overtime",
    "captions": true,
    "widescreen": true
   }
