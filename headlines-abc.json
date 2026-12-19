@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-19T01:13:41Z",
+ "updated": "2026-12-19T06:32:04Z",
  "items": [
   {
+   "title": "Two die in Barton Highway crash a day after renewed calls for upgrades",
+   "summary": "Two people have died at a site known for fatal crashes, a day after a local council called for authorities to prioritise expanding the Barton highway to improve safety.",
+   "link": "https://www.abc.net.au/news/2026-12-19/barton-highway-double-fatal-calls-for-upgrades/107520016",
+   "kind": "news"
+  },
+  {
+   "title": "Three people dead on NSW roads as police issue holiday warning",
+   "summary": "Three people die in two crashes in the Hunter and Southern Tablelands regions as police warn against \"impatience\" on the road.",
+   "link": "https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746",
+   "kind": "news"
+  },
+  {
    "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
-   "summary": "Nathan Tinkler's plans to buy back in to a Hunter Valley mining project have been thwarted, but another potential buyer is circling.",
+   "summary": "Nathan Tinkler's plans to buy back into a Hunter Valley mining project have been thwarted, but another potential buyer is circling.",
    "link": "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878",
    "kind": "news"
   },
@@ -32,12 +44,6 @@
    "kind": "news"
   },
   {
-   "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
-   "summary": "Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict \"mystifying\".",
-   "link": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
-   "kind": "news"
-  },
-  {
    "title": "Bondi's political fallout takes a new turn for both Albanese and the Coalition",
    "summary": "Last December, Anthony Albanese didn't want a royal commission. Now the opposition is the one finding fault. Can the parties find any unity on the issue of antisemitism?",
    "link": "https://www.abc.net.au/news/2026-12-19/bondi-and-royal-commission-upended-australian-politics/107518812",
@@ -47,6 +53,12 @@
    "title": "Royal commission findings show potential for real change, Jewish community says",
    "summary": "Rabbi Yehoram Ulman has shared the prayer he has for his grandson, whose father was killed during the Bondi terror attack.",
    "link": "https://www.abc.net.au/news/2026-12-19/antisemitism-royal-commission-survivors-family-react/107519030",
+   "kind": "news"
+  },
+  {
+   "title": "Security veterans reject Bondi inquiry's 'no intelligence failure'",
+   "summary": "Former national security and policing leaders challenge the royal commission's finding that an intelligence failure did not stop agencies from preventing the massacre, branding the verdict \"mystifying\".",
+   "link": "https://www.abc.net.au/news/2026-12-19/security-veterans-reject-bondi-inquiry-intelligence-finding/107518772",
    "kind": "news"
   },
   {
@@ -62,20 +74,14 @@
    "kind": "news"
   },
   {
-   "title": "Woman accused of antisemitic comment on netball court pleads not guilty",
-   "summary": "The Sydney woman's defence team argues she was subject to a \"public hearing on the court\" and questioned the reliability of witness statements.",
-   "link": "https://www.abc.net.au/news/2026-12-18/nsw-alleged-netball-antisemtism-court-jody-scarcella/107516300",
-   "kind": "news"
+   "title": "Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs",
+   "summary": "Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.",
+   "link": "https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248",
+   "kind": "sport"
   },
   {
-   "title": "Jewish leaders say disagreement isn't 'licence to demonise Jews'",
-   "summary": "While the antisemitism royal commission's recommendations are \"very promising\", Australian Jews do not yet feel safe, says one of the community's leaders.",
-   "link": "https://www.abc.net.au/news/2026-12-18/jewish-community-reacts-to-antisemitism-royal-commission-report/107516294",
-   "kind": "news"
-  },
-  {
-   "title": "Live: Smith falls early as Head approaches another Adelaide Oval century",
-   "summary": "Travis Head works his way towards a century but loses Steve Smith early on day three as New Zealand strikes in the morning session. Follow live.",
+   "title": "Live: Starc falls shortly after tea with Aussies teetering after Head's ton",
+   "summary": "Travis Head receives a hometown ovation after another Adelaide Oval masterclass, but New Zealand appears headed to a first-innings lead in the second Test. Follow live.",
    "link": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
    "kind": "sport"
   },
@@ -119,12 +125,6 @@
    "title": "V'landys intervenes to end Wests Tigers boardroom stoush",
    "summary": "The NRL will have a direct say in the running of Wests Tigers as Peter V'landys moves to end the constant boardroom battles that have engulfed the club in recent years.",
    "link": "https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068",
-   "kind": "sport"
-  },
-  {
-   "title": "Head continues Adelaide love affair as NZ bowlers strangle Aussies",
-   "summary": "Travis Head plays a crucial hand in the final session on day two as Australia is made to scrap against New Zealand in Adelaide.",
-   "link": "https://www.abc.net.au/news/2026-12-18/australia-vs-new-zealand-second-test-day-two-live-updates/107515822",
    "kind": "sport"
   }
  ]
