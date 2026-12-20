@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-20T14:48:07Z",
+ "updated": "2026-12-20T22:18:08Z",
  "items": [
+  {
+   "title": "Flights cancelled as QantasLink pilots strike ahead of Christmas",
+   "summary": "More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.",
+   "link": "https://www.abc.net.au/news/2026-12-21/qantaslink-flight-cancellations-strike/107522762",
+   "kind": "news"
+  },
+  {
+   "title": "Upgraded Monaro Street reopens in Queanbeyan after delays",
+   "summary": "Queanbeyan's main street reopens to traffic nine months after the beginning of a major roadworks project, which came in over budget and over time.",
+   "link": "https://www.abc.net.au/news/2026-12-21/queanbeyan-monaro-street-reopens-after-nine-months-roadwork/107521212",
+   "kind": "news"
+  },
+  {
+   "title": "Research centre linked to Kathleen Folbigg exoneration caught in evidence bungle",
+   "summary": "The university research centre that helped exonerate Kathleen Folbigg has paused its work after losing evidence from other cases.",
+   "link": "https://www.abc.net.au/news/2026-12-21/newcastle-university-justice-clinic-loses-key-evidence/107450150",
+   "kind": "news"
+  },
+  {
+   "title": "Coroner to deliver findings after marathon William Tyrrell inquest",
+   "summary": "William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.",
+   "link": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
+   "kind": "news"
+  },
   {
    "title": "Boy, 4, critical after consuming hazardous substance in Sydney's south",
    "summary": "Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.",
@@ -50,28 +74,22 @@
    "kind": "news"
   },
   {
-   "title": "Diver leaves wine bottles to age offshore in DIY project",
-   "summary": "A Sydney diver goes to unusual lengths under the sea in a bid to improve his favourite drop.",
-   "link": "https://www.abc.net.au/news/2026-12-20/sydney-diver-leaves-wine-offshore-for-16-months/107510374",
-   "kind": "news"
+   "title": "Skier gives up maiden podium after 'vile, hurtful and devastating' comments",
+   "summary": "French skier Antoine Azzolin has surrendered the first World Cup podium of his career after video footage showed he straddled a gate in last weekend's Val d'Isere slalom, a decision he said he made reluctantly after intense online harassment.",
+   "link": "https://www.abc.net.au/news/2026-12-21/french-skier-antoine-azzolin-gives-up-world-cup-podium/107522722",
+   "kind": "sport"
   },
   {
-   "title": "Antisemitism royal commission 'vindicates' fears over online hate",
-   "summary": "As governments and institutions work to implement the recommendations of the royal commission on antisemitism, a prominent Jewish Australian says safety remains one of his community’s top concerns.",
-   "link": "https://www.abc.net.au/news/2026-12-20/antisemitic-attack-fears-despite-royal-commission-report/107519820",
-   "kind": "news"
+   "title": "Australian athletics great Pam Kilborn-Ryan dies aged 87",
+   "summary": "Hurdler Pam Kilborn-Ryan won six Commonwealth Games gold medals and two Olympic medals, and set eight world records in the 1960s and 70s.",
+   "link": "https://www.abc.net.au/news/2026-12-21/australian-athletics-great-pam-kilborn-ryan-dies-aged-87/107522594",
+   "kind": "sport"
   },
   {
-   "title": "William Tyrrell mystery reaches a defining moment after 12 years",
-   "summary": "After more than a decade, this week could finally provide some answers to one of the country's most baffling mysteries.",
-   "link": "https://www.abc.net.au/news/2026-12-20/coronial-inquest-william-tyrrell-disappearance-findings-expected/107477968",
-   "kind": "news"
-  },
-  {
-   "title": "Husband and wife quit their jobs to build the game they wanted to play",
-   "summary": "New Australian game Loftia was built on naive ambitions and a vibrant social media community.",
-   "link": "https://www.abc.net.au/news/2026-12-20/cosy-solarpunk-game-loftia-martina-qin-and-michael-su/107510354",
-   "kind": "news"
+   "title": "Man United to spend Christmas at the bottom of the Premier League",
+   "summary": "Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.",
+   "link": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522",
+   "kind": "sport"
   },
   {
    "title": "Perry bats her way to greatest Australian run-scorer with unbeaten century",
@@ -107,24 +125,6 @@
    "title": "Australia with mountain to climb after horror day of injuries in Adelaide",
    "summary": "Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090",
-   "kind": "sport"
-  },
-  {
-   "title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
-   "summary": "A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.",
-   "link": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018",
-   "kind": "sport"
-  },
-  {
-   "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
-   "summary": "With his 42nd Test century, England captain Joe Root moves one ahead of Australian great Ricky Ponting for third on the all-time list.",
-   "link": "https://www.abc.net.au/news/2026-12-20/joe-root-century-south-africa-england-test-series/107520942",
-   "kind": "sport"
-  },
-  {
-   "title": "Matthew Dellavedova's 100-win season earns him a place among the greats",
-   "summary": "Matthew Dellavedova may not be the most famous athlete with his name, but when it comes to work ethic and success, he's in the same league as the all-time greats.",
-   "link": "https://www.abc.net.au/news/2026-12-20/matthew-dellavedova-2026-tennis-season-itf-challenger/107496102",
    "kind": "sport"
   }
  ]
