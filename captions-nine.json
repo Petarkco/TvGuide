@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:48:28Z",
+ "updated": "2026-12-20T18:56:27Z",
  "items": [
   {
    "id": 3665579,
@@ -107,6 +107,13 @@
    "widescreen": true
   },
   {
+   "id": 3666413,
+   "start": "2026-12-21 13:53:00",
+   "title": "My Way",
+   "captions": true,
+   "widescreen": true
+  },
+  {
    "id": 3666419,
    "start": "2026-12-21 13:59:00",
    "title": "Pointless",
@@ -180,6 +187,13 @@
    "id": 3667089,
    "start": "2026-12-22 01:09:00",
    "title": "Hello SA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3667112,
+   "start": "2026-12-22 01:32:00",
+   "title": "Explore TV",
    "captions": true,
    "widescreen": true
   },
