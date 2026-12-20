@@ -1,198 +1,6 @@
 {
- "updated": "2026-12-19T17:22:40Z",
+ "updated": "2026-12-20T14:48:31Z",
  "items": [
-  {
-   "title": "Million Dollar Minute",
-   "start": "2026-12-19 04:30:00",
-   "end": "2026-12-19 05:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "A test of wits and knowledge as three players go head-to-head in battle, to see who can come out on top as the overall winner."
-  },
-  {
-   "title": "NBC Today",
-   "start": "2026-12-19 05:00:00",
-   "end": "2026-12-19 07:00:00",
-   "rating": "G",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
-  },
-  {
-   "title": "Weekend Sunrise",
-   "start": "2026-12-19 07:00:00",
-   "end": "2026-12-19 10:30:00",
-   "rating": "PG",
-   "genre": "Newsmagazine",
-   "episode": "",
-   "synopsis": "The team discuss the latest news, sport and entertainment each breakfast. They cover important news while also interviewing the biggest celebrities from around the world."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-19 10:30:00",
-   "end": "2026-12-19 11:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 3 Pre Game: Australia vs New Zealand",
-   "synopsis": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-19 11:30:00",
-   "end": "2026-12-19 13:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
-  },
-  {
-   "title": "Lunch Break",
-   "start": "2026-12-19 13:30:00",
-   "end": "2026-12-19 14:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand, 2nd Test Day 3",
-   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-19 14:10:00",
-   "end": "2026-12-19 16:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-19 16:10:00",
-   "end": "2026-12-19 16:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 3: Tea Break - Australia v New Zealand",
-   "synopsis": "Live coverage from the 2nd Test as Australia takes on New Zealand, live and free from Adelaide Oval."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-19 16:30:00",
-   "end": "2026-12-19 18:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 3 Session 3: Australia vs. New Zealand",
-   "synopsis": "From Adelaide Oval in Adelaide, South Australia, Australia."
-  },
-  {
-   "title": "Seven News",
-   "start": "2026-12-19 18:00:00",
-   "end": "2026-12-19 19:00:00",
-   "rating": "M",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "Sister Act",
-   "start": "2026-12-19 19:00:00",
-   "end": "2026-12-19 21:10:00",
-   "rating": "PG",
-   "genre": "Musical comedy",
-   "episode": "",
-   "synopsis": "A Reno lounge singer-turned-murder witness transforms a group of singing nuns into an unconventional convent choir.",
-   "movie": true,
-   "link": "/movies/sister-act-9561370",
-   "starring": [
-    "Whoopi Goldberg",
-    "Maggie Smith"
-   ]
-  },
-  {
-   "title": "Sister Act 2: Back in the Habit",
-   "start": "2026-12-19 21:10:00",
-   "end": "2026-12-19 23:30:00",
-   "rating": "G",
-   "genre": "Musical comedy",
-   "episode": "",
-   "synopsis": "Lounge singer Deloris and her nun friends try to turn neighbourhood youths into a choir to save a school from closing.",
-   "movie": true,
-   "link": "/movies/sister-act-2-back-in-the-habit-9562280",
-   "starring": [
-    "Whoopi Goldberg",
-    "Kathy Najimy"
-   ]
-  },
-  {
-   "title": "Border Patrol",
-   "start": "2026-12-19 23:30:00",
-   "end": "2026-12-20 00:00:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "A visa runner from Chile tries to dash across the ditch, customs finds a crafty concealment inside a wooden pallet, and immigration checks that a Romanian's career in hacking is legitimate."
-  },
-  {
-   "title": "Jamestown",
-   "start": "2026-12-20 00:00:00",
-   "end": "2026-12-20 01:00:00",
-   "rating": "MA 15+",
-   "genre": "Drama",
-   "episode": "",
-   "synopsis": "Jocelyn spies a way to get her own back on Yeardley, Meredith takes a shine to the rebellious new arrival, and tensions rise between Henry and his wife."
-  },
-  {
-   "title": "Jamestown",
-   "start": "2026-12-20 01:00:00",
-   "end": "2026-12-20 02:00:00",
-   "rating": "MA 15+",
-   "genre": "Drama",
-   "episode": "",
-   "synopsis": "Revenge comes at a price for Silas as he goes after Yeardley. Maria hatches a plan for her and Pedro. Jocelyn meets her match."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-20 02:00:00",
-   "end": "2026-12-20 02:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-20 02:30:00",
-   "end": "2026-12-20 03:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-20 03:00:00",
-   "end": "2026-12-20 03:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-20 03:30:00",
-   "end": "2026-12-20 04:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Get Clever",
-   "start": "2026-12-20 04:00:00",
-   "end": "2026-12-20 04:30:00",
-   "rating": "G",
-   "genre": "Science",
-   "episode": "",
-   "synopsis": "The guys attempt a cool number guessing trick and visits some baby koalas; they study the physics behind a flying fox."
-  },
   {
    "title": "Get Clever",
    "start": "2026-12-20 04:30:00",
@@ -755,6 +563,204 @@
    "title": "NBC Today",
    "start": "2026-12-23 04:00:00",
    "end": "2026-12-23 05:00:00",
+   "rating": "G",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
+  },
+  {
+   "title": "Sunrise 5AM News",
+   "start": "2026-12-23 05:00:00",
+   "end": "2026-12-23 05:30:00",
+   "rating": "",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
+  },
+  {
+   "title": "Sunrise",
+   "start": "2026-12-23 05:30:00",
+   "end": "2026-12-23 09:00:00",
+   "rating": "",
+   "genre": "Newsmagazine",
+   "episode": "",
+   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
+  },
+  {
+   "title": "The Morning Show",
+   "start": "2026-12-23 09:00:00",
+   "end": "2026-12-23 12:00:00",
+   "rating": "PG",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "Kylie Gillies and Larry Emdur present infotainment, celebrity interviews and live music performances. They cover segments ranging from health and fitness, to celebrity gossip, cooking and fashion."
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-23 12:00:00",
+   "end": "2026-12-23 12:50:00",
+   "rating": "PG",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "Bradley Walsh hosts as a panel of six celebrities fill in the missing blanks and help win some brilliant prizes for some very lucky contestants."
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-23 12:50:00",
+   "end": "2026-12-23 13:40:00",
+   "rating": "PG",
+   "genre": "Holiday",
+   "episode": "Christmas Special",
+   "synopsis": "Bradley Walsh hosts a fun-filled festive special as Angela Rippon, Richard E Grant, Tom Allen, Sarah Millican, Mel B, and Danny Jones try to fill in the missing blanks and help the contestants win big prizes."
+  },
+  {
+   "title": "Motorbike Cops",
+   "start": "2026-12-23 13:40:00",
+   "end": "2026-12-23 14:00:00",
+   "rating": "PG",
+   "genre": "Reality",
+   "episode": "",
+   "synopsis": "Officers catch a young P-plater who could be about to lose his licence for the third time. A young man gets confused about the rules to lane filtering."
+  },
+  {
+   "title": "Bridge of Lies",
+   "start": "2026-12-23 14:00:00",
+   "end": "2026-12-23 15:00:00",
+   "rating": "G",
+   "genre": "Game show",
+   "episode": "",
+   "synopsis": "Contestants navigate a treacherous quiz, crossing the Bridge by identifying truths among lies, risking total loss with each misstep."
+  },
+  {
+   "title": "The Chase",
+   "start": "2026-12-23 15:00:00",
+   "end": "2026-12-23 16:00:00",
+   "rating": "G",
+   "genre": "Game show",
+   "episode": "",
+   "synopsis": "Four strangers work as a team to answer general knowledge questions. They must defeat The Chaser, a ruthless quiz genius, in order to win money."
+  },
+  {
+   "title": "Seven News at 4",
+   "start": "2026-12-23 16:00:00",
+   "end": "2026-12-23 17:00:00",
+   "rating": "",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
+  },
+  {
+   "title": "The Chase Australia",
+   "start": "2026-12-23 17:00:00",
+   "end": "2026-12-23 18:00:00",
+   "rating": "G",
+   "genre": "Game show",
+   "episode": "",
+   "synopsis": "Four strangers come together to work both individually and as a team to build as big a cash pot as they can. Standing in their way is the Chaser, one of the world's top trivia brains."
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-23 18:00:00",
+   "end": "2026-12-23 19:00:00",
+   "rating": "M",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2026-12-23 19:00:00",
+   "end": "2026-12-23 22:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Adelaide Strikers vs Sydney Thunder",
+   "synopsis": "Live from Adelaide Oval. Start time: 7:15pm AEDT."
+  },
+  {
+   "title": "Big Bash League Post Match",
+   "start": "2026-12-23 22:30:00",
+   "end": "2026-12-23 23:00:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "",
+   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel considers the performance of the teams and players, breaking down what it means going forward."
+  },
+  {
+   "title": "Chicago Fire",
+   "start": "2026-12-23 23:00:00",
+   "end": "2026-12-24 00:00:00",
+   "rating": "M",
+   "genre": "Drama",
+   "episode": "Carry a Torch",
+   "synopsis": "Novak explores a new romantic connection; Vasquez deals with the aftermath of his father's recent release."
+  },
+  {
+   "title": "Riviera",
+   "start": "2026-12-24 00:00:00",
+   "end": "2026-12-24 01:00:00",
+   "rating": "M",
+   "genre": "Thriller",
+   "episode": "Sur le Chemin de la Vérité/On the Way to Truth",
+   "synopsis": "Georgina discovers some shocking news about Nico that leads to a horrifying turn; Irina feels the pressure; Jeff's loyalty gets pushed to the limit."
+  },
+  {
+   "title": "Emergency Call",
+   "start": "2026-12-24 01:00:00",
+   "end": "2026-12-24 01:30:00",
+   "rating": "PG",
+   "genre": "Documentary",
+   "episode": "",
+   "synopsis": "Julie responds to a call about a stabbing; Lauren hears from a man who claims to have been recruited to worship the devil; Antoinette helps a man who claims his brother has attempted suicide."
+  },
+  {
+   "title": "Harry's Practice",
+   "start": "2026-12-24 01:30:00",
+   "end": "2026-12-24 02:00:00",
+   "rating": "G",
+   "genre": "Animals",
+   "episode": "",
+   "synopsis": "Harry solves a scratching cat's bad habit, and Katrina busts some classic dog myths. Also, Harry meets Blue, the military dog."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-24 02:00:00",
+   "end": "2026-12-24 02:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-24 02:30:00",
+   "end": "2026-12-24 03:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-24 03:00:00",
+   "end": "2026-12-24 03:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-24 03:30:00",
+   "end": "2026-12-24 04:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-24 04:00:00",
+   "end": "2026-12-24 05:00:00",
    "rating": "G",
    "genre": "Talk",
    "episode": "",
