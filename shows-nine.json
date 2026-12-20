@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:44:58Z",
+ "updated": "2026-12-20T02:21:08Z",
  "items": [
   {
    "title": "#textmewhenyougethome",
@@ -414,6 +414,10 @@
    "image": "https://imageresizer.static9.net.au/uRLdD5CuBgeFt1ImME9iQ7awy4s=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F812404%2Fstandardcard.png"
   },
   {
+   "title": "American Hustle",
+   "image": "https://imageresizer.static9.net.au/vCB2MP7N6AeGtxUqFlBTHUbhlM4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F813272%2Famericanhustle_9now_standardcard.png"
+  },
+  {
    "title": "American Monster",
    "image": "https://imageresizer.static9.net.au/MAvdqMOqh-1dHhCHFEdht9JL1Eo=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F08%2F791789%2Famericanmonster_s11_9now_standardcard.png"
   },
@@ -491,7 +495,7 @@
   },
   {
    "title": "Australia's Top Ten of Everything",
-   "image": "https://imageresizer.static9.net.au/QcHiHiW16OhJYtPEn-VcbsKPYJ0=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2020%2F11%2F328576%2FStandard-Card.jpg"
+   "image": "https://imageresizer.static9.net.au/bZzBifvKseZZ5q0xcGrzKCZd3d4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2021%2F03%2F349337%2FStandard-Card.jpg"
   },
   {
    "title": "Australia's Wild Moments",
@@ -584,6 +588,10 @@
   {
    "title": "Banjo and Ro's Grand Island Hotel",
    "image": "https://imageresizer.static9.net.au/RkHuVlnj0OrvSDsGOccxyYqle4I=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F08%2F788705%2Fbanjoandrosgrandislandhotel_s1_9now_standardcard.png"
+  },
+  {
+   "title": "Barbie in The Nutcracker",
+   "image": "https://imageresizer.static9.net.au/Cgzv6Bg0Y-dWapXwq5S1E6KKUCU=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F813289%2Fstandardcard.png"
   },
   {
    "title": "Barbie: A Touch of Magic",
@@ -928,10 +936,6 @@
   {
    "title": "City2Surf",
    "image": "https://imageresizer.static9.net.au/JuywnvVjhH7q6QESUBf8HnF2msc=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F07%2F786940%2Fstandardcard.png"
-  },
-  {
-   "title": "Civil War",
-   "image": "https://imageresizer.static9.net.au/aAcmGemB7GP8gRJo5KWYSsH4AEA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F803260%2Fcivilwar_9now_standardcard.png"
   },
   {
    "title": "Clarice",
@@ -1552,10 +1556,6 @@
   {
    "title": "Forging Champions",
    "image": "https://imageresizer.static9.net.au/2qhvYB17xuvb8QwprzimXZe0N4Y=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F01%2F750250%2Fforgingchampions_nextgen_standardcard.jpg"
-  },
-  {
-   "title": "Four Christmases",
-   "image": "https://imageresizer.static9.net.au/UPwZLEh_iLHDFhZcNllvhOUOHoE=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F12%2F740344%2Ffourchristmases_9now_standardcard.png"
   },
   {
    "title": "Framed By My Fiance",
@@ -3762,20 +3762,12 @@
    "image": "https://imageresizer.static9.net.au/MuPP-5eHK2kAT1RqjieGox-jU1s=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F01%2F744127%2Fthelakeeriemurders_s2_9now_standardcard.png"
   },
   {
-   "title": "The Land",
-   "image": "https://imageresizer.static9.net.au/FJI9cMpu4IAoH0NC8dwY2ylhSUw=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F01%2F743454%2Ftheland_9now_standardcard.png"
-  },
-  {
    "title": "The Lap",
    "image": "https://imageresizer.static9.net.au/5Y-SgpELxZiZeQVSqgNBl-HUbgY=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F05%2F590872%2Fthelap_s1_9now_standardcard.png"
   },
   {
    "title": "The Last Pope?",
    "image": "https://imageresizer.static9.net.au/eEz_7sMfyWAIkFuFdJQheQKTELg=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F12%2F653815%2Fstandardcard.png"
-  },
-  {
-   "title": "The Legend Of Tarzan",
-   "image": "https://imageresizer.static9.net.au/hKTZSZRTeO_WjsWiVpbr0esaxPc=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F778604%2Fthelegendoftarzan_9now_standardcard.png"
   },
   {
    "title": "The Long Drive For Drought - The Gulf",

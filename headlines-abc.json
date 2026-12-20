@@ -1,8 +1,20 @@
 {
- "updated": "2026-12-19T23:28:37Z",
+ "updated": "2026-12-20T02:20:43Z",
  "items": [
   {
-   "title": "NSW expands vape recycling network amid battery fire threat",
+   "title": "Students at this tiny town love coming to school",
+   "summary": "The Trundle Central School is one of the most successful in New South Wales this year, and its fewer than 100 students say they love coming in to learn.",
+   "link": "https://www.abc.net.au/news/2026-12-20/trundle-central-school-students-transformation/107497548",
+   "kind": "news"
+  },
+  {
+   "title": "Aged care homes warn of more hospital trips as rural GP service closes",
+   "summary": "Aged care providers in the New South Wales Southern Highlands say losing on-call GPs in January could mean more ambulance trips to hospital for frail residents.",
+   "link": "https://www.abc.net.au/news/2026-12-20/southern-highlands-after-hours-gp-closure-aged-care/107510934",
+   "kind": "news"
+  },
+  {
+   "title": "NSW rolls out vape recycling plan as battery fires plague rubbish trucks",
    "summary": "The NSW government has announced residents can now safely dispose of old vapes at more than 100 recycling centres across the state, free of charge.",
    "link": "https://www.abc.net.au/news/2026-12-20/nsw-vapes-ecigarettes-can-be-disposed-at-recycling-centres/107511200",
    "kind": "news"
@@ -62,16 +74,22 @@
    "kind": "news"
   },
   {
-   "title": "Former billionaire Nathan Tinkler's coal comeback rejected",
-   "summary": "Nathan Tinkler's plans to buy back into a Hunter Valley mining project have been thwarted, but another potential buyer is circling.",
-   "link": "https://www.abc.net.au/news/2026-12-19/dartbrook-mine-liquidated-creditors-reject-tinkler-rescue-bid/107500878",
-   "kind": "news"
+   "title": "Aussie Molly Picklum wins back-to-back surfing world titles",
+   "summary": "Australian Molly Picklum has won her second straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.",
+   "link": "https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122",
+   "kind": "sport"
   },
   {
-   "title": "Murdered NSW woman's loved ones question slow police response",
-   "summary": "A victim's grieving family cannot help but dwell on whether \"things could have been different\" if police had responded sooner.",
-   "link": "https://www.abc.net.au/news/2026-12-19/murder-sentence-as-pressure-mounts-for-critical-incident-answers/107484040",
-   "kind": "news"
+   "title": "Live: Carey, Starc leave field with injuries as Australia's woes deepen",
+   "summary": "Alex Carey takes another sharp catch behind the stumps but leaves the field moments later, having hurt his finger on day four of the second Test in Adelaide. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090",
+   "kind": "sport"
+  },
+  {
+   "title": "Last-ball drama as Thunder upsets Sixers in BBL derby",
+   "summary": "A rain-affected Sydney BBL derby ends with a contentious decision over a wide delivery as the Thunder sneak home against the Sixers.",
+   "link": "https://www.abc.net.au/news/2026-12-20/sydney-thunder-sixers-bbl-last-ball/107521018",
+   "kind": "sport"
   },
   {
    "title": "Joe Root surpasses Ricky Ponting with another Test century in South Africa",
@@ -107,24 +125,6 @@
    "title": "Black Caps reach stumps unscathed after Inglis falls for 99",
    "summary": "Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
-   "kind": "sport"
-  },
-  {
-   "title": "Distance stars cap breakout seasons with Aus Athletics awards",
-   "summary": "Rose Davies and Cameron Myers add major Australian Athletics awards to cap off their outstanding 2026 seasons.",
-   "link": "https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660",
-   "kind": "sport"
-  },
-  {
-   "title": "Australia and Sri Lanka medicos help collapsed groundskeeper at rained-out ODI",
-   "summary": "A member of the ground staff in Dambulla is assisted by Australia and Sri Lanka team staff after collapsing on the field during a rained-out second ODI.",
-   "link": "https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542",
-   "kind": "sport"
-  },
-  {
-   "title": "The questions Australian football's leaders don't want to answer",
-   "summary": "Australia's football administrators are facing questions over their silence after a report delivered damning findings about one of the sport's most influential local figures.",
-   "link": "https://www.abc.net.au/news/2026-12-19/simon-pearce-city-football-group-football-australia/107513822",
    "kind": "sport"
   }
  ]
