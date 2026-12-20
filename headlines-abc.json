@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-20T02:20:43Z",
+ "updated": "2026-12-20T08:31:29Z",
  "items": [
+  {
+   "title": "Boy, 4, critical after consuming hazardous substance in Sydney's south",
+   "summary": "Police and paramedics were called to a home in Miranda, in Sydney's south, this afternoon due to concerns for the child's welfare.",
+   "link": "https://www.abc.net.au/news/2026-12-20/sydney-boy-critical-consumes-hazardous-substance-miranda/107521990",
+   "kind": "news"
+  },
+  {
+   "title": "Two young girls mauled by dog on NSW Central Coast",
+   "summary": "Two girls, aged four and two, are being treated for injuries after a dog attack at a Killarney Vale home on the NSW Central Coast.",
+   "link": "https://www.abc.net.au/news/2026-12-20/two-girls-mauled-by-dog-killarney-vale-nsw-central-coast/107521862",
+   "kind": "news"
+  },
+  {
+   "title": "Pacific Highway traffic delays as crews clear toxic hazard after truck rollover",
+   "summary": "A major highway closure stalls Christmas plans for travellers as specialist hazmat crews work to remove 2,000 litres of toxic, highly flammable liquid after a truck rollover.",
+   "link": "https://www.abc.net.au/news/2026-12-20/truck-rollover-bulahdelah-pacific-highway-closed-holiday-traffic/107521550",
+   "kind": "news"
+  },
+  {
+   "title": "'A lot of healing to go' as hundreds paddle out for shark attack victim",
+   "summary": "The NSW far south coast community is \"banding together\" following the death of Phillip Davies, who was attacked and killed by a great white shark at Narooma earlier this month.",
+   "link": "https://www.abc.net.au/news/2026-12-20/shark-attack-victim-phil-davies-paddle-out-memorial-narooma-surf/107520286",
+   "kind": "news"
+  },
   {
    "title": "Students at this tiny town love coming to school",
    "summary": "The Trundle Central School is one of the most successful in New South Wales this year, and its fewer than 100 students say they love coming in to learn.",
@@ -50,38 +74,20 @@
    "kind": "news"
   },
   {
-   "title": "Royals could visit Australia for Prince William's environmental prize",
-   "summary": "The Earthshot Prize will be held in Sydney next year, with the prince enlisting Australian entertainment and environmental royalty to help announce the move.",
-   "link": "https://www.abc.net.au/news/2026-12-20/prince-william-likely-to-visit-australia-earthshot-prize-2027/107519576",
-   "kind": "news"
-  },
-  {
-   "title": "Two die in Barton Highway crash a day after renewed calls for upgrades",
-   "summary": "Two people have died at a site known for fatal crashes, a day after a local council called for authorities to prioritise expanding the Barton highway to improve safety.",
-   "link": "https://www.abc.net.au/news/2026-12-19/barton-highway-double-fatal-calls-for-upgrades/107520016",
-   "kind": "news"
-  },
-  {
-   "title": "Three people dead on NSW roads as police issue holiday warning",
-   "summary": "Three people die in two crashes in the Hunter and Southern Tablelands regions as police warn against \"impatience\" on the road.",
-   "link": "https://www.abc.net.au/news/2026-12-19/three-people-dead-nsw-roads-holiday-warning/107519746",
-   "kind": "news"
-  },
-  {
-   "title": "'World class' Sydney underground train network opens abandoned tunnels",
-   "summary": "The \"massive engineering feat\" constructed with horse and carts opened to low fanfare, but is now part of everyday life.",
-   "link": "https://www.abc.net.au/news/2026-12-19/sydney-st-james-station-100th-anniversary-abandoned-tunnels-open/107508686",
-   "kind": "news"
+   "title": "Paro outclassed by home favourite in world title bout",
+   "summary": "Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.",
+   "link": "https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566",
+   "kind": "sport"
   },
   {
    "title": "Aussie Molly Picklum wins back-to-back surfing world titles",
-   "summary": "Australian Molly Picklum has won her second straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.",
+   "summary": "Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.",
    "link": "https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122",
    "kind": "sport"
   },
   {
-   "title": "Live: Carey, Starc leave field with injuries as Australia's woes deepen",
-   "summary": "Alex Carey takes another sharp catch behind the stumps but leaves the field moments later, having hurt his finger on day four of the second Test in Adelaide. Follow live.",
+   "title": "Australia with mountain to climb after horror day of injuries in Adelaide",
+   "summary": "Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.",
    "link": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090",
    "kind": "sport"
   },
@@ -119,12 +125,6 @@
    "title": "Giddey breaks Aussie NBA record as Bulls tame Wemby's Spurs",
    "summary": "Josh Giddey plays his part in the Chicago Bulls' 111-107 victory over Victor Wembanyama and his San Antonio Spurs.",
    "link": "https://www.abc.net.au/news/2026-12-19/nba-josh-giddey-bulls-wembanyama-spurs-australian-record/107520248",
-   "kind": "sport"
-  },
-  {
-   "title": "Black Caps reach stumps unscathed after Inglis falls for 99",
-   "summary": "Kiwi openers Tom Latham and Devon Conway negotiate a tricky little period to reach stumps at 0-25 in their second innings to end day three of the second Test in Adelaide.",
-   "link": "https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736",
    "kind": "sport"
   }
  ]
