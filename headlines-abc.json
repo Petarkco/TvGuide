@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-20T22:18:08Z",
+ "updated": "2026-12-21T01:23:19Z",
  "items": [
+  {
+   "title": "Farmer who is 'not the best swimmer' becomes first to conquer Darling River",
+   "summary": "Victorian farmer Scott Gladman was greeted by friends and family as he became the first person to swim the length of the Darling River, raising funds for MND and Parkinson's.",
+   "link": "https://www.abc.net.au/news/2026-12-21/farmer-swims-darling-river-for-mnd-parkinsons-fundraiser/107522494",
+   "kind": "news"
+  },
   {
    "title": "Flights cancelled as QantasLink pilots strike ahead of Christmas",
    "summary": "More than 30 flights through major Australian cities are cancelled as hundreds of QantasLink pilots walk off the job.",
@@ -20,8 +26,8 @@
    "kind": "news"
   },
   {
-   "title": "Coroner to deliver findings after marathon William Tyrrell inquest",
-   "summary": "William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014.",
+   "title": "William Tyrrell is dead, coroner finds after 12-year mystery",
+   "summary": "William Tyrrell vanished without a trace from his foster grandmother's yard in NSW in September 2014 and after hearings over several years, the deputy state coroner has handed down her long-awaited findings.",
    "link": "https://www.abc.net.au/news/2026-12-21/nsw-william-tyrrell-coronial-inquest-findings-being-delivered/107490356",
    "kind": "news"
   },
@@ -68,10 +74,22 @@
    "kind": "news"
   },
   {
-   "title": "Residents preserve town's historic buildings by simply moving in",
-   "summary": "They chose to live in the building instead of turning it into a museum.",
-   "link": "https://www.abc.net.au/news/2026-12-20/heritage-buildings-get-new-lease-on-life/107504976",
-   "kind": "news"
+   "title": "Roosters captain Tedesco signs contract extension",
+   "summary": "Sydney Roosters captain James Tedesco has signalled his intent to play on until at least age 35, signing a one-year contract extension.",
+   "link": "https://www.abc.net.au/news/2026-12-21/sydney-roosters-captain-james-tedesco-contract-extension/107523636",
+   "kind": "sport"
+  },
+  {
+   "title": "Live: Head put down as Aussies make positive start to record Adelaide chase",
+   "summary": "All three results are theoretically on the table but its New Zealand in the driver's seat, with the second Test set for a thrilling finale at Adelaide Oval. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-21/australia-vs-new-zealand-second-test-day-five-live-updates/107523320",
+   "kind": "sport"
+  },
+  {
+   "title": "Greaves's stunning comeback equals best world championship result by female",
+   "summary": "Rising darts star Beau Greaves has produced a stunning comeback to win her second-round match at the PDC World Darts Championship, equalling the best result from a female at the marquee event.",
+   "link": "https://www.abc.net.au/news/2026-12-21/beau-greaves-defeats-gabriel-clemens-pdc-world-darts-champ/107522924",
+   "kind": "sport"
   },
   {
    "title": "Skier gives up maiden podium after 'vile, hurtful and devastating' comments",
@@ -86,7 +104,7 @@
    "kind": "sport"
   },
   {
-   "title": "Man United to spend Christmas at the bottom of the Premier League",
+   "title": "Man United to spend Christmas at bottom of Premier League",
    "summary": "Manchester United will spend Christmas at the bottom of the English Premier League after a 3-2 loss to Arsenal, with the Gunners restoring a six-point gap at the top.",
    "link": "https://www.abc.net.au/news/2026-12-21/manchester-united-bottom-of-the-english-premier-league/107522522",
    "kind": "sport"
@@ -107,24 +125,6 @@
    "title": "Quick hits: Unknown faces in the field as Aussies drop like flies",
    "summary": "Australia endures an almost unbelievable day of injuries as two local rookies are given some time in the Adelaide sun. Here are the quick hits from day four of the second Test.",
    "link": "https://www.abc.net.au/news/2026-12-20/quick-hits-australia-new-zealand-day-four-carey-starc-injuries/107521162",
-   "kind": "sport"
-  },
-  {
-   "title": "Paro outclassed by home favourite in world title bout",
-   "summary": "Australia's Liam Paro loses his IBF boxing welterweight title against former sparring partner and American WBO champion Devin Haney.",
-   "link": "https://www.abc.net.au/news/2026-12-20/boxing-liam-paro-devin-haney-world-title-welterweight/107521566",
-   "kind": "sport"
-  },
-  {
-   "title": "Aussie Molly Picklum wins back-to-back surfing world titles",
-   "summary": "Australian Molly Picklum has won her second-straight world surfing title, becoming the first women's world champion crowned at Pipeline in Hawaii.",
-   "link": "https://www.abc.net.au/news/2026-12-20/molly-picklum-wins-surfing-world-championship/107521122",
-   "kind": "sport"
-  },
-  {
-   "title": "Australia with mountain to climb after horror day of injuries in Adelaide",
-   "summary": "Travis Head and Matt Renshaw reach stumps unscathed but Australia endures a horror day of injuries on day four in Adelaide.",
-   "link": "https://www.abc.net.au/news/2026-12-20/australia-vs-new-zealand-second-test-day-four-live-updates/107521090",
    "kind": "sport"
   }
  ]
