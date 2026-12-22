@@ -1,204 +1,6 @@
 {
- "updated": "2026-12-22T12:03:11Z",
+ "updated": "2026-12-22T19:14:30Z",
  "items": [
-  {
-   "title": "NBC Today",
-   "start": "2026-12-21 04:00:00",
-   "end": "2026-12-21 05:00:00",
-   "rating": "G",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
-  },
-  {
-   "title": "Sunrise 5AM News",
-   "start": "2026-12-21 05:00:00",
-   "end": "2026-12-21 05:30:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
-  },
-  {
-   "title": "Sunrise",
-   "start": "2026-12-21 05:30:00",
-   "end": "2026-12-21 09:00:00",
-   "rating": "",
-   "genre": "Newsmagazine",
-   "episode": "",
-   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
-  },
-  {
-   "title": "The Morning Show",
-   "start": "2026-12-21 09:00:00",
-   "end": "2026-12-21 10:30:00",
-   "rating": "PG",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "Kylie Gillies and Larry Emdur present infotainment, celebrity interviews and live music performances. They cover segments ranging from health and fitness, to celebrity gossip, cooking and fashion."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-21 10:30:00",
-   "end": "2026-12-21 11:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 4 Pre Game: Australia vs New Zealand",
-   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-21 11:30:00",
-   "end": "2026-12-21 13:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 5 Session 1: Australia vs. New Zealand",
-   "synopsis": "Live from Adelaide Oval. Start of play: 11:30am AEDT."
-  },
-  {
-   "title": "Lunch Break",
-   "start": "2026-12-21 13:30:00",
-   "end": "2026-12-21 14:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand, 2nd Test Day 5",
-   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-21 14:10:00",
-   "end": "2026-12-21 16:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 5 Session 2: Australia vs. New Zealand",
-   "synopsis": "From Adelaide Oval in Adelaide, South Australia, Australia."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-21 16:10:00",
-   "end": "2026-12-21 16:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 5: Tea Break - Australia v New Zealand",
-   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-21 16:30:00",
-   "end": "2026-12-21 18:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "2nd Test, Day 5 Session 3: Australia vs. New Zealand",
-   "synopsis": "From Adelaide Oval in Adelaide, South Australia, Australia."
-  },
-  {
-   "title": "Seven News",
-   "start": "2026-12-21 18:00:00",
-   "end": "2026-12-21 19:00:00",
-   "rating": "M",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "Big Bash League",
-   "start": "2026-12-21 19:00:00",
-   "end": "2026-12-21 22:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Melbourne Stars vs Brisbane Heat",
-   "synopsis": "Live from the Junction Oval. Start time: 7:15pm AEDT."
-  },
-  {
-   "title": "Big Bash League Post Match",
-   "start": "2026-12-21 22:30:00",
-   "end": "2026-12-21 23:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel considers the performance of the teams and players, breaking down what it means going forward."
-  },
-  {
-   "title": "Family Guy",
-   "start": "2026-12-21 23:00:00",
-   "end": "2026-12-21 23:30:00",
-   "rating": "M",
-   "genre": "Animated",
-   "episode": "Phony Montana",
-   "synopsis": "After going on a date with a Cuban-American woman named Carmen, Brian inexplicably develops a Cuban accent."
-  },
-  {
-   "title": "American Dad!",
-   "start": "2026-12-21 23:30:00",
-   "end": "2026-12-22 00:00:00",
-   "rating": "M",
-   "genre": "Animated",
-   "episode": "Where the Wild Boars Are",
-   "synopsis": "Jeff comes of age with the help of an old man; Roger takes care of a 'special' shed."
-  },
-  {
-   "title": "Transplant",
-   "start": "2026-12-22 00:00:00",
-   "end": "2026-12-22 01:00:00",
-   "rating": "MA 15+",
-   "genre": "Medical",
-   "episode": "Shadows",
-   "synopsis": "Bash draws on his war zone experience when extreme weather causes the hospital to lose power."
-  },
-  {
-   "title": "Harry's Practice",
-   "start": "2026-12-22 01:00:00",
-   "end": "2026-12-22 01:30:00",
-   "rating": "G",
-   "genre": "Animals",
-   "episode": "",
-   "synopsis": "Harry meets a dog with a drinking problem and a duck that won't leave its owners alone; Katrina treats four itchy dogs with four common conditions."
-  },
-  {
-   "title": "Harry's Practice",
-   "start": "2026-12-22 01:30:00",
-   "end": "2026-12-22 02:00:00",
-   "rating": "G",
-   "genre": "Animals",
-   "episode": "",
-   "synopsis": "Harry meets a dog who may be biting off more than he can chew. Katrina shows how to care for a sick pet, and Harry helps a foal with a fifth hoof."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-22 02:00:00",
-   "end": "2026-12-22 02:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-22 02:30:00",
-   "end": "2026-12-22 03:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-22 03:00:00",
-   "end": "2026-12-22 03:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-22 03:30:00",
-   "end": "2026-12-22 04:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
   {
    "title": "NBC Today",
    "start": "2026-12-22 04:00:00",
@@ -789,6 +591,177 @@
    "genre": "Children",
    "episode": "",
    "synopsis": "Larry is thrown when his house is invaded by a cat that steals his owners' attention. Astropup Larry and Astropup Arthur get sucked through a black hole and crash-land on a strange planet."
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-25 05:00:00",
+   "end": "2026-12-25 07:30:00",
+   "rating": "G",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
+  },
+  {
+   "title": "Blankety Blank",
+   "start": "2026-12-25 07:30:00",
+   "end": "2026-12-25 08:30:00",
+   "rating": "PG",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "Daniel Mays, Charlotte Church, Jack Dee, Alex Brooker, Motsi Mabuse and Stephanie Beacham help win some brilliant prizes for lucky contestants."
+  },
+  {
+   "title": "St John Ambulance Carols By Candlelight",
+   "start": "2026-12-25 08:30:00",
+   "end": "2026-12-25 11:00:00",
+   "rating": "PG",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "The 80th St John Carols by Candlelight at Elder Park gets people in the festive spirit, giving people the chance to sing along to all their favourite carols and Christmas songs."
+  },
+  {
+   "title": "2026 Lord Mayor's Christmas Carols",
+   "start": "2026-12-25 11:00:00",
+   "end": "2026-12-25 12:00:00",
+   "rating": "PG",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "Ring in the festive season with Brisbane's Lord Mayor's Christmas Carols, featuring performances from Emma Memma and Elvin Melvin, Dami Im, Katie Noonan, Samantha Jade and many more."
+  },
+  {
+   "title": "NFL",
+   "start": "2026-12-25 12:00:00",
+   "end": "2026-12-25 15:30:00",
+   "rating": "",
+   "genre": "Football",
+   "episode": "Philadelphia Eagles vs Houston Texans",
+   "synopsis": "Live from Lincoln Financial Field in Philadelphia. Start time: 12pm AEDT."
+  },
+  {
+   "title": "Alinta Energy Christmas Pageant 2026",
+   "start": "2026-12-25 15:30:00",
+   "end": "2026-12-25 16:30:00",
+   "rating": "PG",
+   "genre": "Special",
+   "episode": "",
+   "synopsis": "Dazzling floats, performers and festive cheer fill Perth's streets before Santa closes the parade."
+  },
+  {
+   "title": "Christmas with the Salvos",
+   "start": "2026-12-25 16:30:00",
+   "end": "2026-12-25 17:00:00",
+   "rating": "PG",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "Join Katie Brown, Samantha Jade, Will Mataka and Nathan Stafford as they team up with The Salvation Army on Queensland's Sunshine Coast, bringing hope, help and Christmas joy to local families."
+  },
+  {
+   "title": "The Chase Australia",
+   "start": "2026-12-25 17:00:00",
+   "end": "2026-12-25 18:00:00",
+   "rating": "G",
+   "genre": "Game show",
+   "episode": "",
+   "synopsis": "Four strangers come together to work both individually and as a team to build as big a cash pot as they can. Standing in their way is the Chaser, one of the world's top trivia brains."
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-25 18:00:00",
+   "end": "2026-12-25 19:00:00",
+   "rating": "M",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
+  },
+  {
+   "title": "Highway Patrol",
+   "start": "2026-12-25 19:00:00",
+   "end": "2026-12-25 19:30:00",
+   "rating": "PG",
+   "genre": "Documentary",
+   "episode": "What's Your Name?",
+   "synopsis": "Follows the police force who patrol the Australian highways and attend major road accidents, including speed chases and confronting violent drivers."
+  },
+  {
+   "title": "Mrs Brown's Boys",
+   "start": "2026-12-25 19:30:00",
+   "end": "2026-12-25 20:15:00",
+   "rating": "M",
+   "genre": "Holiday",
+   "episode": "Mammy's Bottles",
+   "synopsis": "Dublin matriarch Agnes Brown constantly interferes in the lives of her friends and six children, even joining a counselling session to find out what secrets her family are keeping from her."
+  },
+  {
+   "title": "Love Actually",
+   "start": "2026-12-25 20:15:00",
+   "end": "2026-12-25 23:00:00",
+   "rating": "M",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "Eight very different couples and their love lives intertwine during a hectic month before Christmas in London."
+  },
+  {
+   "title": "Last Christmas",
+   "start": "2026-12-25 23:00:00",
+   "end": "2026-12-26 01:10:00",
+   "rating": "PG",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "Nothing seems to go right for young Kate, a frustrated Londoner who works as an elf in a year-round Christmas shop. But things soon take a turn for the better when she develops a growing attraction to a charming suitor who seems too good to be true."
+  },
+  {
+   "title": "Jamestown",
+   "start": "2026-12-26 01:10:00",
+   "end": "2026-12-26 02:30:00",
+   "rating": "MA 15+",
+   "genre": "Drama",
+   "episode": "",
+   "synopsis": "Jamestown is transfixed when something extraordinary shows up. Silas faces major consequences for attacking Yeardley and Jocelyn weakens Willmus."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-26 02:30:00",
+   "end": "2026-12-26 03:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-26 03:00:00",
+   "end": "2026-12-26 03:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-26 03:30:00",
+   "end": "2026-12-26 04:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Million Dollar Minute",
+   "start": "2026-12-26 04:00:00",
+   "end": "2026-12-26 04:30:00",
+   "rating": "G",
+   "genre": "Game show",
+   "episode": "",
+   "synopsis": "A test of wits and knowledge as three players go head-to-head in battle, to see who can come out on top as the overall winner."
+  },
+  {
+   "title": "Million Dollar Minute",
+   "start": "2026-12-26 04:30:00",
+   "end": "2026-12-26 05:00:00",
+   "rating": "G",
+   "genre": "Game show",
+   "episode": "",
+   "synopsis": "A test of wits and knowledge as three players go head-to-head in battle, to see who can come out on top as the overall winner."
   }
  ]
 }

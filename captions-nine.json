@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-22T12:03:08Z",
+ "updated": "2026-12-22T19:14:28Z",
  "items": [
-  {
-   "id": 3668036,
-   "start": "2026-12-22 16:56:00",
-   "title": "Tipping Point Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3668099,
-   "start": "2026-12-22 17:59:00",
-   "title": "9News",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3668160,
-   "start": "2026-12-22 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3668191,
-   "start": "2026-12-22 19:31:00",
-   "title": "RBT",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3668253,
-   "start": "2026-12-22 20:33:00",
-   "title": "The Michael Jackson Story",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3668368,
-   "start": "2026-12-22 22:28:00",
-   "title": "The Summer I Turned Pretty",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3668427,
    "start": "2026-12-22 23:27:00",
@@ -222,6 +180,167 @@
    "id": 3669868,
    "start": "2026-12-23 23:28:00",
    "title": "Sight Unseen",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3669911,
+   "start": "2026-12-24 00:11:00",
+   "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3669965,
+   "start": "2026-12-24 01:05:00",
+   "title": "Ready Vet Go",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3669999,
+   "start": "2026-12-24 01:39:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3670027,
+   "start": "2026-12-24 02:07:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3670056,
+   "start": "2026-12-24 02:36:00",
+   "title": "Global Shop",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3670084,
+   "start": "2026-12-24 03:04:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3670113,
+   "start": "2026-12-24 03:33:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3670141,
+   "start": "2026-12-24 04:01:00",
+   "title": "Skippy",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3670171,
+   "start": "2026-12-24 04:31:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670200,
+   "start": "2026-12-24 05:00:00",
+   "title": "Today Early News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670229,
+   "start": "2026-12-24 05:29:00",
+   "title": "Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670440,
+   "start": "2026-12-24 09:00:00",
+   "title": "Today Extra Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670590,
+   "start": "2026-12-24 11:30:00",
+   "title": "9News Morning",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670620,
+   "start": "2026-12-24 12:00:00",
+   "title": "Designing Christmas with You",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670738,
+   "start": "2026-12-24 13:58:00",
+   "title": "Pointless",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670799,
+   "start": "2026-12-24 14:59:00",
+   "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670860,
+   "start": "2026-12-24 16:00:00",
+   "title": "9News Afternoon",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670916,
+   "start": "2026-12-24 16:56:00",
+   "title": "Tipping Point Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3670979,
+   "start": "2026-12-24 17:59:00",
+   "title": "9News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3671040,
+   "start": "2026-12-24 19:00:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3671070,
+   "start": "2026-12-24 19:30:00",
+   "title": "Christmas With Delta",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3671100,
+   "start": "2026-12-24 20:00:00",
+   "title": "Carols By Candlelight",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3671301,
+   "start": "2026-12-24 23:21:00",
+   "title": "It's Beginning to Look a lot like Christmas",
    "captions": true,
    "widescreen": true
   }
