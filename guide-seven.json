@@ -1,168 +1,6 @@
 {
- "updated": "2026-12-22T19:14:30Z",
+ "updated": "2026-12-23T13:02:05Z",
  "items": [
-  {
-   "title": "NBC Today",
-   "start": "2026-12-22 04:00:00",
-   "end": "2026-12-22 05:00:00",
-   "rating": "G",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
-  },
-  {
-   "title": "Sunrise 5AM News",
-   "start": "2026-12-22 05:00:00",
-   "end": "2026-12-22 05:30:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
-  },
-  {
-   "title": "Sunrise",
-   "start": "2026-12-22 05:30:00",
-   "end": "2026-12-22 09:00:00",
-   "rating": "",
-   "genre": "Newsmagazine",
-   "episode": "",
-   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
-  },
-  {
-   "title": "The Morning Show",
-   "start": "2026-12-22 09:00:00",
-   "end": "2026-12-22 12:00:00",
-   "rating": "PG",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "Kylie Gillies and Larry Emdur present infotainment, celebrity interviews and live music performances. They cover segments ranging from health and fitness, to celebrity gossip, cooking and fashion."
-  },
-  {
-   "title": "NFL",
-   "start": "2026-12-22 12:00:00",
-   "end": "2026-12-22 15:30:00",
-   "rating": "",
-   "genre": "Football",
-   "episode": "Kansas City Chiefs vs New England Patriots",
-   "synopsis": "Live from Arrowhead Stadium in Kansas City, MO. Start time: 12pm AEDT."
-  },
-  {
-   "title": "Border Security: International",
-   "start": "2026-12-22 15:30:00",
-   "end": "2026-12-22 16:00:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "In Boston, CPB stick their necks out to ask about a bottle of ostrich oil; in Detroit, a Canadian law student must explain why her car smells like marijuana."
-  },
-  {
-   "title": "Seven News at 4",
-   "start": "2026-12-22 16:00:00",
-   "end": "2026-12-22 17:00:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "The Chase Australia",
-   "start": "2026-12-22 17:00:00",
-   "end": "2026-12-22 18:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Four strangers come together to work both individually and as a team to build as big a cash pot as they can. Standing in their way is the Chaser, one of the world's top trivia brains."
-  },
-  {
-   "title": "Seven News",
-   "start": "2026-12-22 18:00:00",
-   "end": "2026-12-22 19:00:00",
-   "rating": "M",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "Big Bash League",
-   "start": "2026-12-22 19:00:00",
-   "end": "2026-12-22 22:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Sydney Sixers vs Melbourne Renegades",
-   "synopsis": "Live from the SCG. Start time: 7:15pm AEDT."
-  },
-  {
-   "title": "Big Bash League Post Match",
-   "start": "2026-12-22 22:30:00",
-   "end": "2026-12-22 23:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel considers the performance of the teams and players, breaking down what it means going forward."
-  },
-  {
-   "title": "The Amazing Race",
-   "start": "2026-12-22 23:00:00",
-   "end": "2026-12-23 00:30:00",
-   "rating": "PG",
-   "genre": "Action",
-   "episode": "Trust Yourself, Trust Your Confidence",
-   "synopsis": "The final three teams race across the island of Oahu, take a thrilling jump from a helicopter; one team is crowned the winner."
-  },
-  {
-   "title": "It's Always Sunny in Philadelphia",
-   "start": "2026-12-23 00:30:00",
-   "end": "2026-12-23 01:00:00",
-   "rating": "MA 15+",
-   "genre": "Sitcom",
-   "episode": "Frank's Team: A Dark Day for Baseball",
-   "synopsis": "In an effort to clean up their image, Paddy's sponsors a local Little League team. But when The Gang spots softness in their franchise, they impose a radical new culture: win no matter what and do whatever it takes to get ahead."
-  },
-  {
-   "title": "The Path",
-   "start": "2026-12-23 01:00:00",
-   "end": "2026-12-23 02:00:00",
-   "rating": "MA 15+",
-   "genre": "Drama",
-   "episode": "Spiritus Mundi",
-   "synopsis": "The scope of The Movement's misdeeds cause Eddie to become disillusioned about the future of Meyerism; as a new member joins The Movement, it loses one of its oldest members; Mary goes into labour."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-23 02:00:00",
-   "end": "2026-12-23 02:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-23 02:30:00",
-   "end": "2026-12-23 03:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-23 03:00:00",
-   "end": "2026-12-23 03:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-23 03:30:00",
-   "end": "2026-12-23 04:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
   {
    "title": "NBC Today",
    "start": "2026-12-23 04:00:00",
@@ -762,6 +600,177 @@
    "genre": "Game show",
    "episode": "",
    "synopsis": "A test of wits and knowledge as three players go head-to-head in battle, to see who can come out on top as the overall winner."
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-26 05:00:00",
+   "end": "2026-12-26 07:00:00",
+   "rating": "G",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
+  },
+  {
+   "title": "Weekend Sunrise",
+   "start": "2026-12-26 07:00:00",
+   "end": "2026-12-26 09:30:00",
+   "rating": "PG",
+   "genre": "Newsmagazine",
+   "episode": "",
+   "synopsis": "The team discuss the latest news, sport and entertainment each breakfast. They cover important news while also interviewing the biggest celebrities from around the world."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-26 09:30:00",
+   "end": "2026-12-26 10:30:00",
+   "rating": "G",
+   "genre": "Cricket",
+   "episode": "3rd Test, Day 1 Pre Game: Australia vs New Zealand",
+   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-26 10:30:00",
+   "end": "2026-12-26 12:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Lunch Break",
+   "start": "2026-12-26 12:30:00",
+   "end": "2026-12-26 13:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand, 3rd Test Day 1",
+   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-26 13:10:00",
+   "end": "2026-12-26 15:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-26 15:10:00",
+   "end": "2026-12-26 15:30:00",
+   "rating": "G",
+   "genre": "Cricket",
+   "episode": "3rd Test, Day 1: Tea Break - Australia v New Zealand",
+   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-26 15:30:00",
+   "end": "2026-12-26 18:00:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-26 18:00:00",
+   "end": "2026-12-26 19:00:00",
+   "rating": "M",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2026-12-26 19:00:00",
+   "end": "2026-12-26 21:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Sydney Sixers vs Brisbane Heat",
+   "synopsis": "Live from the SCG. Start time: 6:05pm AEDT."
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2026-12-26 21:10:00",
+   "end": "2026-12-27 00:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Perth Scorchers vs Melbourne Stars",
+   "synopsis": "Live from Optus Stadium. Start time: 9:15pm AEDT."
+  },
+  {
+   "title": "Jamestown",
+   "start": "2026-12-27 00:30:00",
+   "end": "2026-12-27 01:30:00",
+   "rating": "MA 15+",
+   "genre": "Drama",
+   "episode": "",
+   "synopsis": "Disaster looms for Pedro and Maria, and Silas is tested by Chacrow's move to Jamestown. Jocelyn goes all out to get the truth from Willmus."
+  },
+  {
+   "title": "Harry's Practice",
+   "start": "2026-12-27 01:30:00",
+   "end": "2026-12-27 02:00:00",
+   "rating": "G",
+   "genre": "Animals",
+   "episode": "",
+   "synopsis": "Harry helps a turtle with a broken shell, Katrina puts a group of obese pets through a boot camp, and Harry visits a dog with a case of vertigo."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-27 02:00:00",
+   "end": "2026-12-27 02:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-27 02:30:00",
+   "end": "2026-12-27 03:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-27 03:00:00",
+   "end": "2026-12-27 03:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-27 03:30:00",
+   "end": "2026-12-27 04:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Get Clever",
+   "start": "2026-12-27 04:00:00",
+   "end": "2026-12-27 04:30:00",
+   "rating": "G",
+   "genre": "Science",
+   "episode": "",
+   "synopsis": "The guys conduct a taste test experiment and make their own chocolate caviar; a chef reveals his wacky ice cream recipes."
+  },
+  {
+   "title": "Get Clever",
+   "start": "2026-12-27 04:30:00",
+   "end": "2026-12-27 05:00:00",
+   "rating": "G",
+   "genre": "Science",
+   "episode": "",
+   "synopsis": "Experiments include building a billy cart from scratch, deep diving with sharks, and finding the perfect egg."
   }
  ]
 }
