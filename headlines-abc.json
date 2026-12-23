@@ -1,9 +1,21 @@
 {
- "updated": "2026-12-23T19:33:32Z",
+ "updated": "2026-12-23T23:51:38Z",
  "items": [
   {
+   "title": "Thousands injured in NSW road crashes each year face years of pain",
+   "summary": "Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.",
+   "link": "https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434",
+   "kind": "news"
+  },
+  {
+   "title": "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
+   "summary": "Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.",
+   "link": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052",
+   "kind": "news"
+  },
+  {
    "title": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
-   "summary": "Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.",
+   "summary": "Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.",
    "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
    "kind": "news"
   },
@@ -11,12 +23,6 @@
    "title": "As youth detention surges, hundreds spending Christmas behind bars",
    "summary": "As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.",
    "link": "https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272",
-   "kind": "news"
-  },
-  {
-   "title": "Renters' personal information at risk of being hackers' paradise",
-   "summary": "Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.",
-   "link": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
    "kind": "news"
   },
   {
@@ -39,7 +45,7 @@
   },
   {
    "title": "Pilot's body found after plane crash",
-   "summary": "Rescuers hopes for a miracle have been dashed after the man in his 50s was found dead at the crash site.",
+   "summary": "Rescuers' hopes for a miracle have been dashed after the man in his 50s was found dead at the crash site.",
    "link": "https://www.abc.net.au/news/2026-12-23/search-resumes-for-missing-plane/107530826",
    "kind": "news"
   },
@@ -68,10 +74,28 @@
    "kind": "news"
   },
   {
-   "title": "Decline in youth crime in NSW prompts rebuke of media coverage, politicians",
-   "summary": "A report following a year-long inquiry concluded that the tightening of bail laws after a spate of youth crime in regional NSW had no impact in reducing offending.",
-   "link": "https://www.abc.net.au/news/2026-12-23/nsw-youth-crime-in-decline-new-report-finds/107529386",
-   "kind": "news"
+   "title": "Ronaldo penalty helps Postecoglou win another trophy",
+   "summary": "Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.",
+   "link": "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076",
+   "kind": "sport"
+  },
+  {
+   "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
+   "summary": "Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.",
+   "link": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
+   "kind": "sport"
+  },
+  {
+   "title": "Final Aussies knocked out of PDC World Darts Championship",
+   "summary": "There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.",
+   "link": "https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012",
+   "kind": "sport"
+  },
+  {
+   "title": "Star sailor Jackson returns to Sydney to Hobart hunting more success",
+   "summary": "Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.",
+   "link": "https://www.abc.net.au/news/2026-12-24/stacey-jackson-on-palm-beach-xi-for-sydney-hobart-yacht-race/107534004",
+   "kind": "sport"
   },
   {
    "title": "'Horrible' champagne a price worth paying, says rising Aussie kart racer",
@@ -101,30 +125,6 @@
    "title": "Queensland Origin forward signs with Cowboys after release from Dolphins",
    "summary": "Queensland State of Origin forward Tom Gilbert has ended his time with the Dolphins effective immediately, returning to the North Queensland Cowboys.",
    "link": "https://www.abc.net.au/news/2026-12-23/tom-gilbert-cowboys-deal-dolphins-release/107531920",
-   "kind": "sport"
-  },
-  {
-   "title": "NBA set for expansion with new Las Vegas team",
-   "summary": "The NBA has agreed to a 31st franchise to be set up in Las Vegas, with a 32nd team possible in Seattle.",
-   "link": "https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076",
-   "kind": "sport"
-  },
-  {
-   "title": "Durant 'heartbroken' after Nike split, reports LeBron James could be next",
-   "summary": "Houston Rockets forward Kevin Durant says he is shocked and heartbroken after Nike terminated their lifetime partnership, ending a relationship spanning nearly two decades.",
-   "link": "https://www.abc.net.au/news/2026-12-23/kevin-durant-heartbroken-after-nike-split-lebron-james/107530716",
-   "kind": "sport"
-  },
-  {
-   "title": "Spanish court upholds Rubiales conviction for non-consensual World Cup kiss",
-   "summary": "Spain's Supreme Court upholds a sexual assault conviction against former Spanish soccer boss Luis Rubiales for his non-consensual kiss of player Jenni Hermoso at the 2023 Women's World Cup in Australia.",
-   "link": "https://www.abc.net.au/news/2026-12-23/luis-rubiales-conviction-upheld-world-cup-kiss-on-jenni-hermoso/107530660",
-   "kind": "sport"
-  },
-  {
-   "title": "Former junior Aussie tennis hopeful cops seven-year doping ban",
-   "summary": "Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport's prosecutors for doping offences.",
-   "link": "https://www.abc.net.au/news/2026-12-23/akira-santillan-handed-seven-year-doping-ban-from-tennis/107530498",
    "kind": "sport"
   }
  ]
