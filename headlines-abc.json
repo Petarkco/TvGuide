@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-23T13:01:49Z",
+ "updated": "2026-12-23T19:33:32Z",
  "items": [
+  {
+   "title": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
+   "summary": "Sashi is one of 20 residents moving into a $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.",
+   "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
+   "kind": "news"
+  },
+  {
+   "title": "As youth detention surges, hundreds spending Christmas behind bars",
+   "summary": "As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.",
+   "link": "https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272",
+   "kind": "news"
+  },
+  {
+   "title": "Renters' personal information at risk of being hackers' paradise",
+   "summary": "Applying for a rental property means providing a host of personal information, everything from financial details to your pet's name, which is risky in the current climate of frequent data breaches.",
+   "link": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
+   "kind": "news"
+  },
   {
    "title": "Wastewater blockage leads to 'unpleasant' smell that woke riverside Sydney residents",
    "summary": "Sydney Water says it has located and remedied the source of an unpleasant stench that has been noticed across several suburbs along the Cooks River in the city's south-west.",
@@ -56,22 +74,10 @@
    "kind": "news"
   },
   {
-   "title": "Antisemitism envoy continues call for review into ABC, SBS after royal commission",
-   "summary": "The special envoy to combat antisemitism, Jillian Segal, shares her views on the royal commission report, labelling the document as \"important and authoritative\".",
-   "link": "https://www.abc.net.au/news/2026-12-23/jillian-segal-defends-antisemitism-royal-commission-report/107529504",
-   "kind": "news"
-  },
-  {
-   "title": "Australians risk disease and death due to cooling costs in extreme heat",
-   "summary": "Heatwaves could cause disease and death this summer as rising electricity costs pressure Australians to ration their air conditioning use, experts warn.",
-   "link": "https://www.abc.net.au/news/2026-12-23/heatwave-electricity-price-summer-health/107512098",
-   "kind": "news"
-  },
-  {
-   "title": "Greenwich not giving up after tribunal quashes Latham vilification decision",
-   "summary": "The legal stoush between an openly gay independent NSW MP and the former NSW leader of One Nation over defamatory tweets has taken another turn.",
-   "link": "https://www.abc.net.au/news/2026-12-22/brk-greenwich-latham-ncat-appeal/107530000",
-   "kind": "news"
+   "title": "'Horrible' champagne a price worth paying, says rising Aussie kart racer",
+   "summary": "Melbourne teenager William Calleja is showing plenty of promise as a motor racer, after winning the FIA European Karting Championship in Sweden.",
+   "link": "https://www.abc.net.au/news/2026-12-24/teenage-kart-racer-australian-william-calleja-in-europe/107455500",
+   "kind": "sport"
   },
   {
    "title": "Renshaw in doubt for Boxing Day after battling through running session",
@@ -119,12 +125,6 @@
    "title": "Former junior Aussie tennis hopeful cops seven-year doping ban",
    "summary": "Akira Santillan, once seen as one of the big young hopes of Australian tennis, has been handed a seven-year ban, the longest suspension ever handed out by the sport's prosecutors for doping offences.",
    "link": "https://www.abc.net.au/news/2026-12-23/akira-santillan-handed-seven-year-doping-ban-from-tennis/107530498",
-   "kind": "sport"
-  },
-  {
-   "title": "Sam Kerr returns 'home' with new Chelsea deal six months after leaving",
-   "summary": "Sam Kerr is to make a sensational return to Chelsea just six months after she left, declaring that rejoining the club where she's still idolised feels like coming \"home\".",
-   "link": "https://www.abc.net.au/news/2026-12-23/sam-kerr-signs-new-deal-with-chelsea/107530436",
    "kind": "sport"
   }
  ]
