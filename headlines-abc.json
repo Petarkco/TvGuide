@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-24T11:58:52Z",
+ "updated": "2026-12-24T18:40:19Z",
  "items": [
+  {
+   "title": "Man killed and daughter rescued after kayak flips on Central Coast",
+   "summary": "A 35-year-old man has died after being caught in difficult weather while kayaking with his daughter on Christmas Eve.",
+   "link": "https://www.abc.net.au/news/2026-12-24/kayaker-found-dead-on-central-coast/107536100",
+   "kind": "news"
+  },
   {
    "title": "Dreams of a white Christmas as snow blankets parts of NSW",
    "summary": "The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.",
@@ -68,10 +74,10 @@
    "kind": "news"
   },
   {
-   "title": "The 'beauty comes out' as an all-abilities orchestra debuts new work",
-   "summary": "The kids, adults, learners and seasoned performers of the Four Winds orchestra come together again to debut a composition written just for them.",
-   "link": "https://www.abc.net.au/news/2026-12-23/four-winds-community-orchestra-reconvenes/107480264",
-   "kind": "news"
+   "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
+   "summary": "Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.",
+   "link": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
+   "kind": "sport"
   },
   {
    "title": "World Cup timeslot too late for young Diamonds fans",
@@ -119,12 +125,6 @@
    "title": "Final Aussies knocked out of PDC World Darts Championship",
    "summary": "There are no Australians left in the PDC World Darts Championship, with Damon Heta and Raymond Smith losing on the final day of action before the Christmas break.",
    "link": "https://www.abc.net.au/news/2026-12-24/damon-heta-raymond-smith-out-pdc-world-darts-championship/107534012",
-   "kind": "sport"
-  },
-  {
-   "title": "Star sailor Jackson returns to Sydney to Hobart hunting more success",
-   "summary": "Australia's reigning female sailor of the year Stacey Jackson is back to contest the bluewater classic on board Mark Richards's Palm Beach XI, after her record-breaking journey around the world.",
-   "link": "https://www.abc.net.au/news/2026-12-24/stacey-jackson-on-palm-beach-xi-for-sydney-hobart-yacht-race/107534004",
    "kind": "sport"
   }
  ]

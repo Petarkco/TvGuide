@@ -1,41 +1,6 @@
 {
- "updated": "2026-12-24T11:58:54Z",
+ "updated": "2026-12-24T18:40:37Z",
  "items": [
-  {
-   "id": 3670916,
-   "start": "2026-12-24 16:56:00",
-   "title": "Tipping Point Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3670979,
-   "start": "2026-12-24 17:59:00",
-   "title": "9News",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3671040,
-   "start": "2026-12-24 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3671070,
-   "start": "2026-12-24 19:30:00",
-   "title": "Christmas With Delta",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3671100,
-   "start": "2026-12-24 20:00:00",
-   "title": "Carols By Candlelight",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3671301,
    "start": "2026-12-24 23:21:00",
@@ -182,6 +147,174 @@
    "title": "The Jazz Singer",
    "captions": true,
    "widescreen": false
+  },
+  {
+   "id": 3672882,
+   "start": "2026-12-26 01:42:00",
+   "title": "Explore TV",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3672894,
+   "start": "2026-12-26 01:54:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3672923,
+   "start": "2026-12-26 02:23:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3672951,
+   "start": "2026-12-26 02:51:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3672980,
+   "start": "2026-12-26 03:20:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3673008,
+   "start": "2026-12-26 03:48:00",
+   "title": "Skippy",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3673039,
+   "start": "2026-12-26 04:19:00",
+   "title": "Explore TV",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673053,
+   "start": "2026-12-26 04:33:00",
+   "title": "Global Shop",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3673082,
+   "start": "2026-12-26 05:02:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3673110,
+   "start": "2026-12-26 05:30:00",
+   "title": "Postcards Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673140,
+   "start": "2026-12-26 06:00:00",
+   "title": "Our State On A Plate",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673171,
+   "start": "2026-12-26 06:31:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673200,
+   "start": "2026-12-26 07:00:00",
+   "title": "Weekend Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673380,
+   "start": "2026-12-26 10:00:00",
+   "title": "Today Extra Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673497,
+   "start": "2026-12-26 11:57:00",
+   "title": "Destination WA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673530,
+   "start": "2026-12-26 12:30:00",
+   "title": "Rolex Sydney Hobart",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673620,
+   "start": "2026-12-26 14:00:00",
+   "title": "My Big Fat Greek Wedding",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673739,
+   "start": "2026-12-26 15:59:00",
+   "title": "Taronga: Who's Who In The Zoo",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673800,
+   "start": "2026-12-26 17:00:00",
+   "title": "9News First at Five",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673828,
+   "start": "2026-12-26 17:28:00",
+   "title": "Find My Country House: Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673859,
+   "start": "2026-12-26 17:59:00",
+   "title": "9News Saturday",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673920,
+   "start": "2026-12-26 19:00:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3673951,
+   "start": "2026-12-26 19:31:00",
+   "title": "Harry Potter And The Goblet Of Fire",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674135,
+   "start": "2026-12-26 22:35:00",
+   "title": "Clash Of The Titans",
+   "captions": true,
+   "widescreen": true
   }
  ]
 }
