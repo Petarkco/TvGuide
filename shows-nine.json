@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:59:34Z",
+ "updated": "2026-12-25T03:15:22Z",
  "items": [
   {
    "title": "#textmewhenyougethome",
@@ -279,7 +279,7 @@
   },
   {
    "title": "A Remarkable Place To Die",
-   "image": "https://imageresizer.static9.net.au/G00XkyUGX1Z2gUW2YabXTnhP5Lk=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F806999%2Faremarkableplacetodie_s2_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/MG3jnGd5trVvym9guOxXQIlBdEI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814231%2F14.png"
   },
   {
    "title": "A Rose for Christmas",
@@ -610,10 +610,6 @@
    "image": "https://imageresizer.static9.net.au/v2eTnFlWTw95ANU4z6MXyyWDKMM=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2023%2F09%2F534641%2Fbarbieatouchofmagic_s1_9now_standardcard.jpg"
   },
   {
-   "title": "Barbie: It Takes Two",
-   "image": "https://imageresizer.static9.net.au/tVMumsfQl-yaiHTYJOdAo5CLiYg=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2022%2F03%2F414674%2Fbarbie_ittakestwo_ctv_standardcard.jpg"
-  },
-  {
    "title": "Bargain Block",
    "image": "https://imageresizer.static9.net.au/lLSx82EHjve5abqXRntuXNTF-iY=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F07%2F784422%2Fbargainblock_s4_9now_standardcard.png"
   },
@@ -842,6 +838,10 @@
    "image": "https://imageresizer.static9.net.au/pcOg2__XFYpOWAxSqR3OwAe2szM=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F08%2F789150%2Fbutchersofthebayou_9now_standardcard.png"
   },
   {
+   "title": "CMA Country Christmas",
+   "image": "https://imageresizer.static9.net.au/ptu0HQLexq-2u0eENksiH6K2fKM=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814110%2Fcmacountrychristmas_9now_standardcard.png"
+  },
+  {
    "title": "Cabin In The Woods",
    "image": "https://imageresizer.static9.net.au/JZoiDyMDOKLqMyukRQl_mSzkAoc=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F01%2F748359%2Fcabininthewoods_s1_9now_standardcard.png"
   },
@@ -859,7 +859,7 @@
   },
   {
    "title": "Carols in the Domain",
-   "image": "https://imageresizer.static9.net.au/_Q1bEp1RIyreVzYLySWy77smXNA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F811594%2Fcarols_domain26_nextgen_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/_B1yz3Q3AOC5mvDxJDTauz74Hr4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814235%2F3.png"
   },
   {
    "title": "Casey Anthony's Parents: The Lie Detector Test",
@@ -939,7 +939,7 @@
   },
   {
    "title": "Christmas on 9Now",
-   "image": "https://imageresizer.static9.net.au/D5FrUO6LQOdQt0yBWZQvoGo4VBw=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F806909%2Fchristmason9now_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/tvlWP4wFaMhld2bd34NBCUWiNOM=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814236%2F4.png"
   },
   {
    "title": "Christmas on the Alpaca Farm",
@@ -1591,7 +1591,7 @@
   },
   {
    "title": "Friends",
-   "image": "https://imageresizer.static9.net.au/GO80DSlKtxJpp4xQgChHy2SM1Gw=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F802415%2Fstandardcard.png"
+   "image": "https://imageresizer.static9.net.au/13OH4k6TLn6C_QSNa2t1NGbTa8U=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814224%2F9.png"
   },
   {
    "title": "From Italy with Love",
@@ -1643,7 +1643,7 @@
   },
   {
    "title": "Ghost Whisperer",
-   "image": "https://imageresizer.static9.net.au/wyoj_OCzA192xJOGPJjMnMWgTGk=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F804143%2Fstandardcard.png"
+   "image": "https://imageresizer.static9.net.au/bY6rxc7BmqdBgVwmP_mH_4vyxOg=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814240%2F16.png"
   },
   {
    "title": "Ghosts Of Devil's Perch",
@@ -1908,6 +1908,10 @@
   {
    "title": "How Playboy Changed The World",
    "image": "https://imageresizer.static9.net.au/4P7zepXTSHMbbYy_K898vGQI4Q0=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F09%2F795874%2Fhowplayboychangedtheworld_s1_9now_standardcard.png"
+  },
+  {
+   "title": "How We Celebrate",
+   "image": "https://imageresizer.static9.net.au/DuE-zh_gPLSjaZIf7fi3siZUtwI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F04%2F764362%2Fhowwecelebrate_9now_standardcard.png"
   },
   {
    "title": "How the World Made America",
@@ -2203,7 +2207,7 @@
   },
   {
    "title": "LEGO Friends: The Next Chapter",
-   "image": "https://imageresizer.static9.net.au/AuqKqAXJG978gS_a52ngoKpdf10=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F811093%2Flegofriendsthenextchapter_s7_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/L2vMoVBNZY-uVgQKukSPrWJUbmg=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F01%2F659247%2Flegofriendsthenextchapter_s1_9now_standardcard.jpg"
   },
   {
    "title": "Labor of Lies",
@@ -2826,10 +2830,6 @@
    "image": "https://imageresizer.static9.net.au/XAcEyeTTJhNd4Iuj6Ni3OwsU6ps=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F779046%2Fojguiltyinvegas_9now_standardcard.png"
   },
   {
-   "title": "Ocean's 8",
-   "image": "https://imageresizer.static9.net.au/O6KcNVCsnClfhMpIaUy9zEK1eyo=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F08%2F791264%2Fstandardcard.png"
-  },
-  {
    "title": "Olivia Attwood's Bad Boyfriends",
    "image": "https://imageresizer.static9.net.au/ObjXnkZxK1wW5PxUsbL8mFPyVU0=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F07%2F782735%2Fstandardcard.png"
   },
@@ -3059,7 +3059,7 @@
   },
   {
    "title": "Private Practice",
-   "image": "https://imageresizer.static9.net.au/Dfz6acjQzQF8RmZmAAz4J3MGm_U=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F809715%2Fprivatepractice_s6_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/EVhGIFiw7XGNcJ6xPnlLFJL_T8w=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814239%2F13.png"
   },
   {
    "title": "Prodigal Son",
@@ -3104,6 +3104,10 @@
   {
    "title": "RPA",
    "image": "https://imageresizer.static9.net.au/gZ2t7ERhQSWqmz9OpF9hffFWDq8=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F10%2F636113%2Frpa_s20_9now_nextgenstandardcard.png"
+  },
+  {
+   "title": "Random Acts Of Christmas",
+   "image": "https://imageresizer.static9.net.au/4io3TFD59xEQTTus6eHdzQT3QKA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2023%2F10%2F542795%2Frandomactsofchristmas_9now_standardcard.png"
   },
   {
    "title": "Ravenswood",
@@ -3275,7 +3279,7 @@
   },
   {
    "title": "Seinfeld",
-   "image": "https://imageresizer.static9.net.au/J5JQcgBijXkTD8A083q041eFfug=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F804566%2Fstream-every-episode.png"
+   "image": "https://imageresizer.static9.net.au/51T7sTH8dAVlyd_REZxa_x27FRk=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814237%2F10.png"
   },
   {
    "title": "Seinfeld 24/7",
@@ -3439,7 +3443,7 @@
   },
   {
    "title": "Sullivan's Crossing",
-   "image": "https://imageresizer.static9.net.au/AfBgv45byETM0chnfZbFOhA8T7o=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F802586%2Fstandardcard.png"
+   "image": "https://imageresizer.static9.net.au/kqjWfZlcpUWJma8P0h8VIwsoa94=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814223%2F7.png"
   },
   {
    "title": "Super Rugby Pacific",
@@ -3575,7 +3579,7 @@
   },
   {
    "title": "The Big Bang Theory",
-   "image": "https://imageresizer.static9.net.au/lAXCf-9CHJoefWDvJ86-3o9_0P4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F808050%2Fthebigbangtheory_s3_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/ScyDnEd8KnkHckFDXm-b82uTQwA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814226%2F11.png"
   },
   {
    "title": "The Black Widower: The Six Wives of Thomas Randolph",
@@ -3907,7 +3911,7 @@
   },
   {
    "title": "The OC",
-   "image": "https://imageresizer.static9.net.au/zSi9jmjJIKS0kva9jzxtPcaE50U=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F07%2F786498%2Fstandardcard.png"
+   "image": "https://imageresizer.static9.net.au/N3PZmarWLPYX7gKi6kdfl7ek0Yk=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814232%2F15.png"
   },
   {
    "title": "The Organist",
@@ -3995,7 +3999,7 @@
   },
   {
    "title": "The Summer I Turned Pretty",
-   "image": "https://imageresizer.static9.net.au/Im-G5W3uKpp5oId75N0XJMKU2MQ=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F810007%2Fthesummeriturnedpretty_liau_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/mi2oGafGHsL2jOAtBD6Otrm1img=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814222%2F6.png"
   },
   {
    "title": "The Summit",
@@ -4035,7 +4039,7 @@
   },
   {
    "title": "The Truth About the Harry Quebert Affair",
-   "image": "https://imageresizer.static9.net.au/t7C_hvmgjGiO-3HS0K5vfIpnA2A=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F10%2F804060%2Fthetruthabouttheharryquebertaffair_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/ez4ywEdBEIJnXuPIy8pe1jgKevM=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814229%2F12.png"
   },
   {
    "title": "The Truth About the Skinny Jab",
