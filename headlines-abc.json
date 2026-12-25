@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-25T10:51:26Z",
+ "updated": "2026-12-25T22:10:28Z",
  "items": [
+  {
+   "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
+   "summary": "More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.",
+   "link": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
+   "kind": "news"
+  },
+  {
+   "title": "Drag queen's circus skills and Australian roots shine on global stage",
+   "summary": "Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.",
+   "link": "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378",
+   "kind": "news"
+  },
+  {
+   "title": "The Sydney Hobart Yacht Race explained",
+   "summary": "New to the Sydney Hobart Yacht Race? Here's your guide to the boats, the rules, the risks and what makes this Boxing Day tradition so special.",
+   "link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-yacht-race-2026-explainer-all-you-need-to-know/107506538",
+   "kind": "news"
+  },
+  {
+   "title": "Rare rainforest restored thanks to half a century of pulling weeds",
+   "summary": "Retired lawyer Kieran Tapsell has spent 54 years tending to the critically endangered littoral rainforest on Stanwell Park's central headland in the NSW Illawarra region.",
+   "link": "https://www.abc.net.au/news/2026-12-26/rare-littoral-rainforest-restored-at-stanwell-park/106812742",
+   "kind": "news"
+  },
   {
    "title": "Power outages, flood rescues in wild Chistmas Day weather for NSW",
    "summary": "Weather warnings for damaging winds, heavy rainfall and hazardous surf are current for the Mid North Coast, the Hunter, Sydney, the Illawarra and South Coast regions.",
@@ -38,28 +62,16 @@
    "kind": "news"
   },
   {
-   "title": "Thousands injured in NSW road crashes each year face years of pain",
-   "summary": "Tim Short survived a road crash that happened on his way home from work. Sixteen years later, he still remembers it every day.",
-   "link": "https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434",
-   "kind": "news"
+   "title": "Late slip on advertising stickers costs Kings on Christmas Day",
+   "summary": "Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.",
+   "link": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
+   "kind": "sport"
   },
   {
-   "title": "Sydney faces its coldest Christmas Day in years as Perth enjoys sunshine",
-   "summary": "Hazardous surf conditions will threaten Christmas Day beach celebrations along the NSW coast, while Perth is set to be Australia's hottest capital city. Here's your capital city forecast for Christmas.",
-   "link": "https://www.abc.net.au/news/2026-12-24/christmas-day-weather-sydney-melbourne-brisbane-perth-mixed/107532052",
-   "kind": "news"
-  },
-  {
-   "title": "'Beautiful' Christmas gift for tenants on Sydney social housing wait list",
-   "summary": "Sashi is one of 20 residents moving into an $8.5 million social housing complex managed by Homes NSW and built specifically for seniors.",
-   "link": "https://www.abc.net.au/news/2026-12-24/nsw-social-housing-complex-opens-to-tenants-for-christmas/107529096",
-   "kind": "news"
-  },
-  {
-   "title": "As youth detention surges, hundreds spending Christmas behind bars",
-   "summary": "As numbers of young people behind bars — the majority unsentenced — soar across Australia, many face a difficult holiday season separated from loved ones.",
-   "link": "https://www.abc.net.au/news/2026-12-24/children-held-on-remand-in-youth-detention-over-christmas/107502272",
-   "kind": "news"
+   "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+   "summary": "Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.",
+   "link": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+   "kind": "sport"
   },
   {
    "title": "Cummins and Hazlewood return for Boxing Day Test",
@@ -101,18 +113,6 @@
    "title": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage",
    "summary": "Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.",
    "link": "https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514",
-   "kind": "sport"
-  },
-  {
-   "title": "Ronaldo penalty helps Postecoglou win another trophy",
-   "summary": "Australian manager Ange Postecoglou wins his first trophy in Saudi Arabia as Al Nassr claims the Saudi Super Cup.",
-   "link": "https://www.abc.net.au/news/2026-12-24/cristiano-ronaldo-scores-in-saudi-super-cup/107534076",
-   "kind": "sport"
-  },
-  {
-   "title": "Steve Smith signs deal worth reported $1.1m in Pakistan Super League",
-   "summary": "Pakistan Super League franchise Multan Sultans have announced the retention of Australian batter Steve Smith, making him their third direct signing ahead of the 2027 season.",
-   "link": "https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042",
    "kind": "sport"
   }
  ]
