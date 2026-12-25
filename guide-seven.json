@@ -1,228 +1,6 @@
 {
- "updated": "2026-12-24T18:40:39Z",
+ "updated": "2026-12-25T17:28:41Z",
  "items": [
-  {
-   "title": "NBC Today",
-   "start": "2026-12-24 04:00:00",
-   "end": "2026-12-24 05:00:00",
-   "rating": "G",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
-  },
-  {
-   "title": "Sunrise 5AM News",
-   "start": "2026-12-24 05:00:00",
-   "end": "2026-12-24 05:30:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
-  },
-  {
-   "title": "Sunrise",
-   "start": "2026-12-24 05:30:00",
-   "end": "2026-12-24 09:00:00",
-   "rating": "",
-   "genre": "Newsmagazine",
-   "episode": "",
-   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
-  },
-  {
-   "title": "The Morning Show",
-   "start": "2026-12-24 09:00:00",
-   "end": "2026-12-24 12:00:00",
-   "rating": "PG",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "Kylie Gillies and Larry Emdur present infotainment, celebrity interviews and live music performances. They cover segments ranging from health and fitness, to celebrity gossip, cooking and fashion."
-  },
-  {
-   "title": "Blankety Blank",
-   "start": "2026-12-24 12:00:00",
-   "end": "2026-12-24 12:50:00",
-   "rating": "PG",
-   "genre": "Holiday",
-   "episode": "",
-   "synopsis": "Daniel Mays, Charlotte Church, Jack Dee, Alex Brooker, Motsi Mabuse and Stephanie Beacham help win some brilliant prizes for lucky contestants."
-  },
-  {
-   "title": "Blankety Blank",
-   "start": "2026-12-24 12:50:00",
-   "end": "2026-12-24 13:40:00",
-   "rating": "PG",
-   "genre": "Holiday",
-   "episode": "",
-   "synopsis": "Daniel Mays, Charlotte Church, Jack Dee, Alex Brooker, Motsi Mabuse and Stephanie Beacham help win some brilliant prizes for lucky contestants."
-  },
-  {
-   "title": "Motorbike Cops",
-   "start": "2026-12-24 13:40:00",
-   "end": "2026-12-24 14:00:00",
-   "rating": "PG",
-   "genre": "Reality",
-   "episode": "",
-   "synopsis": "Paul and Mark attempt to catch two guys going full-throttle on their bikes. A driver in his brand-new R1 gets pulled over."
-  },
-  {
-   "title": "Bridge of Lies",
-   "start": "2026-12-24 14:00:00",
-   "end": "2026-12-24 15:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Contestants navigate a treacherous quiz, crossing the Bridge by identifying truths among lies, risking total loss with each misstep."
-  },
-  {
-   "title": "The Chase",
-   "start": "2026-12-24 15:00:00",
-   "end": "2026-12-24 16:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Four strangers work as a team to answer general knowledge questions. They must defeat The Chaser, a ruthless quiz genius, in order to win money."
-  },
-  {
-   "title": "Seven News at 4",
-   "start": "2026-12-24 16:00:00",
-   "end": "2026-12-24 17:00:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "The Chase Australia",
-   "start": "2026-12-24 17:00:00",
-   "end": "2026-12-24 18:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Four strangers come together to work both individually and as a team to build as big a cash pot as they can. Standing in their way is the Chaser, one of the world's top trivia brains."
-  },
-  {
-   "title": "Seven News",
-   "start": "2026-12-24 18:00:00",
-   "end": "2026-12-24 19:00:00",
-   "rating": "M",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "Highway Patrol",
-   "start": "2026-12-24 19:00:00",
-   "end": "2026-12-24 19:30:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "Not Red For Me",
-   "synopsis": "Follows the police force who patrol the Australian highways and attend major road accidents, including speed chases and confronting violent drivers."
-  },
-  {
-   "title": "The 1% Club",
-   "start": "2026-12-24 19:30:00",
-   "end": "2026-12-24 20:30:00",
-   "rating": "PG",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "One hundred contestants try to answer a question, based on common sense and logic, that only one percent of the country can get right in hopes of winning up to £100,000."
-  },
-  {
-   "title": "The Holiday",
-   "start": "2026-12-24 20:30:00",
-   "end": "2026-12-24 23:25:00",
-   "rating": "M",
-   "genre": "Holiday",
-   "episode": "",
-   "synopsis": "Dumped and depressed, English rose Iris agrees to swap homes with similarly unlucky in love Californian Amanda for a much-needed break.",
-   "movie": true,
-   "link": "/movies/the-holiday-9584780",
-   "starring": [
-    "Cameron Diaz",
-    "Kate Winslet"
-   ]
-  },
-  {
-   "title": "Border Patrol",
-   "start": "2026-12-24 23:25:00",
-   "end": "2026-12-25 00:00:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "Immigration officials speak to a traveller suspected of planning more than just a holiday, and things get tense at customs when officers uncover drug smuggling."
-  },
-  {
-   "title": "Action",
-   "start": "2026-12-25 00:00:00",
-   "end": "2026-12-25 01:00:00",
-   "rating": "M",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "Tensions skyrocket for JoJo as he's tasked with amping up the adrenaline in a movie stunt showdown; Cha's world takes an unexpected turn as urgent news from home forces a sudden exit; David gears up for a career-redefining project."
-  },
-  {
-   "title": "Emergency Call",
-   "start": "2026-12-25 01:00:00",
-   "end": "2026-12-25 01:30:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "Antoinette begins her shift at ESTA 000's ambulance call centre with a call from a woman who claims her husband has collapsed on their front lawn and is unresponsive."
-  },
-  {
-   "title": "Harry's Practice",
-   "start": "2026-12-25 01:30:00",
-   "end": "2026-12-25 02:00:00",
-   "rating": "G",
-   "genre": "Animals",
-   "episode": "",
-   "synopsis": "Harry meets a baby crocodile who has been in a fight; Katrina busts some common myths about feline pets; a tiny dog likes to pick fights with trucks."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-25 02:00:00",
-   "end": "2026-12-25 02:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-25 02:30:00",
-   "end": "2026-12-25 03:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-25 03:00:00",
-   "end": "2026-12-25 03:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-25 03:30:00",
-   "end": "2026-12-25 04:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Larry the WonderPup",
-   "start": "2026-12-25 04:00:00",
-   "end": "2026-12-25 04:30:00",
-   "rating": "G",
-   "genre": "Children",
-   "episode": "",
-   "synopsis": "Larry tries to train his owners to do what he wants, developing his mind control abilities, but his powers are not as effective as he would like."
-  },
   {
    "title": "Larry the WonderPup",
    "start": "2026-12-25 04:30:00",
@@ -767,6 +545,186 @@
    "title": "NBC Today",
    "start": "2026-12-28 04:00:00",
    "end": "2026-12-28 05:00:00",
+   "rating": "G",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
+  },
+  {
+   "title": "Sunrise 5AM News",
+   "start": "2026-12-28 05:00:00",
+   "end": "2026-12-28 05:30:00",
+   "rating": "",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
+  },
+  {
+   "title": "Sunrise",
+   "start": "2026-12-28 05:30:00",
+   "end": "2026-12-28 09:30:00",
+   "rating": "",
+   "genre": "Newsmagazine",
+   "episode": "",
+   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-28 09:30:00",
+   "end": "2026-12-28 10:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-28 10:30:00",
+   "end": "2026-12-28 12:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Lunch Break",
+   "start": "2026-12-28 12:30:00",
+   "end": "2026-12-28 13:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand, 3rd Test Day 3",
+   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-28 13:10:00",
+   "end": "2026-12-28 15:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-28 15:10:00",
+   "end": "2026-12-28 15:30:00",
+   "rating": "G",
+   "genre": "Cricket",
+   "episode": "3rd Test, Day 3: Tea Break - Australia v New Zealand",
+   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2026-12-28 15:30:00",
+   "end": "2026-12-28 18:00:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Seven News",
+   "start": "2026-12-28 18:00:00",
+   "end": "2026-12-28 19:00:00",
+   "rating": "M",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2026-12-28 19:00:00",
+   "end": "2026-12-28 22:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Brisbane Heat vs Adelaide Strikers",
+   "synopsis": "From Brisbane Cricket Ground in Brisbane, Queensland, Australia."
+  },
+  {
+   "title": "Big Bash League Post Match",
+   "start": "2026-12-28 22:30:00",
+   "end": "2026-12-28 23:00:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "",
+   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel consider the performance of the teams and players, breaking down what it means going forward."
+  },
+  {
+   "title": "Family Guy",
+   "start": "2026-12-28 23:00:00",
+   "end": "2026-12-28 23:30:00",
+   "rating": "M",
+   "genre": "Animated",
+   "episode": "A Few More Ways to Die in the West",
+   "synopsis": "In this Griffin family spoof of the Old West, Peter, known as Quiet Burp, and his gang of outlaws agree to escort a wealthy businessman on a train journey."
+  },
+  {
+   "title": "American Dad!",
+   "start": "2026-12-28 23:30:00",
+   "end": "2026-12-29 00:00:00",
+   "rating": "M",
+   "genre": "Animated",
+   "episode": "Dumbston Checks In",
+   "synopsis": "Steve and Principal Lewis team up to save the school while Stan seeks out a decent meal."
+  },
+  {
+   "title": "Transplant",
+   "start": "2026-12-29 00:00:00",
+   "end": "2026-12-29 01:00:00",
+   "rating": "MA 15+",
+   "genre": "Medical",
+   "episode": "Locked",
+   "synopsis": "As shake-ups force major turmoil at the hospital, Bash and Amira take a trip."
+  },
+  {
+   "title": "Transplant",
+   "start": "2026-12-29 01:00:00",
+   "end": "2026-12-29 02:00:00",
+   "rating": "MA 15+",
+   "genre": "Medical",
+   "episode": "Saviours",
+   "synopsis": "On his way to work, Bash rescues a man who is exhibiting pretty hostile behaviour. He also receives some unexpected news that could have a major impact on his future."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-29 02:00:00",
+   "end": "2026-12-29 02:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-29 02:30:00",
+   "end": "2026-12-29 03:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-29 03:00:00",
+   "end": "2026-12-29 03:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2026-12-29 03:30:00",
+   "end": "2026-12-29 04:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "NBC Today",
+   "start": "2026-12-29 04:00:00",
+   "end": "2026-12-29 05:00:00",
    "rating": "G",
    "genre": "Talk",
    "episode": "",

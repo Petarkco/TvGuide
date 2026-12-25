@@ -1,48 +1,6 @@
 {
- "updated": "2026-12-25T10:51:28Z",
+ "updated": "2026-12-25T17:28:37Z",
  "items": [
-  {
-   "id": 3672217,
-   "start": "2026-12-25 14:37:00",
-   "title": "Carols By Candlelight",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3672419,
-   "start": "2026-12-25 17:59:00",
-   "title": "9News",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3672480,
-   "start": "2026-12-25 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3672510,
-   "start": "2026-12-25 19:30:00",
-   "title": "NBL",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3672630,
-   "start": "2026-12-25 21:30:00",
-   "title": "National Lampoon's Christmas Vacation",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3672753,
-   "start": "2026-12-25 23:33:00",
-   "title": "The King's Christmas Message",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3672763,
    "start": "2026-12-25 23:43:00",
@@ -215,6 +173,209 @@
    "id": 3674135,
    "start": "2026-12-26 22:35:00",
    "title": "Clash Of The Titans",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674242,
+   "start": "2026-12-27 00:22:00",
+   "title": "Pretty Hard Cases",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674299,
+   "start": "2026-12-27 01:19:00",
+   "title": "Journey To The Northern Territory",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674351,
+   "start": "2026-12-27 02:11:00",
+   "title": "The Incredible Journey",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3674379,
+   "start": "2026-12-27 02:39:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3674408,
+   "start": "2026-12-27 03:08:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3674436,
+   "start": "2026-12-27 03:36:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3674465,
+   "start": "2026-12-27 04:05:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3674493,
+   "start": "2026-12-27 04:33:00",
+   "title": "Global Shop",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3674522,
+   "start": "2026-12-27 05:02:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3674550,
+   "start": "2026-12-27 05:30:00",
+   "title": "Helping Hands",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674580,
+   "start": "2026-12-27 06:00:00",
+   "title": "Hello SA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674609,
+   "start": "2026-12-27 06:29:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674640,
+   "start": "2026-12-27 07:00:00",
+   "title": "Weekend Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674820,
+   "start": "2026-12-27 10:00:00",
+   "title": "Cross Court",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674850,
+   "start": "2026-12-27 10:30:00",
+   "title": "Fishing Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674879,
+   "start": "2026-12-27 10:59:00",
+   "title": "Golfbarons",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674910,
+   "start": "2026-12-27 11:30:00",
+   "title": "Next Stop",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674943,
+   "start": "2026-12-27 12:03:00",
+   "title": "How We Celebrate",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675001,
+   "start": "2026-12-27 13:01:00",
+   "title": "For the Love of Pets",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675062,
+   "start": "2026-12-27 14:02:00",
+   "title": "Speechless",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675180,
+   "start": "2026-12-27 16:00:00",
+   "title": "Getaway Presents The Arctic",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675240,
+   "start": "2026-12-27 17:00:00",
+   "title": "9News First at Five",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675267,
+   "start": "2026-12-27 17:27:00",
+   "title": "RBT",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675299,
+   "start": "2026-12-27 17:59:00",
+   "title": "9News - Sunday",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675360,
+   "start": "2026-12-27 19:00:00",
+   "title": "60 Minutes",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675420,
+   "start": "2026-12-27 20:00:00",
+   "title": "Events That Changed Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675483,
+   "start": "2026-12-27 21:03:00",
+   "title": "Black Snow",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675554,
+   "start": "2026-12-27 22:14:00",
+   "title": "Black Snow",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675621,
+   "start": "2026-12-27 23:21:00",
+   "title": "Clarice",
    "captions": true,
    "widescreen": true
   }
