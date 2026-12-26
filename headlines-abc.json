@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T19:47:01Z",
+ "updated": "2026-12-26T23:09:02Z",
  "items": [
+  {
+   "title": "My fiancé's plane vanished when I was pregnant. I never stopped loving him",
+   "summary": "Yvonne Pembroke was at one of the happiest points of her life, days after learning she was pregnant, when her fiancé Philip vanished aboard a light plane. She pledged to love him for the rest of her life.",
+   "link": "https://www.abc.net.au/news/2026-12-27/love-story-yvonne-was-pregnant-when-she-lost-her-fiance-philip/107526488",
+   "kind": "news"
+  },
+  {
+   "title": "Shark drone surveillance technology 'refined' as swimmers urged to stay safe",
+   "summary": "There is no evidence of an increase in overall shark numbers, but their behaviour has changed, a marine ecology professor says, as authorities ask beachgoers to take safety precautions.",
+   "link": "https://www.abc.net.au/news/2026-12-27/nsw-shark-attack-water-safety-warning-amid-el-nino-weather/107518628",
+   "kind": "news"
+  },
   {
    "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
    "summary": "With operations cut back to just two days a week, Australia’s largest soft plastics recycler says it could close if the supply of raw material to process did not increase.",
@@ -8,7 +20,7 @@
    "kind": "news"
   },
   {
-   "title": "Sixers fielder left bloodied in 'nasty' BBL match collision",
+   "title": "Fielder taken in ambulance after 'nasty' BBL collision",
    "summary": "Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.",
    "link": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278",
    "kind": "news"
@@ -56,6 +68,30 @@
    "kind": "news"
   },
   {
+   "title": "Live: Smith off to fast start as Australia looks to rebuild on day two",
+   "summary": "Steve Smith and Cameron Green resume for Australia after weather allowed for only 29 overs to be bowled on Boxing Day at the MCG. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
+   "kind": "sport"
+  },
+  {
+   "title": "Sports power couple Mary Fowler and Nathan Cleary announce engagement",
+   "summary": "Fowler has posted a series of photos to her Instagram, with text that says: \"Hi, this is my fiancé.\"",
+   "link": "https://www.abc.net.au/news/2026-12-27/mary-fowler-and-nathan-cleary-announce-engagement/107538716",
+   "kind": "sport"
+  },
+  {
+   "title": "England suffer injury scare as Root goes off on opening day against South Africa",
+   "summary": "An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.",
+   "link": "https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678",
+   "kind": "sport"
+  },
+  {
+   "title": "English import takes screamer to help Stars in Boxing Day BBL upset",
+   "summary": "Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.",
+   "link": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656",
+   "kind": "sport"
+  },
+  {
    "title": "Quick hits: The no ball that never was and an MCG slip 'n' slide",
    "summary": "Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.",
    "link": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
@@ -83,30 +119,6 @@
    "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
    "summary": "The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.",
    "link": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
-   "kind": "sport"
-  },
-  {
-   "title": "Rain plays spoilsport as Australia loses top-order wickets on Boxing Day",
-   "summary": "Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.",
-   "link": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
-   "kind": "sport"
-  },
-  {
-   "title": "Late slip on advertising stickers costs Kings on Christmas Day",
-   "summary": "Sydney coach Brian Goorjian has said he cannot recall a time in his long association with the NBL when on-court advertising stickers have been so problematic.",
-   "link": "https://www.abc.net.au/news/2026-12-26/nbl-advertising-stickers-gaining-unwanted-attention/107537584",
-   "kind": "sport"
-  },
-  {
-   "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
-   "summary": "Clarence Munyai, South Africa's national 200-metre record holder, has died at the age of 28, according to his family.",
-   "link": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
-   "kind": "sport"
-  },
-  {
-   "title": "Cummins and Hazlewood return for Boxing Day Test",
-   "summary": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
-   "link": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
    "kind": "sport"
   }
  ]
