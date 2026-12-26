@@ -1,41 +1,6 @@
 {
- "updated": "2026-12-26T09:00:40Z",
+ "updated": "2026-12-26T15:40:06Z",
  "items": [
-  {
-   "id": 3673800,
-   "start": "2026-12-26 17:00:00",
-   "title": "9News First at Five",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3673828,
-   "start": "2026-12-26 17:28:00",
-   "title": "Find My Country House: Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3673859,
-   "start": "2026-12-26 17:59:00",
-   "title": "9News Saturday",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3673920,
-   "start": "2026-12-26 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3673951,
-   "start": "2026-12-26 19:31:00",
-   "title": "Harry Potter And The Goblet Of Fire",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3674135,
    "start": "2026-12-26 22:35:00",
@@ -117,6 +82,13 @@
    "id": 3674580,
    "start": "2026-12-27 06:00:00",
    "title": "Hello SA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3674604,
+   "start": "2026-12-27 06:24:00",
+   "title": "Explore Moments",
    "captions": true,
    "widescreen": true
   },
@@ -243,6 +215,174 @@
    "id": 3675621,
    "start": "2026-12-27 23:21:00",
    "title": "Clarice",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675665,
+   "start": "2026-12-28 00:05:00",
+   "title": "The Mendez Murders: Erik Tells All",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675721,
+   "start": "2026-12-28 01:01:00",
+   "title": "Golfbarons",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675757,
+   "start": "2026-12-28 01:37:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3675786,
+   "start": "2026-12-28 02:06:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3675814,
+   "start": "2026-12-28 02:34:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3675843,
+   "start": "2026-12-28 03:03:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3675871,
+   "start": "2026-12-28 03:31:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3675900,
+   "start": "2026-12-28 04:00:00",
+   "title": "Skippy",
+   "captions": false,
+   "widescreen": false
+  },
+  {
+   "id": 3675929,
+   "start": "2026-12-28 04:29:00",
+   "title": "Destination WA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675960,
+   "start": "2026-12-28 05:00:00",
+   "title": "Today Early News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3675989,
+   "start": "2026-12-28 05:29:00",
+   "title": "Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676200,
+   "start": "2026-12-28 09:00:00",
+   "title": "Today Extra Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676350,
+   "start": "2026-12-28 11:30:00",
+   "title": "9News Morning",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676380,
+   "start": "2026-12-28 12:00:00",
+   "title": "May The Best Wedding Win",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676498,
+   "start": "2026-12-28 13:58:00",
+   "title": "Pointless",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676558,
+   "start": "2026-12-28 14:58:00",
+   "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676620,
+   "start": "2026-12-28 16:00:00",
+   "title": "9News Afternoon",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676677,
+   "start": "2026-12-28 16:57:00",
+   "title": "Tipping Point Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676739,
+   "start": "2026-12-28 17:59:00",
+   "title": "9News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676800,
+   "start": "2026-12-28 19:00:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676831,
+   "start": "2026-12-28 19:31:00",
+   "title": "Travel Guides",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3676899,
+   "start": "2026-12-28 20:39:00",
+   "title": "Crocodile Dundee",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677014,
+   "start": "2026-12-28 22:34:00",
+   "title": "Here's Hoges",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677069,
+   "start": "2026-12-28 23:29:00",
+   "title": "NBL Overtime",
    "captions": true,
    "widescreen": true
   }
