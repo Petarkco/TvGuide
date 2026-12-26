@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T22:10:28Z",
+ "updated": "2026-12-26T02:27:15Z",
  "items": [
   {
    "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
@@ -11,6 +11,12 @@
    "title": "Drag queen's circus skills and Australian roots shine on global stage",
    "summary": "Web developer by day, drag queen by night, it's a long way from Albury-Wodonga to Berlin for Oliver Smith-Wellnitz.",
    "link": "https://www.abc.net.au/news/2026-12-26/aubrey-wodonga-drag-queen-germany-circus-aubrey-wodonga/107511378",
+   "kind": "news"
+  },
+  {
+   "title": "Late morning surge to Boxing Day sales as retailers look for boost",
+   "summary": "Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.",
+   "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
    "kind": "news"
   },
   {
@@ -56,10 +62,34 @@
    "kind": "news"
   },
   {
-   "title": "Hilarious and horrifying in equal measure, this documentary is a rollercoaster",
-   "summary": "Sassy and sardonic, documentary filmmaker John Wilson's The History of Concrete is one of the year's finest.",
-   "link": "https://www.abc.net.au/news/2026-12-24/john-wilson-interview-concrete/107523926",
-   "kind": "news"
+   "title": "LeBron James faces son on Christmas Day in NBA first",
+   "summary": "LeBron James is welcomed back to LA by Lakers fans, before facing his son Bronny for the first time in an NBA game.",
+   "link": "https://www.abc.net.au/news/2026-12-26/lebron-james-faces-son-on-christmas-day-in-nba-first/107537802",
+   "kind": "sport"
+  },
+  {
+   "title": "Live: Sydney Hobart begins as supermaxis battle out of the harbour",
+   "summary": "Ninety-two yachts, including four Supermaxis chasing line honours, are in Sydney Harbour ready for the start of the 628-nautical-mile Sydney Hobart race. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
+   "kind": "sport"
+  },
+  {
+   "title": "NFL player says family receiving death threats after 'dirty' Christmas act",
+   "summary": "Green Bay Packers linebacker Zaire Franklin says his family is receiving death threats following a play the Chicago Bears viewed as dirty.",
+   "link": "https://www.abc.net.au/news/2026-12-26/nfl-player-zaire-franklin-says-family-receiving-death-threat/107537694",
+   "kind": "sport"
+  },
+  {
+   "title": "Melbourne to Hobart yacht race cancelled due to dangerous weather",
+   "summary": "The Melbourne to Hobart Westcoaster Yacht Race has been called off for the first time in its 54-year history.",
+   "link": "https://www.abc.net.au/news/2026-12-26/melbourne-to-hobart-yacht-race-cancelled/107537642",
+   "kind": "sport"
+  },
+  {
+   "title": "Live: Play resumes after delay as NZ's double strike puts Aussies under pressure",
+   "summary": "Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
+   "kind": "sport"
   },
   {
    "title": "Late slip on advertising stickers costs Kings on Christmas Day",
@@ -83,36 +113,6 @@
    "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
    "summary": "Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.",
    "link": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
-   "kind": "sport"
-  },
-  {
-   "title": "World Cup timeslot too late for young Diamonds fans",
-   "summary": "Although the 2027 Netball World Cup in Sydney is supposed to inspire the next generation of Aussie kids, the home team are playing beyond their bedtime.",
-   "link": "https://www.abc.net.au/news/2026-12-24/diamonds-fans-unhappy-about-late-world-cup-matches/107535700",
-   "kind": "sport"
-  },
-  {
-   "title": "LeBron says nothing is changing in Nike relationship after Durant split",
-   "summary": "LeBron James says he will retain his lifetime deal with Nike just days after Kevin Durant was axed by the company for investing in a youth basketball league.",
-   "link": "https://www.abc.net.au/news/2026-12-24/lebron-james-nike-deal-pulls-out-futures-basketball-league/107535430",
-   "kind": "sport"
-  },
-  {
-   "title": "Cummins and Hazlewood pass key training session ahead of Boxing Day",
-   "summary": "Pat Cummins and Josh Hazlewood both show promising signs as they look to boost an Australian side depleted by injuries for the Boxing Day Test against New Zealand.",
-   "link": "https://www.abc.net.au/news/2026-12-24/cricket-cummins-hazlewood-set-for-boxing-day-return-australia/107535142",
-   "kind": "sport"
-  },
-  {
-   "title": "Modra back behind wheel of same truck involved in tree crash in June",
-   "summary": "Tony Modra's wife says she is not sure how he survived his horrific crash earlier this year but is grateful for the \"overwhelming\" support the family received from the community.",
-   "link": "https://www.abc.net.au/news/2026-12-24/tony-modra-family-reflect-on-recovery-since-truck-crash/107534296",
-   "kind": "sport"
-  },
-  {
-   "title": "Retired UFC fighter Dustin Poirier reveals 'irreversible' brain damage",
-   "summary": "Former UFC interim lightweight champion Dustin Poirier reveals he has permanent brain damage.",
-   "link": "https://www.abc.net.au/news/2026-12-24/retired-ufc-star-dustin-poirier-reveals-brain-damage/107534514",
    "kind": "sport"
   }
  ]
