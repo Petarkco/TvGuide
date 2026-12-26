@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-26T02:27:15Z",
+ "updated": "2026-12-26T09:00:38Z",
  "items": [
   {
-   "title": "More damaging winds, heavy rain forecast for Boxing Day in parts of NSW",
-   "summary": "More wild weather is on the way for parts of NSW after flash flooding, destructive winds and heavy rain smashed the state on Christmas Day.",
-   "link": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-1700-ses-calls/107537548",
+   "title": "Breaking: Telstra investigating NSW and ACT mobile user issue",
+   "summary": "Telstra says it is aware of an issue affecting \"4G/5G mobile data in NSW and ACT\".",
+   "link": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
+   "kind": "news"
+  },
+  {
+   "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
+   "summary": "More than 1,000 emergency service volunteers have been out in the community since Christmas Eve, when wild weather wreaked havoc across NSW.",
+   "link": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
    "kind": "news"
   },
   {
@@ -14,7 +20,7 @@
    "kind": "news"
   },
   {
-   "title": "Late morning surge to Boxing Day sales as retailers look for boost",
+   "title": "Retailers look to Boxing Day sales for a boost after a tough year",
    "summary": "Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.",
    "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
    "kind": "news"
@@ -50,16 +56,10 @@
    "kind": "news"
   },
   {
-   "title": "Dreams of a white Christmas as snow blankets parts of NSW",
-   "summary": "The NSW Snowy Mountains are living up to their name with summer snowfalls coming just in time for Christmas.",
-   "link": "https://www.abc.net.au/news/2026-12-24/nsw-christmas-snow-falls-in-snowy-mountains/107534266",
-   "kind": "news"
-  },
-  {
-   "title": "At least 50 Qantas domestic flights cancelled on Christmas Eve",
-   "summary": "Currently there are confirmed cancelled flights across Melbourne, Brisbane, Sydney, Canberra, Hobart, Adelaide, Gold Coast and the Sunshine Coast.",
-   "link": "https://www.abc.net.au/news/2026-12-24/qantas-flights-cancelled-christmas-eve/107534958",
-   "kind": "news"
+   "title": "Quick hits: The no-ball that never was and an MCG slip 'n' slide",
+   "summary": "Opinions are divided over a line-ball call that goes New Zealand's way and a pitch invader provides some excitement on a frustrating day at the MCG. Here are the quick hits from day one of the Boxing Day Test.",
+   "link": "https://www.abc.net.au/news/2026-12-26/quick-hits-australia-new-zealand-boxing-day-test-day-one-no-ball/107534770",
+   "kind": "sport"
   },
   {
    "title": "LeBron James faces son on Christmas Day in NBA first",
@@ -68,8 +68,8 @@
    "kind": "sport"
   },
   {
-   "title": "Live: Sydney Hobart begins as supermaxis battle out of the harbour",
-   "summary": "Ninety-two yachts, including four Supermaxis chasing line honours, are in Sydney Harbour ready for the start of the 628-nautical-mile Sydney Hobart race. Follow live.",
+   "title": "Palm Beach XI takes the lead late on day one",
+   "summary": "Supermaxi Tribeca Loyal makes most of the running down the NSW coast but Palm Beach XI takes the lead late on day one of the Sydney to Hobart race.",
    "link": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270",
    "kind": "sport"
   },
@@ -86,8 +86,8 @@
    "kind": "sport"
   },
   {
-   "title": "Live: Play resumes after delay as NZ's double strike puts Aussies under pressure",
-   "summary": "Jake Weatherald and Jack Clayton both fall cheaply at the MCG, as rain brings an early lunch on day one of the Boxing Day Test. Follow live.",
+   "title": "Rain plays spoilsport as Australia loses top-order wickets on Boxing Day",
+   "summary": "Rain ensures just 29 overs are bowled on day one at the MCG, with Australia 3-81 and having lost its top three batters.",
    "link": "https://www.abc.net.au/news/2026-12-26/australia-vs-new-zealand-boxing-day-test-live-updates-day-one/107534586",
    "kind": "sport"
   },
@@ -107,12 +107,6 @@
    "title": "Cummins and Hazlewood return for Boxing Day Test",
    "summary": "Captain Pat Cummins and fellow star quick Josh Hazlewood will return for the Boxing Day Test as Australia attempt to avoid a historic series defeat to New Zealand.",
    "link": "https://www.abc.net.au/news/2026-12-25/boxing-day-test-australia-vs-new-zealand/107534772",
-   "kind": "sport"
-  },
-  {
-   "title": "Friendships, fathers and sons – Caliban's Sydney-Hobart journey",
-   "summary": "Ian Creak has made many friendships through sailing; those connections continue this year on his Hobart-bound boat Caliban, including two father-and-son duos.",
-   "link": "https://www.abc.net.au/news/2026-12-25/friendships-fathers-sons-caliban-sydney-hobart-journey/107458142",
    "kind": "sport"
   }
  ]
