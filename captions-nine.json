@@ -1,55 +1,6 @@
 {
- "updated": "2026-12-27T09:31:27Z",
+ "updated": "2026-12-27T16:36:52Z",
  "items": [
-  {
-   "id": 3675240,
-   "start": "2026-12-27 17:00:00",
-   "title": "9News First at Five",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3675267,
-   "start": "2026-12-27 17:27:00",
-   "title": "RBT",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3675299,
-   "start": "2026-12-27 17:59:00",
-   "title": "9News - Sunday",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3675360,
-   "start": "2026-12-27 19:00:00",
-   "title": "60 Minutes",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3675420,
-   "start": "2026-12-27 20:00:00",
-   "title": "Events That Changed Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3675483,
-   "start": "2026-12-27 21:03:00",
-   "title": "Black Snow",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3675554,
-   "start": "2026-12-27 22:14:00",
-   "title": "Black Snow",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3675621,
    "start": "2026-12-27 23:21:00",
@@ -156,6 +107,13 @@
    "widescreen": true
   },
   {
+   "id": 3676493,
+   "start": "2026-12-28 13:53:00",
+   "title": "The Garden Gurus",
+   "captions": true,
+   "widescreen": true
+  },
+  {
    "id": 3676498,
    "start": "2026-12-28 13:58:00",
    "title": "Pointless",
@@ -222,6 +180,188 @@
    "id": 3677069,
    "start": "2026-12-28 23:29:00",
    "title": "NBL Overtime",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677120,
+   "start": "2026-12-29 00:20:00",
+   "title": "My Way",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677135,
+   "start": "2026-12-29 00:35:00",
+   "title": "Pretty Hard Cases",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677193,
+   "start": "2026-12-29 01:33:00",
+   "title": "Explore TV",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677199,
+   "start": "2026-12-29 01:39:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3677228,
+   "start": "2026-12-29 02:08:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3677256,
+   "start": "2026-12-29 02:36:00",
+   "title": "Global Shop",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3677285,
+   "start": "2026-12-29 03:05:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3677313,
+   "start": "2026-12-29 03:33:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3677342,
+   "start": "2026-12-29 04:02:00",
+   "title": "Skippy",
+   "captions": false,
+   "widescreen": false
+  },
+  {
+   "id": 3677372,
+   "start": "2026-12-29 04:32:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677400,
+   "start": "2026-12-29 05:00:00",
+   "title": "Today Early News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677429,
+   "start": "2026-12-29 05:29:00",
+   "title": "Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677640,
+   "start": "2026-12-29 09:00:00",
+   "title": "Today Extra Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677790,
+   "start": "2026-12-29 11:30:00",
+   "title": "9News Morning",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677820,
+   "start": "2026-12-29 12:00:00",
+   "title": "Croc Country",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677880,
+   "start": "2026-12-29 13:00:00",
+   "title": "Taronga: Who's Who In The Zoo",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3677940,
+   "start": "2026-12-29 14:00:00",
+   "title": "Pointless",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678000,
+   "start": "2026-12-29 15:00:00",
+   "title": "Tipping Point",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678060,
+   "start": "2026-12-29 16:00:00",
+   "title": "9News Afternoon",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678116,
+   "start": "2026-12-29 16:56:00",
+   "title": "Tipping Point Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678179,
+   "start": "2026-12-29 17:59:00",
+   "title": "9News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678240,
+   "start": "2026-12-29 19:00:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678271,
+   "start": "2026-12-29 19:31:00",
+   "title": "RBT",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678333,
+   "start": "2026-12-29 20:33:00",
+   "title": "The Michael Jackson Story",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678450,
+   "start": "2026-12-29 22:30:00",
+   "title": "The Summer I Turned Pretty",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3678506,
+   "start": "2026-12-29 23:26:00",
+   "title": "Pretty Hard Cases",
    "captions": true,
    "widescreen": true
   }
