@@ -1,8 +1,14 @@
 {
- "updated": "2026-12-27T21:00:30Z",
+ "updated": "2026-12-28T00:57:36Z",
  "items": [
   {
-   "title": "Sydney Hobart supermaxis make their way down Tasmania's east coast",
+   "title": "Fears native songbird's deadly habit could be spreading",
+   "summary": "The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.",
+   "link": "https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986",
+   "kind": "news"
+  },
+  {
+   "title": "Tactical battle ahead as leading Sydney Hobart yachts approach finish",
    "summary": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
    "link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
    "kind": "news"
@@ -50,10 +56,16 @@
    "kind": "news"
   },
   {
-   "title": "NSW residents hit by 'terrifying' flash floods spend Boxing Day cleaning up",
-   "summary": "More than 1,000 emergency service volunteers have been out in the community since Christmas Eve, when wild weather wreaked havoc across NSW.",
-   "link": "https://www.abc.net.au/news/2026-12-26/clean-up-after-wild-christmas-day-weather-across-nsw/107537548",
-   "kind": "news"
+   "title": "Popovic departs as Socceroos coach",
+   "summary": "Tony Popovic will leave his role as Socceroos coach as he looks to \"pursue a new opportunity in club football\".",
+   "link": "https://www.abc.net.au/news/2026-12-28/socceroos-tony-popovic-departs-as-coach-australia-football/107540028",
+   "kind": "sport"
+  },
+  {
+   "title": "Live: Murphy strikes as Black Caps battle for fluency on day three",
+   "summary": "Todd Murphy dismisses Rachin Ravindra after nightwatchman Michael Rae is run-out in the opening over of day three at the MCG. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726",
+   "kind": "sport"
   },
   {
    "title": "Boomers duo hit the scoreboard in frustrating NBA defeats",
@@ -95,18 +107,6 @@
    "title": "Late Carey brilliance keeps Australia in the game at stumps on day two",
    "summary": "Alex Carey snaffles another sharp chance while up to the stumps as Australia just about stays in the fight against New Zealand at the MCG.",
    "link": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
-   "kind": "sport"
-  },
-  {
-   "title": "England suffer injury scare as Root goes off on opening day against South Africa",
-   "summary": "An injury scare to captain Joe Root was the one lowlight of a solid opening day for England in their second Test against South Africa.",
-   "link": "https://www.abc.net.au/news/2026-12-27/england-suffer-injury-scare-joe-root-vs-south-africa/107538678",
-   "kind": "sport"
-  },
-  {
-   "title": "English import takes screamer to help Stars in Boxing Day BBL upset",
-   "summary": "Craig Overton takes one of the best catches this summer in the Stars' win over the Scorchers in Perth.",
-   "link": "https://www.abc.net.au/news/2026-12-27/craig-overton-catch-helps-melbourne-stars/107538656",
    "kind": "sport"
   }
  ]
