@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T07:59:07Z",
+ "updated": "2026-12-28T18:56:12Z",
  "items": [
   {
    "title": "Camel farm and animal refuge at risk of closure amid tourism slump",
@@ -20,7 +20,7 @@
    "kind": "news"
   },
   {
-   "title": "Live: Tribeca Loyal takes out Line Honours in Sydney Hobart race",
+   "title": "Tribeca Loyal takes out Sydney Hobart win, as it happened",
    "summary": "The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.",
    "link": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
    "kind": "news"
@@ -29,12 +29,6 @@
    "title": "Fears native songbird's deadly habit could be spreading",
    "summary": "The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.",
    "link": "https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986",
-   "kind": "news"
-  },
-  {
-   "title": "Sydney Hobart Yacht Race Line Honours won by Tribeca Loyal",
-   "summary": "Tribeca Loyal has taken Line Honours glory in the 2026 Sydney Hobart Yacht Race, with InfoTrack unable to close the gap on day three of the race.",
-   "link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
    "kind": "news"
   },
   {
@@ -68,10 +62,10 @@
    "kind": "news"
   },
   {
-   "title": "Fielder taken in ambulance after 'nasty' BBL collision",
-   "summary": "Jafer Chohan and Lachlan Shaw were running in opposite directions around the SCG boundary in an attempt to catch a shot when the collision occurred.",
-   "link": "https://www.abc.net.au/news/2026-12-26/collision-bbl-match-sydney-sixers-fielder-bloodied-brisbane-heat/107538278",
-   "kind": "news"
+   "title": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
+   "summary": "The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.",
+   "link": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822",
+   "kind": "sport"
   },
   {
    "title": "Australia's fast bowlers go searching for trademark magic, but come up empty",
@@ -98,6 +92,12 @@
    "kind": "sport"
   },
   {
+   "title": "Tribeca Loyal takes out Sydney Hobart Yacht Race Line Honours",
+   "summary": "Tribeca Loyal has taken Line Honours glory in the 2026 Sydney Hobart Yacht Race, with InfoTrack unable to close the gap on day three of the race.",
+   "link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
+   "kind": "sport"
+  },
+  {
    "title": "Boomers duo hit the scoreboard in frustrating NBA defeats",
    "summary": "Aussies Dyson Daniels, Josh Giddey and Johnny Furphy put up decent numbers in their latest NBA outings, but only one is celebrating at the final buzzer.",
    "link": "https://www.abc.net.au/news/2026-12-27/boomers-duo-hit-the-scoreboard-in-frustrating-nba-defeats/107539390",
@@ -113,18 +113,6 @@
    "title": "Quick hits: Cummins the batter, Ravindra the bowler and a special grab",
    "summary": "A bowler solidifies himself as one of the series' most reliable batters and a batter goes top of the wicket-taking charts as Glenn Phillips takes the catch of the summer. Here are the quick hits from day two of the Boxing Day Test.",
    "link": "https://www.abc.net.au/news/2026-12-27/quick-hits-australia-new-zealand-boxing-day-test-day-two/107534788",
-   "kind": "sport"
-  },
-  {
-   "title": "Newcombe says de Minaur can crack world's top four",
-   "summary": "Alex de Minaur has never reached a grand slam semi-final, but Australian tennis great John Newcombe thinks he can, and crack the world's top four.",
-   "link": "https://www.abc.net.au/news/2026-12-27/barty-trait-tennis-great-believes-can-help-de-minaur/107539112",
-   "kind": "sport"
-  },
-  {
-   "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
-   "summary": "Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.",
-   "link": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
    "kind": "sport"
   }
  ]
