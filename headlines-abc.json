@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-28T00:57:36Z",
+ "updated": "2026-12-28T07:59:07Z",
  "items": [
+  {
+   "title": "Camel farm and animal refuge at risk of closure amid tourism slump",
+   "summary": "A local business and animal refuge in the tiny town of Silverton is facing closure due to falling tourist numbers in the region.",
+   "link": "https://www.abc.net.au/news/2026-12-28/tourism-slump-puts-camel-farm-animal-refuge-at-risk/107534282",
+   "kind": "news"
+  },
+  {
+   "title": "Residents rebuild sand dune washed away by Christmas storms",
+   "summary": "After a Christmas Day storm, residents of Surfside Beach on the NSW Far South Coast are chipping in to rebuild the sand dune that protects their homes from the ocean.",
+   "link": "https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416",
+   "kind": "news"
+  },
+  {
+   "title": "Man arrested after police discover 92yo's body in Cooma",
+   "summary": "Police arrested a 52-year-old man at a hospital soon after receiving reports about welfare concerns at the Cooma house.",
+   "link": "https://www.abc.net.au/news/2026-12-28/man-arrested-police-body-elderly-man-death-cooma/107541156",
+   "kind": "news"
+  },
+  {
+   "title": "Live: Tribeca Loyal takes out Line Honours in Sydney Hobart race",
+   "summary": "The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.",
+   "link": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
+   "kind": "news"
+  },
   {
    "title": "Fears native songbird's deadly habit could be spreading",
    "summary": "The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.",
@@ -8,8 +32,8 @@
    "kind": "news"
   },
   {
-   "title": "Tactical battle ahead as leading Sydney Hobart yachts approach finish",
-   "summary": "Tribeca Loyal continues to lead the pack, closely followed by InfoTrack as the supermaxis head for Hobart.",
+   "title": "Sydney Hobart Yacht Race Line Honours won by Tribeca Loyal",
+   "summary": "Tribeca Loyal has taken Line Honours glory in the 2026 Sydney Hobart Yacht Race, with InfoTrack unable to close the gap on day three of the race.",
    "link": "https://www.abc.net.au/news/2026-12-28/sydney-hobart-day-three/107538978",
    "kind": "news"
   },
@@ -50,10 +74,16 @@
    "kind": "news"
   },
   {
-   "title": "Telstra services being restored after mobile user issue",
-   "summary": "As of 5:58pm AEDT, Telstra said its 4G and 5G data services had begun to be restored.",
-   "link": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190",
-   "kind": "news"
+   "title": "Australia's fast bowlers go searching for trademark magic, but come up empty",
+   "summary": "With the MCG Test in the balance Australia's fast bowlers went searching for their trademark magic. This time, it was nowhere to be found.",
+   "link": "https://www.abc.net.au/news/2026-12-28/australia-new-zealand-boxing-day-test-day-three-analysis/107540452",
+   "kind": "sport"
+  },
+  {
+   "title": "Beau Greaves first woman to reach last 16 at world darts titles",
+   "summary": "Beau Greaves makes history at Alexandra Palace, becoming the first woman to reach the last 16 at the World Darts Championships.",
+   "link": "https://www.abc.net.au/news/2026-12-28/beau-greaves-first-woman-to-reach-last-16-at-world-darts-titles/107540476",
+   "kind": "sport"
   },
   {
    "title": "Popovic departs as Socceroos coach",
@@ -62,8 +92,8 @@
    "kind": "sport"
   },
   {
-   "title": "Live: Murphy strikes as Black Caps battle for fluency on day three",
-   "summary": "Todd Murphy dismisses Rachin Ravindra after nightwatchman Michael Rae is run-out in the opening over of day three at the MCG. Follow live.",
+   "title": "Brilliant Blundell breaks record to put NZ in control of Boxing Day Test",
+   "summary": "Tom Blundell scores his second Boxing Day Test century as New Zealand grinds Australia into the dirt at the MCG.",
    "link": "https://www.abc.net.au/news/2026-12-28/australia-vs-new-zealand-boxing-day-test-live-updates-day-three/107534726",
    "kind": "sport"
   },
@@ -95,18 +125,6 @@
    "title": "Sydney Sixers player Jafer Chohan needs surgery after Big Bash collision",
    "summary": "Sydney Sixers import Jafer Chohan will undergo facial surgery after a nasty on-field collision during his side's Boxing Day Big Bash League game.",
    "link": "https://www.abc.net.au/news/2026-12-27/sydney-sixers-player-jafer-chohan-needs-surgery-/107539002",
-   "kind": "sport"
-  },
-  {
-   "title": "Keeper clanger, horror own goal and Liverpool fury in EPL Boxing Day games",
-   "summary": "Manchester City took back second place in the Premier League standings despite another mistake by goalkeeper Gianluigi Donnarumma in a 2-1 victory at Newcastle United on Saturday.",
-   "link": "https://www.abc.net.au/news/2026-12-27/epl-boxing-day-manchester-city-win-liverpool-draw/107538652",
-   "kind": "sport"
-  },
-  {
-   "title": "Late Carey brilliance keeps Australia in the game at stumps on day two",
-   "summary": "Alex Carey snaffles another sharp chance while up to the stumps as Australia just about stays in the fight against New Zealand at the MCG.",
-   "link": "https://www.abc.net.au/news/2026-12-27/australia-vs-new-zealand-boxing-day-test-live-updates-day-two/107534702",
    "kind": "sport"
   }
  ]
