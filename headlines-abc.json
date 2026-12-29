@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-29T09:48:59Z",
+ "updated": "2026-12-29T22:53:01Z",
  "items": [
+  {
+   "title": "Fatal car fire on Sydney Harbour Bridge, motorists warned of delays",
+   "summary": "NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.",
+   "link": "https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518",
+   "kind": "news"
+  },
+  {
+   "title": "Timber town ponders future as logging ban looms",
+   "summary": "Eden was once best known for its woodchip mill and tuna fishing industry, but with the fishing industry reduced and a ban on native forest logging looming, the community is facing an uncertain future.",
+   "link": "https://www.abc.net.au/news/2026-12-30/eden-ponders-future-without-native-forest-logging/107505194",
+   "kind": "news"
+  },
+  {
+   "title": "Renter's Sydney home too hot to sleep in her own bedroom",
+   "summary": "Like all rental properties in NSW, Mirabel Somers's unit is not legally required to have an energy-efficient means of temperature control. But the state government is currently weighing up whether to change that.",
+   "link": "https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860",
+   "kind": "news"
+  },
   {
    "title": "AFL tributes flow for 'most loved' Hawks player Jarman Impey",
    "summary": "The Hawthorn player is being remembered as an inspirational friend and a talented footballer after his death in a boating accident on the Murray River.",
@@ -56,22 +74,22 @@
    "kind": "news"
   },
   {
-   "title": "Man arrested after police discover 92yo's body in Cooma",
-   "summary": "Police arrested a 52-year-old man at a hospital soon after receiving reports about welfare concerns at the Cooma house.",
-   "link": "https://www.abc.net.au/news/2026-12-28/man-arrested-police-body-elderly-man-death-cooma/107541156",
-   "kind": "news"
+   "title": "Live: Black Caps seeking early wickets to set up MCG chase",
+   "summary": "It is day five at the MCG and all three results are possible as New Zealand seeks early Australian wickets to set up a chase. Follow live.",
+   "link": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468",
+   "kind": "sport"
   },
   {
-   "title": "Tribeca Loyal takes out Sydney Hobart win, as it happened",
-   "summary": "The supermaxi pulled far ahead of its competition to power to a speedy finish in Hobart, taking out Line Honours for 2026.",
-   "link": "https://www.abc.net.au/news/2026-12-28/blog-sydney-hobart-yacht-race-finish-2026/107540926",
-   "kind": "news"
+   "title": "Proteas star fined after bat hits spectator during Test win over England",
+   "summary": "South Africa opener Aiden Markram is sanctioned after throwing a bat that hit a spectator during the Proteas' 191-run victory over England.",
+   "link": "https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470",
+   "kind": "sport"
   },
   {
-   "title": "Fears native songbird's deadly habit could be spreading",
-   "summary": "The chiming call of the bell miner is no longer music to the ears of NSW landholder Bill Braines.",
-   "link": "https://www.abc.net.au/news/2026-12-28/songbird-blamed-for-killing-eucalypt-trees/107070986",
-   "kind": "news"
+   "title": "Green hints at reason for failure to convert Test starts",
+   "summary": "After wasting another promising start with the bat, Cameron Green suggests why he has missed out on posting a big score in the Test series against New Zealand.",
+   "link": "https://www.abc.net.au/news/2026-12-30/cricket-australia-new-zealand-boxing-day-test-cameron-green/107544404",
+   "kind": "sport"
   },
   {
    "title": "Quick hits: A graceful grab, a shelled sitter and a Green freeze",
@@ -107,24 +125,6 @@
    "title": "Unbeaten Smith half-century sets up enthralling Boxing Day Test finale",
    "summary": "Steve Smith strikes an unbeaten half-century and survives a late scare with the Boxing Day Test set for a fascinating finale.",
    "link": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
-   "kind": "sport"
-  },
-  {
-   "title": "Heat beat Strikers in last-ball BBL thriller at Gabba",
-   "summary": "The Brisbane Heat record a three-run victory over the Adelaide Strikers, with the match coming down to the final delivery.",
-   "link": "https://www.abc.net.au/news/2026-12-29/bbl-brisbane-heat-adelaide-strikers-three-run-win-gabba/107542122",
-   "kind": "sport"
-  },
-  {
-   "title": "Socceroos door may still be open for Muscat following Popovic exit",
-   "summary": "Football Australia may appoint a short-term Socceroos coach to replace Tony Popovic, allowing Kevin Muscat to potentially take up the role when available.",
-   "link": "https://www.abc.net.au/news/2026-12-29/socceroos-coach-tony-popovic-kevin-muscat/107542058",
-   "kind": "sport"
-  },
-  {
-   "title": "Quick hits: Blundell raises a dirty rag and a trans-Tasman injustice remembered",
-   "summary": "The Beige Brigade down their drinks in the name of a wronged countryman and Tom Blundell makes history with an unwashed towel. Here are the quick hits from day three of the Boxing Day Test.",
-   "link": "https://www.abc.net.au/news/2026-12-28/quick-hits-australia-new-zealand-boxing-day-test-day-three/107534822",
    "kind": "sport"
   }
  ]
