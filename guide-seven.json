@@ -1,177 +1,6 @@
 {
- "updated": "2026-12-30T11:13:33Z",
+ "updated": "2026-12-30T18:34:49Z",
  "items": [
-  {
-   "title": "NBC Today",
-   "start": "2026-12-29 04:00:00",
-   "end": "2026-12-29 05:00:00",
-   "rating": "G",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
-  },
-  {
-   "title": "Sunrise 5AM News",
-   "start": "2026-12-29 05:00:00",
-   "end": "2026-12-29 05:30:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
-  },
-  {
-   "title": "Sunrise",
-   "start": "2026-12-29 05:30:00",
-   "end": "2026-12-29 09:30:00",
-   "rating": "",
-   "genre": "Newsmagazine",
-   "episode": "",
-   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-29 09:30:00",
-   "end": "2026-12-29 10:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-29 10:30:00",
-   "end": "2026-12-29 12:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
-  },
-  {
-   "title": "Lunch Break",
-   "start": "2026-12-29 12:30:00",
-   "end": "2026-12-29 13:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-29 13:10:00",
-   "end": "2026-12-29 15:10:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-29 15:10:00",
-   "end": "2026-12-29 15:30:00",
-   "rating": "G",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
-  },
-  {
-   "title": "Test Cricket",
-   "start": "2026-12-29 15:30:00",
-   "end": "2026-12-29 18:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Australia vs New Zealand",
-   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
-  },
-  {
-   "title": "Seven News",
-   "start": "2026-12-29 18:00:00",
-   "end": "2026-12-29 19:00:00",
-   "rating": "M",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "Big Bash League",
-   "start": "2026-12-29 19:00:00",
-   "end": "2026-12-29 22:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Hobart Hurricanes vs Melbourne Stars",
-   "synopsis": "From Ninja Stadium in Hobart, Tasmania, Australia."
-  },
-  {
-   "title": "Big Bash League Post Match",
-   "start": "2026-12-29 22:30:00",
-   "end": "2026-12-29 23:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel consider the performance of the teams and players, breaking down what it means going forward."
-  },
-  {
-   "title": "Border Patrol",
-   "start": "2026-12-29 23:00:00",
-   "end": "2026-12-29 23:30:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "Customs and the New Zealand Navy inspect a ship from South America; immigration officers question a man about confusing paperwork and customs discover cosmetics containing cocaine."
-  },
-  {
-   "title": "Inside Dubai: Playground of the Rich",
-   "start": "2026-12-29 23:30:00",
-   "end": "2026-12-30 00:45:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "An introduction to Sonya, whose wardrobe is worth £4 million, Abu, whose car number plate alone is worth £7 million, Money Kicks, a teenage billionaire who loves wrapping supercars, and the people who serve them."
-  },
-  {
-   "title": "It's Always Sunny in Philadelphia",
-   "start": "2026-12-30 00:45:00",
-   "end": "2026-12-30 01:15:00",
-   "rating": "MA 15+",
-   "genre": "Sitcom",
-   "episode": "The Guys Have a Sleepover",
-   "synopsis": "Blinded from LASIK surgery, Dee pleads for the guys to spend the night to keep her safe from neighbourhood crime, but they listen to the wolves inside themselves and opt for a dudes-only sleepover of their own."
-  },
-  {
-   "title": "The Path",
-   "start": "2026-12-30 01:15:00",
-   "end": "2026-12-30 02:30:00",
-   "rating": "MA 15+",
-   "genre": "Drama",
-   "episode": "Mercy",
-   "synopsis": "Cal tries to maintain control over The Movement; Eddie's love for his family must be reconciled with his new role; Meyerists face a decision on Ascension Day."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-30 02:30:00",
-   "end": "2026-12-30 03:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-30 03:00:00",
-   "end": "2026-12-30 03:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2026-12-30 03:30:00",
-   "end": "2026-12-30 04:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
   {
    "title": "NBC Today",
    "start": "2026-12-30 04:00:00",
@@ -723,6 +552,162 @@
    "genre": "Game show",
    "episode": "",
    "synopsis": "A test of wits and knowledge as three players go head-to-head in battle, to see who can come out on top as the overall winner."
+  },
+  {
+   "title": "NBC Today",
+   "start": "2027-01-02 05:00:00",
+   "end": "2027-01-02 07:00:00",
+   "rating": "G",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
+  },
+  {
+   "title": "Weekend Sunrise",
+   "start": "2027-01-02 07:00:00",
+   "end": "2027-01-02 10:00:00",
+   "rating": "PG",
+   "genre": "Newsmagazine",
+   "episode": "",
+   "synopsis": "The team discuss the latest news, sport and entertainment each breakfast. They cover important news while also interviewing the biggest celebrities from around the world."
+  },
+  {
+   "title": "The Morning Show Summer Series",
+   "start": "2027-01-02 10:00:00",
+   "end": "2027-01-02 12:00:00",
+   "rating": "PG",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "Kylie and Larry present a variety of segments from the latest news, to celebrity interviews and live music performances, touching on topics such as health and fitness, celebrity gossip, cooking, and fashion."
+  },
+  {
+   "title": "Seven's Horse Racing",
+   "start": "2027-01-02 12:00:00",
+   "end": "2027-01-02 18:00:00",
+   "rating": "PG",
+   "genre": "Horse racing",
+   "episode": "",
+   "synopsis": "Features close coverage of horse racing events held across the whole of Australia, with highly acclaimed racers and up-and-coming stars."
+  },
+  {
+   "title": "7NEWS",
+   "start": "2027-01-02 18:00:00",
+   "end": "2027-01-02 19:00:00",
+   "rating": "",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Live coverage of local, national and international news, sport, finance and weather updates."
+  },
+  {
+   "title": "Border Patrol",
+   "start": "2027-01-02 19:00:00",
+   "end": "2027-01-02 19:30:00",
+   "rating": "PG",
+   "genre": "Documentary",
+   "episode": "",
+   "synopsis": "New Zealand's Customs officers attempt to enforce the law and keep New Zealand's borders safe from harm."
+  },
+  {
+   "title": "Jaws",
+   "start": "2027-01-02 19:30:00",
+   "end": "2027-01-02 22:05:00",
+   "rating": "M",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "A giant shark is feeding on the good people of Amity Island, and it's up to police chief Martin Brody to hunt down the finned fiend.",
+   "movie": true,
+   "link": "/movies/jaws-9566040",
+   "starring": [
+    "Roy Scheider",
+    "Robert Shaw"
+   ]
+  },
+  {
+   "title": "Violent Night",
+   "start": "2027-01-02 22:05:00",
+   "end": "2027-01-03 00:20:00",
+   "rating": "MA 15+",
+   "genre": "Holiday",
+   "episode": "",
+   "synopsis": "An elite team of mercenaries break into a family compound on Christmas Eve, taking everyone inside hostage. However, Santa Claus is on the grounds, and he has other plans.",
+   "movie": true,
+   "link": "/movies/violent-night-19520900",
+   "starring": [
+    "David Harbour",
+    "John Leguizamo"
+   ]
+  },
+  {
+   "title": "Jamestown",
+   "start": "2027-01-03 00:20:00",
+   "end": "2027-01-03 01:20:00",
+   "rating": "MA 15+",
+   "genre": "Drama",
+   "episode": "",
+   "synopsis": "Jocelyn's journey upriver tests friendships and throws life into jeopardy. Maria and Temperance team up against Yeardley, while disaster looms for the Sharrows."
+  },
+  {
+   "title": "Harry's Practice",
+   "start": "2027-01-03 01:20:00",
+   "end": "2027-01-03 02:00:00",
+   "rating": "G",
+   "genre": "Animals",
+   "episode": "",
+   "synopsis": "Harry helps a fat fish with a mystery illness and meets a dog who loves rounding up rabbits. Meanwhile, Katrina shares her road safety tips for pets."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2027-01-03 02:00:00",
+   "end": "2027-01-03 02:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2027-01-03 02:30:00",
+   "end": "2027-01-03 03:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2027-01-03 03:00:00",
+   "end": "2027-01-03 03:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2027-01-03 03:30:00",
+   "end": "2027-01-03 04:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Get Clever",
+   "start": "2027-01-03 04:00:00",
+   "end": "2027-01-03 04:30:00",
+   "rating": "G",
+   "genre": "Science",
+   "episode": "",
+   "synopsis": "Vatche conducts an experiment that will crush a can in an instant, making a film canister rocket reach hypersonic speeds."
+  },
+  {
+   "title": "Get Clever",
+   "start": "2027-01-03 04:30:00",
+   "end": "2027-01-03 05:00:00",
+   "rating": "G",
+   "genre": "Science",
+   "episode": "",
+   "synopsis": "Real survival experts share tips on how to spot a rip and discuss what a rhino horn consist of; Thomas conducts the sweetest experiment."
   }
  ]
 }
