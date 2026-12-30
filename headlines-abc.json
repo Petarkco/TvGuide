@@ -1,6 +1,12 @@
 {
- "updated": "2026-12-29T22:53:01Z",
+ "updated": "2026-12-30T03:28:33Z",
  "items": [
+  {
+   "title": "EV company urges customers to ground trucks after charging station fire",
+   "summary": "Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.",
+   "link": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694",
+   "kind": "news"
+  },
   {
    "title": "Fatal car fire on Sydney Harbour Bridge, motorists warned of delays",
    "summary": "NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.",
@@ -68,14 +74,20 @@
    "kind": "news"
   },
   {
-   "title": "Residents rebuild sand dune washed away by Christmas storms",
-   "summary": "After a Christmas Day storm, residents of Surfside Beach on the NSW Far South Coast are chipping in to rebuild the sand dune that protects their homes from the ocean.",
-   "link": "https://www.abc.net.au/news/2026-12-28/surfside-residents-rebuild-dune-after-christmas-storm/107540416",
-   "kind": "news"
+   "title": "WNBL insists it is not affected by recent refereeing controversies",
+   "summary": "A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.",
+   "link": "https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324",
+   "kind": "sport"
   },
   {
-   "title": "Live: Black Caps seeking early wickets to set up MCG chase",
-   "summary": "It is day five at the MCG and all three results are possible as New Zealand seeks early Australian wickets to set up a chase. Follow live.",
+   "title": "Hawks players gather at club HQ following death of Jarman Impey",
+   "summary": "Tributes are continuing to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the \"most caring and encouraging person\".",
+   "link": "https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702",
+   "kind": "sport"
+  },
+  {
+   "title": "Live: MCG Test remains on a knife's edge after rain delay",
+   "summary": "Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.",
    "link": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468",
    "kind": "sport"
   },
@@ -113,18 +125,6 @@
    "title": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
    "summary": "Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.",
    "link": "https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524",
-   "kind": "sport"
-  },
-  {
-   "title": "Yachts 'flying' as wind conditions flip in Sydney Hobart race",
-   "summary": "After days involving teams searching for wind, conditions for yachts still competing in the Sydney Hobart Yacht Race have flipped, with boats now \"flying down the Tasmanian coast\".",
-   "link": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
-   "kind": "sport"
-  },
-  {
-   "title": "Unbeaten Smith half-century sets up enthralling Boxing Day Test finale",
-   "summary": "Steve Smith strikes an unbeaten half-century and survives a late scare with the Boxing Day Test set for a fascinating finale.",
-   "link": "https://www.abc.net.au/news/2026-12-29/australia-vs-new-zealand-boxing-day-test-live-updates-day-four/107542326",
    "kind": "sport"
   }
  ]
