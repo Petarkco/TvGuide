@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-30T03:28:33Z",
+ "updated": "2026-12-30T11:13:27Z",
  "items": [
+  {
+   "title": "Swimmer dies after being pulled from water at Sydney beach",
+   "summary": "A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.",
+   "link": "https://www.abc.net.au/news/2026-12-30/nsw-swimmer-drowns-at-clovelly-beach-in-sydney/107545998",
+   "kind": "news"
+  },
+  {
+   "title": "Residents demand flood protection after Christmas Day deluge",
+   "summary": "Residents in coastal areas of the Hunter will spend the New Year break cleaning up after a Christmas downpour that exposed drainage issues.",
+   "link": "https://www.abc.net.au/news/2026-12-30/port-stephens-residents-call-for-flood-protection/107544792",
+   "kind": "news"
+  },
+  {
+   "title": "Police condemn antisemitic graffiti sprayed in Newcastle's CBD",
+   "summary": "Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.",
+   "link": "https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950",
+   "kind": "news"
+  },
   {
    "title": "EV company urges customers to ground trucks after charging station fire",
    "summary": "Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.",
@@ -56,22 +74,28 @@
    "kind": "news"
   },
   {
-   "title": "Students to be taught most subjects in 'lost' Indigenous language",
-   "summary": "From 2027, Gumbaynggirr will be the dominant language spoken in kindergarten classes at the first indigenous school in New South Wales.",
-   "link": "https://www.abc.net.au/news/2026-12-29/indigenous-school-turns-immersive-to-revive-language/107458650",
-   "kind": "news"
+   "title": "Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation",
+   "summary": "Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.",
+   "link": "https://www.abc.net.au/news/2026-12-30/quick-hits-australia-new-zealand-boxing-day-test-day-five/107544650",
+   "kind": "sport"
   },
   {
-   "title": "Man charged after body found in freezer",
-   "summary": "Police charge a man with domestic violence-related murder after a body was found in a chest freezer at a home in the New South Wales Snowy Mountains.",
-   "link": "https://www.abc.net.au/news/2026-12-29/man-charged-after-body-found-in-freezer-cooma/107542032",
-   "kind": "news"
+   "title": "Denied the epic finish, Australia and NZ leave MCG with contrasting emotions",
+   "summary": "Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.",
+   "link": "https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452",
+   "kind": "sport"
   },
   {
-   "title": "Camel farm and animal refuge at risk of closure amid tourism slump",
-   "summary": "A local business and animal refuge in the tiny town of Silverton is facing closure due to falling tourist numbers in the region.",
-   "link": "https://www.abc.net.au/news/2026-12-28/tourism-slump-puts-camel-farm-animal-refuge-at-risk/107534282",
-   "kind": "news"
+   "title": "Cadibarra wins Line Honours in revised Melbourne to Hobart yacht race",
+   "summary": "Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.",
+   "link": "https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906",
+   "kind": "sport"
+  },
+  {
+   "title": "Steve Smith says he is unsure whether this is his last MCG Test",
+   "summary": "Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.",
+   "link": "https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678",
+   "kind": "sport"
   },
   {
    "title": "WNBL insists it is not affected by recent refereeing controversies",
@@ -80,14 +104,8 @@
    "kind": "sport"
   },
   {
-   "title": "Hawks players gather at club HQ following death of Jarman Impey",
-   "summary": "Tributes are continuing to flow for Hawthorn AFL player Jarman Impey, with Tom Mitchell describing his ex-teammate as the \"most caring and encouraging person\".",
-   "link": "https://www.abc.net.au/news/2026-12-30/hawks-players-gather-at-club-after-jarman-impey-death/107544702",
-   "kind": "sport"
-  },
-  {
-   "title": "Live: MCG Test remains on a knife's edge after rain delay",
-   "summary": "Just a single over is bowled in the second session before rain pauses play, with Australia hanging on despite losing the big wickets of Steve Smith and Alex Carey. Follow live.",
+   "title": "Boxing Day Test ends in a draw as rain washes out thrilling finale",
+   "summary": "New Zealand will head to the New Years Test in Sydney 1-0 up, with rain forcing a draw on day five at the MCG.",
    "link": "https://www.abc.net.au/news/2026-12-30/australia-vs-new-zealand-boxing-day-test-live-updates-day-five/107543468",
    "kind": "sport"
   },
@@ -107,24 +125,6 @@
    "title": "Quick hits: A graceful grab, a shelled sitter and a Green freeze",
    "summary": "Two of the world's best fielders have contrasting fortunes in the cordon, Cam Green can't move and Steve Smith hurts himself while marking centre. Here are the quick hits from day four of the Boxing Day Test.",
    "link": "https://www.abc.net.au/news/2026-12-29/quick-hits-australia-new-zealand-boxing-day-test-day-four/107542802",
-   "kind": "sport"
-  },
-  {
-   "title": "Gritty Smith leads Australia's riposte to make a game of MCG Test",
-   "summary": "Down in the series and on the ropes in the match, Australia showed real fighting spirit to drag the MCG Test back on day four, with Steve Smith's dogged innings at the forefront.",
-   "link": "https://www.abc.net.au/news/2026-12-29/australia-new-zealand-boxing-day-test-day-four-analysis/107542982",
-   "kind": "sport"
-  },
-  {
-   "title": "Rising star Gibson just getting started after breakout year",
-   "summary": "Australian Talia Gibson rockets to number 36 in the world by the end of 2026 and the young gun is just getting started.",
-   "link": "https://www.abc.net.au/news/2026-12-29/tahlia-gibson-tennis-ranking-rises-australias-womens-number-one/107542950",
-   "kind": "sport"
-  },
-  {
-   "title": "Veteran ABC Sport broadcaster Jim Maxwell to retire from cricket commentary",
-   "summary": "Long-time ABC Sport broadcaster Jim Maxwell announces his retirement from the cricket commentary box, having called Test matches for the last 53 years.",
-   "link": "https://www.abc.net.au/news/2026-12-29/abc-sport-jim-maxwell-announces-cricket-broadcasting-retirement/107542524",
    "kind": "sport"
   }
  ]
