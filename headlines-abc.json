@@ -1,15 +1,27 @@
 {
- "updated": "2026-12-31T00:00:16Z",
+ "updated": "2026-12-31T06:05:08Z",
  "items": [
   {
-   "title": "Man charged with murder over alleged hit-and-run in Hunter Valley",
+   "title": "Revellers flock to secure prime New Year's Eve fireworks spots",
+   "summary": "Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.",
+   "link": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
+   "kind": "news"
+  },
+  {
+   "title": "Stolen SUV crashes into NSW home with mother and children inside",
+   "summary": "A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.",
+   "link": "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944",
+   "kind": "news"
+  },
+  {
+   "title": "Man charged with murder as police allege hit-and-run was 'premeditated'",
    "summary": "Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.",
    "link": "https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020",
    "kind": "news"
   },
   {
-   "title": "Man dies after being pulled from water at Merimbula beach",
-   "summary": "Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man was pulled unconscious from the water.",
+   "title": "Man dies after being pulled from water at Merimbula",
+   "summary": "Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man had been pulled unconscious from the water.",
    "link": "https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940",
    "kind": "news"
   },
@@ -62,16 +74,22 @@
    "kind": "news"
   },
   {
-   "title": "EV company urges customers to ground trucks after charging station fire",
-   "summary": "Janus Electric customers are being asked to stop operating or charging their trucks after a fire, thought to be caused by a faulty battery pack, broke out at a charging station.",
-   "link": "https://www.abc.net.au/news/2026-12-30/janus-electric-grounds-trucks-after-charging-station-fire/107544694",
-   "kind": "news"
+   "title": "Melbourne to Hobart yacht race decided by just 59 seconds",
+   "summary": "Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.",
+   "link": "https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844",
+   "kind": "sport"
   },
   {
-   "title": "Fatal car fire on Sydney Harbour Bridge, motorists warned of delays",
-   "summary": "NSW Police say the driver and sole occupant was found dead inside the vehicle, with all northbound traffic on the Sydney Harbour Bridge currently at a standstill.",
-   "link": "https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518",
-   "kind": "news"
+   "title": "Kiwis brush off online ball-tampering accusations as a 'low five'",
+   "summary": "An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.",
+   "link": "https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514",
+   "kind": "sport"
+  },
+  {
+   "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
+   "summary": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
+   "link": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
+   "kind": "sport"
   },
   {
    "title": "Fast-finishing Lynx ends WNBL losing run against Venom",
@@ -107,24 +125,6 @@
    "title": "Denied the epic finish, Australia and NZ leave MCG with contrasting emotions",
    "summary": "Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.",
    "link": "https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452",
-   "kind": "sport"
-  },
-  {
-   "title": "Cadibarra wins Line Honours in revised Melbourne to Hobart yacht race",
-   "summary": "Cadibarra, skippered by Paul Roberts, has secured Line Honours at the Melbourne to Hobart Yacht Race.",
-   "link": "https://www.abc.net.au/news/2026-12-30/cadibarra-wins-line-honours-in-revised-melbourne-to-hobart/107545906",
-   "kind": "sport"
-  },
-  {
-   "title": "Steve Smith says he is unsure whether this is his last MCG Test",
-   "summary": "Legendary Australia batter Steve Smith admits he doesn't know if he will play another Test at the MCG.",
-   "link": "https://www.abc.net.au/news/2026-12-30/steve-smith-retirement-brought-into-focus-after-mcg/107545678",
-   "kind": "sport"
-  },
-  {
-   "title": "WNBL insists it is not affected by recent refereeing controversies",
-   "summary": "A WNBL bigwig believes the league's branding has not been affected by renewed uproar over officiating, urging club personnel to approach him on how they can improve the game.",
-   "link": "https://www.abc.net.au/news/2026-12-30/wnbl-not-affected-by-recent-refereeing-controversies/107545324",
    "kind": "sport"
   }
  ]
