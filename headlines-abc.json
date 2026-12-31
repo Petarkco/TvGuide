@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T14:24:10Z",
+ "updated": "2026-12-31T21:01:43Z",
  "items": [
+  {
+   "title": "The youth podcast where interviewees range from sports stars to police",
+   "summary": "In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.",
+   "link": "https://www.abc.net.au/news/2027-01-01/podcast-helps-young-indigenous-kids-find-their-voice/107509886",
+   "kind": "news"
+  },
+  {
+   "title": "Post-custody program for women aims to tackle 'dirty little secret'",
+   "summary": "Pregnant and in custody, Sydney mother Sarah wondered how she would build a positive future for her family without a permanent address.",
+   "link": "https://www.abc.net.au/news/2027-01-01/nsw-from-now-program-accommodation-for-pregnant-women-in-custody/107489490",
+   "kind": "news"
+  },
   {
    "title": "Sydney's 2027 New Year's Eve fireworks",
    "summary": "The Sydney Harbour New Year's Eve fireworks display lit up the Sydney Harbour Bridge and Opera House.",
@@ -62,16 +74,28 @@
    "kind": "news"
   },
   {
-   "title": "Swimmer dies after being pulled from water at Sydney beach",
-   "summary": "A 49-year-old man was pulled unconscious from the water at Clovelly Beach on Wednesday.",
-   "link": "https://www.abc.net.au/news/2026-12-30/nsw-swimmer-drowns-at-clovelly-beach-in-sydney/107545998",
-   "kind": "news"
+   "title": "Taipans coach launches expletive-laden tirade at NBL referee",
+   "summary": "Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.",
+   "link": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
+   "kind": "sport"
   },
   {
-   "title": "Residents demand flood protection after Christmas Day deluge",
-   "summary": "Residents in coastal areas of the Hunter will spend the New Year break cleaning up after a Christmas downpour that exposed drainage issues.",
-   "link": "https://www.abc.net.au/news/2026-12-30/port-stephens-residents-call-for-flood-protection/107544792",
-   "kind": "news"
+   "title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
+   "summary": "Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.",
+   "link": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
+   "kind": "sport"
+  },
+  {
+   "title": "Former number one starting quest for career grand slam in Brisbane",
+   "summary": "Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.",
+   "link": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
+   "kind": "sport"
+  },
+  {
+   "title": "Popovic named coach of South Korean club after Socceroos exit",
+   "summary": "Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.",
+   "link": "https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838",
+   "kind": "sport"
   },
   {
    "title": "Aussie coach addresses Smith's retirement speculation",
@@ -101,30 +125,6 @@
    "title": "Fast-finishing Lynx ends WNBL losing run against Venom",
    "summary": "Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.",
    "link": "https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860",
-   "kind": "sport"
-  },
-  {
-   "title": "Black Caps claim to have 'a lot of gas' as they chase rare series win",
-   "summary": "New Zealand captain Tom Latham says he is confident his side can secure a Test series victory over Australia in Sydney.",
-   "link": "https://www.abc.net.au/news/2026-12-31/cricket-black-caps-new-zealand-australia-test-series/107546752",
-   "kind": "sport"
-  },
-  {
-   "title": "Thunder pull off breathtaking catch in massive BBL win over Scorchers",
-   "summary": "Tanveer Sangha's remarkable catch is among the highlights of the Sydney Thunder's 83-run victory over the Scorchers in Perth last night.",
-   "link": "https://www.abc.net.au/news/2026-12-31/bbl-sydney-thunder-perth-scorcher-tanveer-sangha-catch/107546716",
-   "kind": "sport"
-  },
-  {
-   "title": "Captain Cummins says MCG Test ended with best two days of the series",
-   "summary": "Australia may have been saved by the rain in Melbourne, but captain Pat Cummins believes his side has momentum going into next week's final Test in Sydney.",
-   "link": "https://www.abc.net.au/news/2026-12-31/pat-cummins-confident-in-australia-after-boxing-day-test/107546310",
-   "kind": "sport"
-  },
-  {
-   "title": "Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation",
-   "summary": "Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.",
-   "link": "https://www.abc.net.au/news/2026-12-30/quick-hits-australia-new-zealand-boxing-day-test-day-five/107544650",
    "kind": "sport"
   }
  ]
