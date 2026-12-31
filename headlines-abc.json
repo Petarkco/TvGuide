@@ -1,15 +1,21 @@
 {
- "updated": "2026-12-31T06:05:08Z",
+ "updated": "2026-12-31T14:24:10Z",
  "items": [
   {
-   "title": "Revellers flock to secure prime New Year's Eve fireworks spots",
-   "summary": "Revellers have braved dreary weather to secure a prime viewing spot for the Sydney Harbour New Year's Eve fireworks, ahead of celebrations taking place across the country to mark the start of 2027.",
+   "title": "Sydney's 2027 New Year's Eve fireworks",
+   "summary": "The Sydney Harbour New Year's Eve fireworks display lit up the Sydney Harbour Bridge and Opera House.",
+   "link": "https://www.abc.net.au/news/2027-01-01/sydney-s-2027-new-year-s-eve-fireworks/107548854",
+   "kind": "news"
+  },
+  {
+   "title": "Australia welcomes 2027 with fireworks, foodie feasts and more",
+   "summary": "New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.",
    "link": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
    "kind": "news"
   },
   {
-   "title": "Stolen SUV crashes into NSW home with mother and children inside",
-   "summary": "A person is in custody and a major police search is continuing after a stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.",
+   "title": "Allegedly stolen SUV crashes into home with mother and children inside",
+   "summary": "A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.",
    "link": "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944",
    "kind": "news"
   },
@@ -68,10 +74,10 @@
    "kind": "news"
   },
   {
-   "title": "Police condemn antisemitic graffiti sprayed in Newcastle's CBD",
-   "summary": "Antisemitic graffiti has been spray-painted at some of Newcastle's most popular destinations, including Nobbys Breakwall.",
-   "link": "https://www.abc.net.au/news/2026-12-30/police-investigate-antisemitic-graffiti-spray-painted-newcastle/107544950",
-   "kind": "news"
+   "title": "Aussie coach addresses Smith's retirement speculation",
+   "summary": "Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.",
+   "link": "https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836",
+   "kind": "sport"
   },
   {
    "title": "Melbourne to Hobart yacht race decided by just 59 seconds",
@@ -119,12 +125,6 @@
    "title": "Quick hits: Inglis inspiration, a Smudge ovation and too much precipitation",
    "summary": "Steve Smith is celebrated and Josh Inglis sets up a thrilling finale before rain ruins everything on day five at the MCG. Here are the quick hits from the Boxing Day Test.",
    "link": "https://www.abc.net.au/news/2026-12-30/quick-hits-australia-new-zealand-boxing-day-test-day-five/107544650",
-   "kind": "sport"
-  },
-  {
-   "title": "Denied the epic finish, Australia and NZ leave MCG with contrasting emotions",
-   "summary": "Ill-timed rain ruined what could have been a classic finish at the MCG but, despite the stalemate, Australia and New Zealand will head to Sydney with very different emotions.",
-   "link": "https://www.abc.net.au/news/2026-12-30/australia-new-zealand-boxing-day-test-day-five-analysis/107545452",
    "kind": "sport"
   }
  ]
