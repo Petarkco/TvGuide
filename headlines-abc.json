@@ -1,6 +1,18 @@
 {
- "updated": "2027-01-01T09:39:45Z",
+ "updated": "2027-01-01T22:56:38Z",
  "items": [
+  {
+   "title": "Sewage discharge in flooded waterways stops oyster harvesting",
+   "summary": "Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.",
+   "link": "https://www.abc.net.au/news/2027-01-02/sewage-contaminates-oyster-leases/107549456",
+   "kind": "news"
+  },
+  {
+   "title": "Historical submarine engine and circus tank hidden beneath Sydney's theatres",
+   "summary": "Some heritage-listed buildings still functioning as entertainment hubs were once home to bustling markets, circus shows and office buildings.",
+   "link": "https://www.abc.net.au/news/2027-01-02/hidden-history-of-australian-heritage-cinemas-and-theatres/107447534",
+   "kind": "news"
+  },
   {
    "title": "Thousands without power as back-to-back storms wreak havoc in NSW",
    "summary": "Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.",
@@ -62,16 +74,28 @@
    "kind": "news"
   },
   {
-   "title": "Man dies after being pulled from water at Merimbula",
-   "summary": "Emergency services were called to Mitchies Jetty at Merimbula this morning after reports a man had been pulled unconscious from the water.",
-   "link": "https://www.abc.net.au/news/2026-12-31/man-dies-pulled-from-water-merimbula/107546940",
-   "kind": "news"
+   "title": "Alcaraz 'feeling ready' to defend Australian Open crown",
+   "summary": "Carlos Alcaraz plays down concerns over a right-knee ailment and believes his Australian Open defence is right on course.",
+   "link": "https://www.abc.net.au/news/2027-01-02/carlos-alcaraz-feeling-ready-to-defend-open-crown/107551050",
+   "kind": "sport"
   },
   {
-   "title": "Cubans in Australia experiencing anger and hope over US strikes",
-   "summary": "Some Cubans living in Australia have condemned the US strikes on Havana, while others are calling for Donald Trump to escalate things further.",
-   "link": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392",
-   "kind": "news"
+   "title": "Rainstorm postpones California's Rose Bowl game",
+   "summary": "One of the most famous college American football games, the Rose Bowl, has been postponed for the first time in its history due to torrential rain in California.",
+   "link": "https://www.abc.net.au/news/2027-01-02/rose-bowl-football-postponed-rainstorm-southern-california/107551014",
+   "kind": "sport"
+  },
+  {
+   "title": "Army beats navy in lesser-known Sydney Hobart competition",
+   "summary": "The Oggin Cup is a race within a race — it's the army versus the navy. And this year, the army came out on top.",
+   "link": "https://www.abc.net.au/news/2027-01-02/army-beats-navy-sydney-hobart-yacht-race/107550094",
+   "kind": "sport"
+  },
+  {
+   "title": "Heat goes top of BBL as Hobart suffers injury blow",
+   "summary": "Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.",
+   "link": "https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974",
+   "kind": "sport"
   },
   {
    "title": "PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference",
@@ -101,30 +125,6 @@
    "title": "Starc set to give away white-ball cricket with Tests his priority",
    "summary": "Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.",
    "link": "https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976",
-   "kind": "sport"
-  },
-  {
-   "title": "Being snubbed by AFLW draft put player on path to LA Olympics",
-   "summary": "Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.",
-   "link": "https://www.abc.net.au/news/2027-01-01/amelie-prosser-shaw-la-olympic-flag-football-push/107549678",
-   "kind": "sport"
-  },
-  {
-   "title": "Spirit overcomes injury to clinch WNBL thriller against Fire",
-   "summary": "The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.",
-   "link": "https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190",
-   "kind": "sport"
-  },
-  {
-   "title": "Taipans coach stood down as NBL probes expletive-laden tirade at referee",
-   "summary": "Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.",
-   "link": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
-   "kind": "sport"
-  },
-  {
-   "title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
-   "summary": "Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.",
-   "link": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
    "kind": "sport"
   }
  ]
