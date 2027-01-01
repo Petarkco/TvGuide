@@ -1,9 +1,21 @@
 {
- "updated": "2027-01-01T01:52:32Z",
+ "updated": "2027-01-01T09:39:45Z",
  "items": [
   {
+   "title": "Thousands without power as back-to-back storms wreak havoc in NSW",
+   "summary": "Residents on the NSW Mid North Coast were still cleaning up storm damage when another violent weather front lashed the area.",
+   "link": "https://www.abc.net.au/news/2027-01-01/wingham-taree-storm-damage-leaves-many-without-power/107549518",
+   "kind": "news"
+  },
+  {
+   "title": "Woman accused of defrauding 73yo man of $1.1m over six years",
+   "summary": "Police allege the pair had known each other for nearly 35 years, and that the woman had offered to help the man with his bills.",
+   "link": "https://www.abc.net.au/news/2027-01-01/woman-faces-court-accused-of-defrauding-man-of-million-dollars/107548644",
+   "kind": "news"
+  },
+  {
    "title": "Police renew plea for information over suspected 1990 gay hate murder",
-   "summary": "It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.",
+   "summary": "It was on this day, 37 years ago, that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later, but his death has never been solved.",
    "link": "https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360",
    "kind": "news"
   },
@@ -62,16 +74,40 @@
    "kind": "news"
   },
   {
-   "title": "These simple shops haven't changed in more than 40 years",
-   "summary": "How three women's heritage shaped their shopkeeping in regional New South Wales.",
-   "link": "https://www.abc.net.au/news/2026-12-31/old-school-shops-hold-stories-of-bathurst-post-war-migration/107523944",
-   "kind": "news"
+   "title": "PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference",
+   "summary": "Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as \"extraordinary\" and his leadership \"terrific\".",
+   "link": "https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476",
+   "kind": "sport"
   },
   {
-   "title": "The Aboriginal fleet at the heart of Sydney's NYE celebrations",
-   "summary": "Aboriginal elders onboard the Tribal Warrior fleet perform a traditional smoking ceremony on New Year's Eve, but the organisation's work does not stop there.",
-   "link": "https://www.abc.net.au/news/2026-12-31/tribal-warrior-smoking-ceremony-first-event-sydney-new-years-eve/107533184",
-   "kind": "news"
+   "title": "Carlton legend Rod Ashman dies aged 72",
+   "summary": "Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.",
+   "link": "https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460",
+   "kind": "sport"
+  },
+  {
+   "title": "Alex de Minaur begins 2027 against Argentine in Brisbane",
+   "summary": "Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.",
+   "link": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442",
+   "kind": "sport"
+  },
+  {
+   "title": "Aussie cricketers confirm spot in LA 2028 Olympic Games",
+   "summary": "There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.",
+   "link": "https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078",
+   "kind": "sport"
+  },
+  {
+   "title": "Starc set to give away white-ball cricket with Tests his priority",
+   "summary": "Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.",
+   "link": "https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976",
+   "kind": "sport"
+  },
+  {
+   "title": "Being snubbed by AFLW draft put player on path to LA Olympics",
+   "summary": "Amelie Prosser-Shaw is one of Australia's brightest stars in flag football, leading the country's push to qualify for the Olympics.",
+   "link": "https://www.abc.net.au/news/2027-01-01/amelie-prosser-shaw-la-olympic-flag-football-push/107549678",
+   "kind": "sport"
   },
   {
    "title": "Spirit overcomes injury to clinch WNBL thriller against Fire",
@@ -80,8 +116,8 @@
    "kind": "sport"
   },
   {
-   "title": "Taipans coach to face NBL probe after expletive-laden tirade at referee",
-   "summary": "Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.",
+   "title": "Taipans coach stood down as NBL probes expletive-laden tirade at referee",
+   "summary": "Cairns Taipans coach Adam Forde is stood down by the club and referred to the NBL's game review panel after verbally abusing a referee.",
    "link": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
    "kind": "sport"
   },
@@ -89,42 +125,6 @@
    "title": "Stokes shines as Strikers smash Stars to claim BBL's top spot",
    "summary": "Ben Stokes's all-round genius lifts the Strikers to a 64-run trouncing of the Stars in front of a bumper crowd in Adelaide.",
    "link": "https://www.abc.net.au/news/2027-01-01/bbl-adelaide-strikers-melbourne-stars-ben-stokes-new-years-eve/107549078",
-   "kind": "sport"
-  },
-  {
-   "title": "Former number one starting quest for career grand slam in Brisbane",
-   "summary": "Former world number one Iga Świątek will play the Brisbane International for the first time as she aims to add one elusive major title to her collection.",
-   "link": "https://www.abc.net.au/news/2027-01-01/iga-%C5%9Bwi%C4%85tek-begins-australian-open-preparation-brisbane/107548596",
-   "kind": "sport"
-  },
-  {
-   "title": "Popovic named coach of South Korean club after Socceroos exit",
-   "summary": "Just days after leaving his post with the Socceroos, Tony Popovich confirms his move to South Korean club football.",
-   "link": "https://www.abc.net.au/news/2027-01-01/tony-popovic-south-korea/107548838",
-   "kind": "sport"
-  },
-  {
-   "title": "Aussie coach addresses Smith's retirement speculation",
-   "summary": "Andrew McDonald remains hopeful Steve Smith will play through Australia's bumper 2027 schedule, but is aware the end is near for the legendary batter.",
-   "link": "https://www.abc.net.au/news/2026-12-31/australia-coach-addresses-smith-retirement-speculation/106796836",
-   "kind": "sport"
-  },
-  {
-   "title": "Melbourne to Hobart yacht race decided by just 59 seconds",
-   "summary": "Godzilla's giant effort has fallen just short in the Melbourne to Hobart yacht race.",
-   "link": "https://www.abc.net.au/news/2026-12-31/melbourne-to-hobart-yacht-race-decided-by-just-59-seconds/107547844",
-   "kind": "sport"
-  },
-  {
-   "title": "Kiwis brush off online ball-tampering accusations as a 'low five'",
-   "summary": "An interaction between star quick Nathan Smith and opener Devon Conway on day five of the Boxing Day Test has exploded on social media.",
-   "link": "https://www.abc.net.au/news/2026-12-31/new-zealand-online-ball-tampering-accusations-mcg/107547514",
-   "kind": "sport"
-  },
-  {
-   "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
-   "summary": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
-   "link": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
    "kind": "sport"
   }
  ]
