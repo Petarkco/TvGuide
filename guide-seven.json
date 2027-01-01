@@ -1,177 +1,6 @@
 {
- "updated": "2026-12-31T21:01:48Z",
+ "updated": "2027-01-01T17:47:55Z",
  "items": [
-  {
-   "title": "NBC Today",
-   "start": "2026-12-31 04:00:00",
-   "end": "2026-12-31 05:00:00",
-   "rating": "G",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
-  },
-  {
-   "title": "Sunrise 5AM News",
-   "start": "2026-12-31 05:00:00",
-   "end": "2026-12-31 05:30:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
-  },
-  {
-   "title": "Sunrise",
-   "start": "2026-12-31 05:30:00",
-   "end": "2026-12-31 09:00:00",
-   "rating": "",
-   "genre": "Newsmagazine",
-   "episode": "",
-   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
-  },
-  {
-   "title": "The Morning Show Summer Series",
-   "start": "2026-12-31 09:00:00",
-   "end": "2026-12-31 12:00:00",
-   "rating": "PG",
-   "genre": "Talk",
-   "episode": "",
-   "synopsis": "Kylie and Larry present a variety of segments from the latest news, to celebrity interviews and live music performances, touching on topics such as health and fitness, celebrity gossip, cooking, and fashion."
-  },
-  {
-   "title": "Blankety Blank",
-   "start": "2026-12-31 12:00:00",
-   "end": "2026-12-31 12:50:00",
-   "rating": "PG",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Bradley Walsh hosts as Stacey Dooley, Dion Dublin, Ed Gamble, Josh Widdicombe, Trisha Goddard and Chunkz try to fill in the missing blanks and help win prizes for some lucky contestants."
-  },
-  {
-   "title": "Blankety Blank",
-   "start": "2026-12-31 12:50:00",
-   "end": "2026-12-31 13:40:00",
-   "rating": "PG",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Bradley Walsh hosts as a panel of six celebrities fill in the missing blanks and help win some brilliant prizes for some very lucky contestants."
-  },
-  {
-   "title": "Motorbike Cops",
-   "start": "2026-12-31 13:40:00",
-   "end": "2026-12-31 14:00:00",
-   "rating": "PG",
-   "genre": "Reality",
-   "episode": "",
-   "synopsis": "When an old man is caught speeding after 72 years behind the wheel, it may be time for him to give up his licence. Plus, Mark and Kelly help local police with a dangerous home invasion."
-  },
-  {
-   "title": "Bridge of Lies",
-   "start": "2026-12-31 14:00:00",
-   "end": "2026-12-31 15:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Contestants navigate a treacherous quiz, crossing the Bridge by identifying truths among lies, risking total loss with each misstep."
-  },
-  {
-   "title": "The Chase",
-   "start": "2026-12-31 15:00:00",
-   "end": "2026-12-31 16:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Four strangers work as a team to answer general knowledge questions. They must defeat The Chaser, a ruthless quiz genius, in order to win money."
-  },
-  {
-   "title": "Seven News at 4",
-   "start": "2026-12-31 16:00:00",
-   "end": "2026-12-31 17:00:00",
-   "rating": "",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "The Chase Australia",
-   "start": "2026-12-31 17:00:00",
-   "end": "2026-12-31 18:00:00",
-   "rating": "G",
-   "genre": "Game show",
-   "episode": "",
-   "synopsis": "Four strangers come together to work both individually and as a team to build as big a cash pot as they can. Standing in their way is the Chaser, one of the world's top trivia brains."
-  },
-  {
-   "title": "Seven News",
-   "start": "2026-12-31 18:00:00",
-   "end": "2026-12-31 19:00:00",
-   "rating": "M",
-   "genre": "News",
-   "episode": "",
-   "synopsis": "Comprehensive coverage of the latest news stories, including local, national and international. Reports on sports, finance and weather are included, providing updates on current developments."
-  },
-  {
-   "title": "Big Bash League",
-   "start": "2026-12-31 19:00:00",
-   "end": "2026-12-31 22:30:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "Adelaide Strikers vs Melbourne Stars",
-   "synopsis": "From Adelaide Oval in Adelaide, South Australia, Australia."
-  },
-  {
-   "title": "Big Bash League Post Match",
-   "start": "2026-12-31 22:30:00",
-   "end": "2026-12-31 23:00:00",
-   "rating": "",
-   "genre": "Cricket",
-   "episode": "",
-   "synopsis": "In-depth discussion and analysis of the latest results in the competition. The panel consider the performance of the teams and players, breaking down what it means going forward."
-  },
-  {
-   "title": "Border Patrol",
-   "start": "2026-12-31 23:00:00",
-   "end": "2026-12-31 23:30:00",
-   "rating": "PG",
-   "genre": "Documentary",
-   "episode": "",
-   "synopsis": "Customs deal with a man hiding money on his body; immigration thwarts a tourist's plan to find work in the sex industry; a sleuth finds forbidden fruit with his finely-tuned nose."
-  },
-  {
-   "title": "Police Custody USA",
-   "start": "2026-12-31 23:30:00",
-   "end": "2027-01-01 00:30:00",
-   "rating": "M",
-   "genre": "Crime",
-   "episode": "Killed In Cold Blood",
-   "synopsis": "When a quiet neighbourhood in Kansas City is shaken by a double homicide in a local deli, detectives begin to wonder where the truth really lies."
-  },
-  {
-   "title": "The Rose Parade",
-   "start": "2027-01-01 00:30:00",
-   "end": "2027-01-01 03:00:00",
-   "rating": "PG",
-   "genre": "Holiday",
-   "episode": "",
-   "synopsis": "The 137th Tournament of Roses Parade, featuring floral floats, spirited marching bands and high-stepping equine units along the Colorado Boulevard."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2027-01-01 03:00:00",
-   "end": "2027-01-01 03:30:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
-  {
-   "title": "Home Shopping",
-   "start": "2027-01-01 03:30:00",
-   "end": "2027-01-01 04:00:00",
-   "rating": "G",
-   "genre": "Shopping",
-   "episode": "",
-   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
-  },
   {
    "title": "NBC Today",
    "start": "2027-01-01 04:00:00",
@@ -752,6 +581,159 @@
    "title": "NBC Today",
    "start": "2027-01-04 04:00:00",
    "end": "2027-01-04 05:00:00",
+   "rating": "G",
+   "genre": "Talk",
+   "episode": "",
+   "synopsis": "A broadcast of international news and weather including interviews with newsmakers in the world of politics, business, media, entertainment and sport."
+  },
+  {
+   "title": "Sunrise 5AM News",
+   "start": "2027-01-04 05:00:00",
+   "end": "2027-01-04 05:30:00",
+   "rating": "",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Coverage of the latest news, sport, finance and weather from Australia and around the world, pulling together stories from overnight."
+  },
+  {
+   "title": "Sunrise",
+   "start": "2027-01-04 05:30:00",
+   "end": "2027-01-04 09:30:00",
+   "rating": "",
+   "genre": "Newsmagazine",
+   "episode": "",
+   "synopsis": "Wake up to a better breakfast with Natalie Barr and Matt Shirvington for all the latest news, sport and weather."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2027-01-04 09:30:00",
+   "end": "2027-01-04 10:30:00",
+   "rating": "G",
+   "genre": "Cricket",
+   "episode": "",
+   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2027-01-04 10:30:00",
+   "end": "2027-01-04 12:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Sydney Cricket Ground in Sydney."
+  },
+  {
+   "title": "Lunch Break",
+   "start": "2027-01-04 12:30:00",
+   "end": "2027-01-04 13:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "",
+   "synopsis": "We bring you exclusive interviews, team strategies, highlights and much more."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2027-01-04 13:10:00",
+   "end": "2027-01-04 15:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Sydney Cricket Ground in Sydney."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2027-01-04 15:10:00",
+   "end": "2027-01-04 15:30:00",
+   "rating": "G",
+   "genre": "Cricket",
+   "episode": "",
+   "synopsis": "Coverage from a Test match, a contest between two international teams played over five days."
+  },
+  {
+   "title": "Test Cricket",
+   "start": "2027-01-04 15:30:00",
+   "end": "2027-01-04 18:00:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Australia vs New Zealand",
+   "synopsis": "From Sydney Cricket Ground in Sydney."
+  },
+  {
+   "title": "7NEWS",
+   "start": "2027-01-04 18:00:00",
+   "end": "2027-01-04 19:00:00",
+   "rating": "",
+   "genre": "News",
+   "episode": "",
+   "synopsis": "Live coverage of local, national and international news, sport, finance and weather updates."
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2027-01-04 19:00:00",
+   "end": "2027-01-04 21:10:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Melbourne Stars vs Melbourne Renegades",
+   "synopsis": "From Melbourne Cricket Ground in Melbourne, Victoria, Australia."
+  },
+  {
+   "title": "Big Bash League",
+   "start": "2027-01-04 21:10:00",
+   "end": "2027-01-05 00:30:00",
+   "rating": "",
+   "genre": "Cricket",
+   "episode": "Perth Scorchers vs Brisbane Heat",
+   "synopsis": "From RAC Arena in Perth, Western Australia, Australia."
+  },
+  {
+   "title": "Transplant",
+   "start": "2027-01-05 00:30:00",
+   "end": "2027-01-05 01:30:00",
+   "rating": "MA 15+",
+   "genre": "Medical",
+   "episode": "Free for What",
+   "synopsis": "As Bash fights for Dr Bishop's legacy, big questions about his own future are finally answered."
+  },
+  {
+   "title": "Transplant",
+   "start": "2027-01-05 01:30:00",
+   "end": "2027-01-05 02:30:00",
+   "rating": "MA 15+",
+   "genre": "Medical",
+   "episode": "Fracture",
+   "synopsis": "Bash's decisions lead to conflict with the new chief of emergency medicine; Mags struggles to save a patient who thinks the system gave up on her; June has trouble with her new roommate, and gets a work proposal from Novak; Theo has trouble adapting."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2027-01-05 02:30:00",
+   "end": "2027-01-05 03:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2027-01-05 03:00:00",
+   "end": "2027-01-05 03:30:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "Home Shopping",
+   "start": "2027-01-05 03:30:00",
+   "end": "2027-01-05 04:00:00",
+   "rating": "G",
+   "genre": "Shopping",
+   "episode": "",
+   "synopsis": "An enormous range of products available for purchase are put on display for customers. Presenters discuss the items, providing insight into their products."
+  },
+  {
+   "title": "NBC Today",
+   "start": "2027-01-05 04:00:00",
+   "end": "2027-01-05 05:00:00",
    "rating": "G",
    "genre": "Talk",
    "episode": "",

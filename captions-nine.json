@@ -1,41 +1,6 @@
 {
- "updated": "2027-01-01T09:39:47Z",
+ "updated": "2027-01-01T17:47:52Z",
  "items": [
-  {
-   "id": 3682440,
-   "start": "2027-01-01 17:00:00",
-   "title": "Tipping Point Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3682499,
-   "start": "2027-01-01 17:59:00",
-   "title": "9News",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3682560,
-   "start": "2027-01-01 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3682591,
-   "start": "2027-01-01 19:31:00",
-   "title": "For the Love of Pets",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3682656,
-   "start": "2027-01-01 20:36:00",
-   "title": "Harry Potter And The Order Of The Phoenix",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3682822,
    "start": "2027-01-01 23:22:00",
@@ -201,6 +166,139 @@
    "id": 3684216,
    "start": "2027-01-02 22:36:00",
    "title": "Wrath Of The Titans",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684318,
+   "start": "2027-01-03 00:18:00",
+   "title": "Pretty Hard Cases",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684375,
+   "start": "2027-01-03 01:15:00",
+   "title": "Pretty Hard Cases",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684431,
+   "start": "2027-01-03 02:11:00",
+   "title": "The Incredible Journey",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3684459,
+   "start": "2027-01-03 02:39:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3684488,
+   "start": "2027-01-03 03:08:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3684516,
+   "start": "2027-01-03 03:36:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3684545,
+   "start": "2027-01-03 04:05:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3684573,
+   "start": "2027-01-03 04:33:00",
+   "title": "Global Shop",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3684602,
+   "start": "2027-01-03 05:02:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3684631,
+   "start": "2027-01-03 05:31:00",
+   "title": "Helping Hands",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684660,
+   "start": "2027-01-03 06:00:00",
+   "title": "Hello SA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684688,
+   "start": "2027-01-03 06:28:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684720,
+   "start": "2027-01-03 07:00:00",
+   "title": "Weekend Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684900,
+   "start": "2027-01-03 10:00:00",
+   "title": "Find My Beach House Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3684930,
+   "start": "2027-01-03 10:30:00",
+   "title": "United Cup",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3685320,
+   "start": "2027-01-03 17:00:00",
+   "title": "9News First at Five",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3685347,
+   "start": "2027-01-03 17:27:00",
+   "title": "RBT",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3685379,
+   "start": "2027-01-03 17:59:00",
+   "title": "9News - Sunday",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3685440,
+   "start": "2027-01-03 19:00:00",
+   "title": "United Cup",
    "captions": true,
    "widescreen": true
   }
