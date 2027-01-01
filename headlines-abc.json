@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-31T21:01:43Z",
+ "updated": "2027-01-01T01:52:32Z",
  "items": [
+  {
+   "title": "Police renew plea for information over suspected 1990 gay hate murder",
+   "summary": "It was on this day 37 years ago that 16-year-old Michael Swaczak went missing. His body was found in bushland two weeks later but his death has never been solved.",
+   "link": "https://www.abc.net.au/news/2027-01-01/police-renew-appeal-over-death-of-newcastle-teen-michael-swaczak/107549360",
+   "kind": "news"
+  },
+  {
+   "title": "Victorian authorities to investigate Jarman Impey's death on Murray River",
+   "summary": "The 31-year-old Hawthorn Football Club player died after his boat capsized on Monday on the Murray River near Moama.",
+   "link": "https://www.abc.net.au/news/2027-01-01/victoria-police-to-lead-jarman-impey-investigation/107549460",
+   "kind": "news"
+  },
   {
    "title": "The youth podcast where interviewees range from sports stars to police",
    "summary": "In a small studio north of Newcastle, young Aboriginal podcasters get to question everyone from sports stars to police officers.",
@@ -62,19 +74,13 @@
    "kind": "news"
   },
   {
-   "title": "The photographs that captured Australia in 2026",
-   "summary": "From bushfires to mourning the Bondi terror attack, the ABC's visual journalists capture 2026 in pictures.",
-   "link": "https://www.abc.net.au/news/2026-12-31/2026-abc-photographs-of-the-year-/107357098",
-   "kind": "news"
+   "title": "Spirit overcomes injury to clinch WNBL thriller against Fire",
+   "summary": "The Bendigo Spirit sends a warning shot to its WNBL rivals by ending Townsville Fire's 12-game winning streak.",
+   "link": "https://www.abc.net.au/news/2027-01-01/wnbl-basketball-bendigo-spirit-townsville-fire/107549190",
+   "kind": "sport"
   },
   {
-   "title": "Jarman Impey lived life in the fast lane but was not reckless, friend says",
-   "summary": "A close friend who spent Christmas Day with the beloved Hawthorn footballer says Jarman Impey loved the thrill of fast cars and boats but was not reckless.",
-   "link": "https://www.abc.net.au/news/2026-12-31/jarman-impeys-close-friend-boating-community-react-to-death/107546218",
-   "kind": "news"
-  },
-  {
-   "title": "Taipans coach launches expletive-laden tirade at NBL referee",
+   "title": "Taipans coach to face NBL probe after expletive-laden tirade at referee",
    "summary": "Adam Forde's immediate future as Cairns Taipans coach is up in the air after he swore at an NBL referee during last night's game against the New Zealand Breakers.",
    "link": "https://www.abc.net.au/news/2027-01-01/nbl-cairns-taipans-adam-forde-referee-new-zealand-breakers/107549118",
    "kind": "sport"
@@ -119,12 +125,6 @@
    "title": "Injured Aussie pair 'touch and go' to face Black Caps in series finale",
    "summary": "Australia may make two changes for the fourth and final Test against New Zealand, with Mitchell Starc and Matt Renshaw needing to prove their fitness if they are to return.",
    "link": "https://www.abc.net.au/news/2026-12-31/australia-new-zealand-black-caps-scg-test-starc-renshaw/107547478",
-   "kind": "sport"
-  },
-  {
-   "title": "Fast-finishing Lynx ends WNBL losing run against Venom",
-   "summary": "Chinese star Han Xu's return to Western Australia ends in heartache after the Perth Lynx digs deep to beat Geelong Venom in a back-and-forth encounter.",
-   "link": "https://www.abc.net.au/news/2026-12-31/perth-lynx-beats-geelong-venom-wnbl/107546860",
    "kind": "sport"
   }
  ]
