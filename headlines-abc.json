@@ -1,6 +1,12 @@
 {
- "updated": "2027-01-01T22:56:38Z",
+ "updated": "2027-01-02T03:23:18Z",
  "items": [
+  {
+   "title": "These kelpies and their owners are training for success",
+   "summary": "On the vast pastoral stations of the New South Wales Riverina, good working dogs are vital, as are staff who can use them.",
+   "link": "https://www.abc.net.au/news/2027-01-02/stock-dog-apprentice-program-builds-skills-and-social-connection/107442604",
+   "kind": "news"
+  },
   {
    "title": "Sewage discharge in flooded waterways stops oyster harvesting",
    "summary": "Oyster harvesting operations have been shut down in flooded waterways north of Newcastle amid faecal contamination fears.",
@@ -56,22 +62,16 @@
    "kind": "news"
   },
   {
-   "title": "Australia welcomes 2027 with fireworks, foodie feasts and more",
-   "summary": "New Year's Eve revellers swarmed to Sydney Harbour for the city's world-famous fireworks show and a concert from Icehouse.",
-   "link": "https://www.abc.net.au/news/2026-12-31/australia-celebrates-events-fireworks-for-2026-27-new-years-eve/107544430",
-   "kind": "news"
+   "title": "Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87",
+   "summary": "Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.",
+   "link": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368",
+   "kind": "sport"
   },
   {
-   "title": "Allegedly stolen SUV crashes into home with mother and children inside",
-   "summary": "A teenager has been charged with a range of serious offences after an allegedly stolen SUV crashed into a Woonona home following a police pursuit, narrowly avoiding injuring a family of four.",
-   "link": "https://www.abc.net.au/news/2026-12-31/arrest-made-after-stolen-suv-crashes-into-woonona-family-home/107546944",
-   "kind": "news"
-  },
-  {
-   "title": "Man charged with murder as police allege hit-and-run was 'premeditated'",
-   "summary": "Police were called to High Street, Greta late last night, where a 28-year-old man had allegedly been hit by a ute.",
-   "link": "https://www.abc.net.au/news/2026-12-31/man-charged-with-murder-over-alleged-hit-and-run-greta/107547020",
-   "kind": "news"
+   "title": "Sport steeped in tradition makes bid to feature at Brisbane Olympics",
+   "summary": "Western Australian Adriana Della Franca has competed in horseback archery around the world. Now the four-time national champion wants to be an Olympian — and it could become a reality.",
+   "link": "https://www.abc.net.au/news/2027-01-02/horseback-archery-makes-bid-to-be-at-2032-brisbane-olympics/107464252",
+   "kind": "sport"
   },
   {
    "title": "Alcaraz 'feeling ready' to defend Australian Open crown",
@@ -113,18 +113,6 @@
    "title": "Alex de Minaur begins 2027 against Argentine in Brisbane",
    "summary": "Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.",
    "link": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442",
-   "kind": "sport"
-  },
-  {
-   "title": "Aussie cricketers confirm spot in LA 2028 Olympic Games",
-   "summary": "There was never much doubt that the men's and women's teams would feature as the sport returns to the Olympics after more than a century's absence, but they will nevertheless be pleased to have it confirmed.",
-   "link": "https://www.abc.net.au/news/2027-01-01/australia-men-and-women-qualify-cricket-la-olympics/107550078",
-   "kind": "sport"
-  },
-  {
-   "title": "Starc set to give away white-ball cricket with Tests his priority",
-   "summary": "Mitchell Starc has declared he wants to play Test cricket into at least next summer, after the quick revealed plans to retire from ODIs after this year's World Cup.",
-   "link": "https://www.abc.net.au/news/2027-01-01/mitchell-starc-set-to-stop-playing-white-ball-cricket/107549976",
    "kind": "sport"
   }
  ]
