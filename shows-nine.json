@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:57:31Z",
+ "updated": "2027-01-02T17:12:06Z",
  "items": [
   {
    "title": "#textmewhenyougethome",
@@ -91,7 +91,7 @@
   },
   {
    "title": "90 Day Fiance",
-   "image": "https://imageresizer.static9.net.au/wMNVuR_8GZEapDCeE1A5gOpokPU=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2025%2F12%2F741964%2F90dayfiance_s10_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/R1qbKqESi6Pkjsk9Rc00RiY8obA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F03%2F760647%2F90dayfiance_s11_9now_standardcard.png"
   },
   {
    "title": "90 Day Fiance: Before The 90 Days",
@@ -372,10 +372,6 @@
   {
    "title": "American Hostage",
    "image": "https://imageresizer.static9.net.au/uRLdD5CuBgeFt1ImME9iQ7awy4s=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F812404%2Fstandardcard.png"
-  },
-  {
-   "title": "American Hustle",
-   "image": "https://imageresizer.static9.net.au/vCB2MP7N6AeGtxUqFlBTHUbhlM4=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F813272%2Famericanhustle_9now_standardcard.png"
   },
   {
    "title": "American Monster",
@@ -1506,6 +1502,10 @@
    "image": "https://imageresizer.static9.net.au/bLPZvqJbMvM06OlRyV1IxFbKn0o=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2023%2F01%2F478710%2Fgoodbones_s7_ctv_standardcard.png"
   },
   {
+   "title": "Goosebumps",
+   "image": "https://imageresizer.static9.net.au/QlmOekQtL3TxvcK27m3yg4slA4E=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F778841%2Fgoosebumps_9now_standardcard.png"
+  },
+  {
    "title": "Gordon Ramsay's Food Stars",
    "image": "https://imageresizer.static9.net.au/4lydmBwzvF_riP56a0PhbJtYG5g=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2023%2F10%2F541743%2Ffoodstars_9now_nextgen_standardcard.png"
   },
@@ -1536,10 +1536,6 @@
   {
    "title": "Hannah's Story Podcast",
    "image": "https://imageresizer.static9.net.au/MVJ6J-pyM7DzJHfGcYj2Y1vTrTI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2023%2F08%2F528467%2Fcardfix.png"
-  },
-  {
-   "title": "Harry Potter and the Half-Blood Prince",
-   "image": "https://imageresizer.static9.net.au/msURpIy2Y4jmu9-ZRONLDChN4hk=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814683%2Fharrypotterandthehalfbloodprince_9now_standardcard.png"
   },
   {
    "title": "Harry and Meghan: A Royal Romance",
@@ -3383,7 +3379,7 @@
   },
   {
    "title": "The Incredible Journey Presents",
-   "image": "https://imageresizer.static9.net.au/zPb78A3eHqocXF4v30TvEN0D8nA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F01%2F743408%2Ftheincrediblejourneypresents_9now_standardcard.png"
+   "image": "https://imageresizer.static9.net.au/sDyp4Z_-tCvqvwNOAyi5Ud20-VI=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F812964%2Ftheincrediblejourneypresents_9now_standardcard.png"
   },
   {
    "title": "The Inheritance",
@@ -4058,16 +4054,16 @@
    "image": "https://imageresizer.static9.net.au/eyvz4X-QCCa-NIPZVSYfOs5h-GY=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2024%2F02%2F571648%2Fworldclubchallenge_2024_standardcard.png"
   },
   {
-   "title": "Wrath of the Titans",
-   "image": "https://imageresizer.static9.net.au/CiDiozbAujfaApQu0XHNBlcBZic=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F12%2F814700%2Fwrathofthetitans_9now_standardcard.png"
-  },
-  {
    "title": "Wrench'd",
    "image": "https://imageresizer.static9.net.au/xE0semmoPOvhkt5-k6rrUEgBt-M=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F11%2F807481%2Fwrenchd_s1_9now_standardcard.png"
   },
   {
    "title": "XXXX League Championship Grand Final",
    "image": "https://imageresizer.static9.net.au/aHgFYLjs7HKOvsZT3vpIAoK7f54=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2023%2F07%2F524898%2Fxxxx-league-championship-grand-final_9now_keyart_2023_standardcard.png"
+  },
+  {
+   "title": "Yes Man",
+   "image": "https://imageresizer.static9.net.au/X8HHhGrfNhJT-uredkCnezu1RLA=/480x0/filters:format(webp)/https%3A%2F%2Fvms-tv-images-prod.s3-ap-southeast-2.amazonaws.com%2F2026%2F06%2F778447%2Fyesman_9now_standardcard.png"
   },
   {
    "title": "Yorkshire Auction House",

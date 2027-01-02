@@ -1,41 +1,6 @@
 {
- "updated": "2027-01-02T10:47:49Z",
+ "updated": "2027-01-02T17:11:05Z",
  "items": [
-  {
-   "id": 3683880,
-   "start": "2027-01-02 17:00:00",
-   "title": "9News First at Five",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3683908,
-   "start": "2027-01-02 17:28:00",
-   "title": "Find My Country House: Australia",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3683939,
-   "start": "2027-01-02 17:59:00",
-   "title": "9News Saturday",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3684000,
-   "start": "2027-01-02 19:00:00",
-   "title": "A Current Affair",
-   "captions": true,
-   "widescreen": true
-  },
-  {
-   "id": 3684031,
-   "start": "2027-01-02 19:31:00",
-   "title": "Harry Potter and the Half-Blood Prince",
-   "captions": true,
-   "widescreen": true
-  },
   {
    "id": 3684216,
    "start": "2027-01-02 22:36:00",
@@ -173,6 +138,139 @@
    "id": 3685440,
    "start": "2027-01-03 19:00:00",
    "title": "United Cup",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3685860,
+   "start": "2027-01-04 02:00:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3685888,
+   "start": "2027-01-04 02:28:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3685917,
+   "start": "2027-01-04 02:57:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3685945,
+   "start": "2027-01-04 03:25:00",
+   "title": "TV Shop - Home Shopping",
+   "captions": false,
+   "widescreen": true
+  },
+  {
+   "id": 3685974,
+   "start": "2027-01-04 03:54:00",
+   "title": "My Way",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3685979,
+   "start": "2027-01-04 03:59:00",
+   "title": "Skippy",
+   "captions": false,
+   "widescreen": false
+  },
+  {
+   "id": 3686009,
+   "start": "2027-01-04 04:29:00",
+   "title": "Destination WA",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686040,
+   "start": "2027-01-04 05:00:00",
+   "title": "Today Early News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686069,
+   "start": "2027-01-04 05:29:00",
+   "title": "Today",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686280,
+   "start": "2027-01-04 09:00:00",
+   "title": "Today Extra Summer",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686370,
+   "start": "2027-01-04 10:30:00",
+   "title": "United Cup",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686730,
+   "start": "2027-01-04 16:30:00",
+   "title": "9News Afternoon",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686757,
+   "start": "2027-01-04 16:57:00",
+   "title": "Tipping Point Australia",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686819,
+   "start": "2027-01-04 17:59:00",
+   "title": "9News",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686880,
+   "start": "2027-01-04 19:00:00",
+   "title": "A Current Affair",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686911,
+   "start": "2027-01-04 19:31:00",
+   "title": "Travel Guides",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3686980,
+   "start": "2027-01-04 20:40:00",
+   "title": "Crocodile Dundee II",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3687118,
+   "start": "2027-01-04 22:58:00",
+   "title": "NBL Overtime",
+   "captions": true,
+   "widescreen": true
+  },
+  {
+   "id": 3687172,
+   "start": "2027-01-04 23:52:00",
+   "title": "Pretty Hard Cases",
    "captions": true,
    "widescreen": true
   }
