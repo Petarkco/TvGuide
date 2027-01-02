@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:23:18Z",
+ "updated": "2027-01-02T10:47:47Z",
  "items": [
   {
    "title": "These kelpies and their owners are training for success",
@@ -62,7 +62,25 @@
    "kind": "news"
   },
   {
-   "title": "Breaking: John Nicholls, 'greatest Carlton footballer ever', dies aged 87",
+   "title": "Cummins fronts sandpaper forum as CEO says saga has taken a toll on players",
+   "summary": "Cricket Australia boss Todd Greenberg has conceded the renewed ball-tampering furore would have taken a toll on players, with Pat Cummins having now fronted the sport's truth forum.",
+   "link": "https://www.abc.net.au/news/2027-01-02/pat-cummins-part-of-sandpapergate-open-forum/107551636",
+   "kind": "sport"
+  },
+  {
+   "title": "Hall of fame legend John Nicholls, Carlton's greatest footballer, dies at 87",
+   "summary": "John Nicholls, the Australian Football Hall of Fame Legend who was widely regarded as one of the most skilful and brilliant players in the game's history, has died at the age of 87.",
+   "link": "https://www.abc.net.au/news/2027-01-02/afl-hall-of-fame-carlton-legend-john-nicholls-obituary/107551382",
+   "kind": "sport"
+  },
+  {
+   "title": "NBL focused on wellbeing after foul-mouthed tirade at ref on New Year's Eve",
+   "summary": "The wellbeing of players, coaches and referees, following an abusive moment in the NBL on New Year's Eve, is the main focus for the league's CEO.",
+   "link": "https://www.abc.net.au/news/2027-01-02/nbl-cel-david-stevenson-cairns-taipans-coach-adam-forde/107551294",
+   "kind": "sport"
+  },
+  {
+   "title": "Carlton and AFL pay tribute to legend John Nicholls",
    "summary": "Legendary Carlton footballer John Nicholls, labelled by the club as its greatest ever player, has died aged 87.",
    "link": "https://www.abc.net.au/news/2027-01-02/carlton-football-great-john-nicholls-dies-aged-87/107551368",
    "kind": "sport"
@@ -95,24 +113,6 @@
    "title": "Heat goes top of BBL as Hobart suffers injury blow",
    "summary": "Brisbane opener Hugh Weibgen makes his highest Big Bash League score in a big victory over winless Hobart on a night marred by injury to a T20 star.",
    "link": "https://www.abc.net.au/news/2027-01-02/heat-goes-top-of-bbl-as-hobart-suffers-injury-blow/107550974",
-   "kind": "sport"
-  },
-  {
-   "title": "PM praises 'terrific' Pat Cummins for 68-minute sandpaper press conference",
-   "summary": "Anthony Albanese has praised Pat Cummins's handling of the ball-tampering furore, with the prime minister labelling his 68-minute press conference as \"extraordinary\" and his leadership \"terrific\".",
-   "link": "https://www.abc.net.au/news/2027-01-01/anthony-albanese-praises-terrific-pat-cummins/107550476",
-   "kind": "sport"
-  },
-  {
-   "title": "Carlton legend Rod Ashman dies aged 72",
-   "summary": "Dual-premiership winner Dean Rodney Ashman, known as Rod, has died aged 72.",
-   "link": "https://www.abc.net.au/news/2027-01-01/carlton-legend-rod-ashman-dies-aged-72/107550460",
-   "kind": "sport"
-  },
-  {
-   "title": "Alex de Minaur begins 2027 against Argentine in Brisbane",
-   "summary": "Alex de Minaur will launch his revamped Australian Open campaign against Argentina's Thiago Agustin Tirante at the Brisbane International.",
-   "link": "https://www.abc.net.au/news/2027-01-01/alex-de-minaur-begins-2027-against-argentine-in-brisbane/107550442",
    "kind": "sport"
   }
  ]
